@@ -1,0 +1,25 @@
+# Rodaj — Apache (XAMPP) erişim kuralları
+# Klasör listelemeyi kapat; giriş sayfası index.php
+Options -Indexes
+DirectoryIndex index.php
+
+# Nokta ile başlayan tüm yollar (.git, .gitignore, .htaccess, .env ...) yasak
+# Geliştirme ve veri klasörleri web üzerinden sunulmaz
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule (^|/)\. - [F,L]
+    RewriteRule ^(data|lib|testler|tasarim|araclar|node_modules)(/|$) - [F,L]
+</IfModule>
+
+# Doküman, yapılandırma ve kaynak dosyaları yasak (mod_rewrite olmasa da çalışır)
+<FilesMatch "(^\.|\.(md|json|lock|log|ya?ml|sh|blend[0-9]*|ai|psd|dist|bak|tmp)$|^router\.php$)">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set Referrer-Policy "same-origin"
+</IfModule>
+
+# GLB modelleri için doğru MIME türü
+AddType model/gltf-binary .glb

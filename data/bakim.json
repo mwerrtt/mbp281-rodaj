@@ -1,0 +1,323 @@
+{
+    "kayitlar": [
+        {
+            "id": "d0d5d7aab154df92",
+            "kullanici_id": "b0c4e2a1a1d89053",
+            "tur": "yag",
+            "tarih": "2024-05-18",
+            "km": 1000,
+            "ucret": 2350.0,
+            "not": "Rodaj (alıştırma) dönemi sonrası ilk yağ değişimi. 10W-40, 3,2 L.",
+            "olusturma": "2024-05-18T19:10:00+03:00",
+            "guncelleme": "2024-05-18T19:10:00+03:00"
+        },
+        {
+            "id": "c7296d63635c5015",
+            "kullanici_id": "b0c4e2a1a1d89053",
+            "tur": "yag_filtresi",
+            "tarih": "2024-05-18",
+            "km": 1000,
+            "ucret": 480.0,
+            "not": "İlk yağ değişimiyle birlikte filtre değişti.",
+            "olusturma": "2024-05-18T19:11:00+03:00",
+            "guncelleme": "2024-05-18T19:11:00+03:00"
+        },
+        {
+            "id": "4c8df7f38e473417",
+            "kullanici_id": "b0c4e2a1a1d89053",
+            "tur": "zincir",
+            "tarih": "2024-06-09",
+            "km": 1950,
+            "ucret": 220.0,
+            "not": "Temizlik ve zincir spreyi.",
+            "olusturma": "2024-06-09T19:12:00+03:00",
+            "guncelleme": "2024-06-09T19:12:00+03:00"
+        },
+        {
+            "id": "273e503c05c82b15",
+            "kullanici_id": "b0c4e2a1a1d89053",
+            "tur": "zincir",
+            "tarih": "2024-07-06",
+            "km": 3080,
+            "ucret": 220.0,
+            "not": "Yağlama; gerginlik 25–35 mm aralığına ayarlandı.",
+            "olusturma": "2024-07-06T19:13:00+03:00",
+            "guncelleme": "2024-07-06T19:13:00+03:00"
+        },
+        {
+            "id": "fec690d663009bf6",
+            "kullanici_id": "b0c4e2a1a1d89053",
+            "tur": "zincir",
+            "tarih": "2024-08-03",
+            "km": 4150,
+            "ucret": 240.0,
+            "not": "Ege turu öncesi yağlama.",
+            "olusturma": "2024-08-03T19:14:00+03:00",
+            "guncelleme": "2024-08-03T19:14:00+03:00"
+        },
+        {
+            "id": "f5159f2880ef794b",
+            "kullanici_id": "b0c4e2a1a1d89053",
+            "tur": "yag",
+            "tarih": "2024-08-31",
+            "km": 6950,
+            "ucret": 2600.0,
+            "not": "Ege turu dönüşü periyodik yağ değişimi.",
+            "olusturma": "2024-08-31T19:15:00+03:00",
+            "guncelleme": "2024-08-31T19:15:00+03:00"
+        },
+        {
+            "id": "3b2660df6d8dc087",
+            "kullanici_id": "b0c4e2a1a1d89053",
+            "tur": "zincir",
+            "tarih": "2024-09-01",
+            "km": 7050,
+            "ucret": 240.0,
+            "not": "Tur sonrası zincir temizliği.",
+            "olusturma": "2024-09-01T19:16:00+03:00",
+            "guncelleme": "2024-09-01T19:16:00+03:00"
+        },
+        {
+            "id": "f556163a8d7f34b2",
+            "kullanici_id": "b0c4e2a1a1d89053",
+            "tur": "zincir",
+            "tarih": "2024-10-12",
+            "km": 8200,
+            "ucret": 260.0,
+            "not": "",
+            "olusturma": "2024-10-12T19:17:00+03:00",
+            "guncelleme": "2024-10-12T19:17:00+03:00"
+        },
+        {
+            "id": "5399040e710e4f05",
+            "kullanici_id": "b0c4e2a1a1d89053",
+            "tur": "diger",
+            "tarih": "2024-11-16",
+            "km": 9100,
+            "ucret": 1850.0,
+            "not": "Kış öncesi akü değişimi (12 V, 8 Ah).",
+            "olusturma": "2024-11-16T19:18:00+03:00",
+            "guncelleme": "2024-11-16T19:18:00+03:00"
+        },
+        {
+            "id": "81e3b9209529a287",
+            "kullanici_id": "b0c4e2a1a1d89053",
+            "tur": "zincir",
+            "tarih": "2025-03-22",
+            "km": 9400,
+            "ucret": 280.0,
+            "not": "Kış sonrası temizlik ve yağlama.",
+            "olusturma": "2025-03-22T19:19:00+03:00",
+            "guncelleme": "2025-03-22T19:19:00+03:00"
+        },
+        {
+            "id": "39fec90ee33243f9",
+            "kullanici_id": "b0c4e2a1a1d89053",
+            "tur": "zincir",
+            "tarih": "2025-04-19",
+            "km": 10600,
+            "ucret": 280.0,
+            "not": "",
+            "olusturma": "2025-04-19T19:20:00+03:00",
+            "guncelleme": "2025-04-19T19:20:00+03:00"
+        },
+        {
+            "id": "8f4930e234248361",
+            "kullanici_id": "b0c4e2a1a1d89053",
+            "tur": "yag",
+            "tarih": "2025-05-10",
+            "km": 12050,
+            "ucret": 2950.0,
+            "not": "Periyodik bakım.",
+            "olusturma": "2025-05-10T19:21:00+03:00",
+            "guncelleme": "2025-05-10T19:21:00+03:00"
+        },
+        {
+            "id": "db84c5228afd17d0",
+            "kullanici_id": "b0c4e2a1a1d89053",
+            "tur": "yag_filtresi",
+            "tarih": "2025-05-10",
+            "km": 12050,
+            "ucret": 650.0,
+            "not": "Muadil filtre kullanıldı.",
+            "olusturma": "2025-05-10T19:22:00+03:00",
+            "guncelleme": "2025-05-10T19:22:00+03:00"
+        },
+        {
+            "id": "23df560da8e3fcd4",
+            "kullanici_id": "b0c4e2a1a1d89053",
+            "tur": "hava_filtresi",
+            "tarih": "2025-05-31",
+            "km": 12600,
+            "ucret": 890.0,
+            "not": "Toprak yol kullanımı sonrası değiştirildi.",
+            "olusturma": "2025-05-31T19:23:00+03:00",
+            "guncelleme": "2025-05-31T19:23:00+03:00"
+        },
+        {
+            "id": "9cb6baef71f72b7c",
+            "kullanici_id": "b0c4e2a1a1d89053",
+            "tur": "zincir",
+            "tarih": "2025-05-31",
+            "km": 12600,
+            "ucret": 300.0,
+            "not": "",
+            "olusturma": "2025-05-31T19:24:00+03:00",
+            "guncelleme": "2025-05-31T19:24:00+03:00"
+        },
+        {
+            "id": "a06d80a557cfd903",
+            "kullanici_id": "b0c4e2a1a1d89053",
+            "tur": "lastik",
+            "tarih": "2025-06-21",
+            "km": 13400,
+            "ucret": 11800.0,
+            "not": "Ön ve arka lastik değişimi (120/70 ve 160/60), balans dahil.",
+            "olusturma": "2025-06-21T19:25:00+03:00",
+            "guncelleme": "2025-06-21T19:25:00+03:00"
+        },
+        {
+            "id": "eae12a6a3618acc5",
+            "kullanici_id": "b0c4e2a1a1d89053",
+            "tur": "zincir",
+            "tarih": "2025-07-12",
+            "km": 13700,
+            "ucret": 300.0,
+            "not": "",
+            "olusturma": "2025-07-12T19:26:00+03:00",
+            "guncelleme": "2025-07-12T19:26:00+03:00"
+        },
+        {
+            "id": "1e139a5434032002",
+            "kullanici_id": "b0c4e2a1a1d89053",
+            "tur": "balata",
+            "tarih": "2025-08-02",
+            "km": 14700,
+            "ucret": 1780.0,
+            "not": "Ön fren balatası değişti; disk kalınlığı ölçüldü, sınırın üzerinde.",
+            "olusturma": "2025-08-02T19:27:00+03:00",
+            "guncelleme": "2025-08-02T19:27:00+03:00"
+        },
+        {
+            "id": "fa1134b1f56573e9",
+            "kullanici_id": "b0c4e2a1a1d89053",
+            "tur": "zincir",
+            "tarih": "2025-08-23",
+            "km": 15900,
+            "ucret": 320.0,
+            "not": "",
+            "olusturma": "2025-08-23T19:28:00+03:00",
+            "guncelleme": "2025-08-23T19:28:00+03:00"
+        },
+        {
+            "id": "c00bb3c2cc6ee702",
+            "kullanici_id": "b0c4e2a1a1d89053",
+            "tur": "zincir",
+            "tarih": "2025-09-27",
+            "km": 17050,
+            "ucret": 320.0,
+            "not": "Gerginlik ayarı yapıldı.",
+            "olusturma": "2025-09-27T19:29:00+03:00",
+            "guncelleme": "2025-09-27T19:29:00+03:00"
+        },
+        {
+            "id": "e68361a5e22ca975",
+            "kullanici_id": "b0c4e2a1a1d89053",
+            "tur": "zincir",
+            "tarih": "2025-10-25",
+            "km": 18500,
+            "ucret": 7450.0,
+            "not": "Zincir-dişli seti değişimi (520 hatve, O-ring).",
+            "olusturma": "2025-10-25T19:30:00+03:00",
+            "guncelleme": "2025-10-25T19:30:00+03:00"
+        },
+        {
+            "id": "265e1ceb0ceac7db",
+            "kullanici_id": "b0c4e2a1a1d89053",
+            "tur": "diger",
+            "tarih": "2025-11-15",
+            "km": 18900,
+            "ucret": 1200.0,
+            "not": "Kış öncesi genel kontrol: fren hidroliği seviyesi ve far ayarı.",
+            "olusturma": "2025-11-15T19:31:00+03:00",
+            "guncelleme": "2025-11-15T19:31:00+03:00"
+        },
+        {
+            "id": "26ded57125b3e889",
+            "kullanici_id": "b0c4e2a1a1d89053",
+            "tur": "yag",
+            "tarih": "2026-03-14",
+            "km": 19980,
+            "ucret": 3400.0,
+            "not": "Periyodik yağ değişimi. Filtre bir sonraki bakıma bırakıldı.",
+            "olusturma": "2026-03-14T19:32:00+03:00",
+            "guncelleme": "2026-03-14T19:32:00+03:00"
+        },
+        {
+            "id": "2340970b2d10a449",
+            "kullanici_id": "b0c4e2a1a1d89053",
+            "tur": "zincir",
+            "tarih": "2026-03-14",
+            "km": 19980,
+            "ucret": 350.0,
+            "not": "Kış sonrası temizlik.",
+            "olusturma": "2026-03-14T19:33:00+03:00",
+            "guncelleme": "2026-03-14T19:33:00+03:00"
+        },
+        {
+            "id": "1013afaac851105d",
+            "kullanici_id": "b0c4e2a1a1d89053",
+            "tur": "zincir",
+            "tarih": "2026-04-25",
+            "km": 21100,
+            "ucret": 350.0,
+            "not": "",
+            "olusturma": "2026-04-25T19:34:00+03:00",
+            "guncelleme": "2026-04-25T19:34:00+03:00"
+        },
+        {
+            "id": "ada355bd6599b314",
+            "kullanici_id": "b0c4e2a1a1d89053",
+            "tur": "zincir",
+            "tarih": "2026-06-06",
+            "km": 22150,
+            "ucret": 380.0,
+            "not": "",
+            "olusturma": "2026-06-06T19:35:00+03:00",
+            "guncelleme": "2026-06-06T19:35:00+03:00"
+        },
+        {
+            "id": "6cea3964be65634f",
+            "kullanici_id": "b0c4e2a1a1d89053",
+            "tur": "zincir",
+            "tarih": "2026-07-18",
+            "km": 23050,
+            "ucret": 380.0,
+            "not": "",
+            "olusturma": "2026-07-18T19:36:00+03:00",
+            "guncelleme": "2026-07-18T19:36:00+03:00"
+        },
+        {
+            "id": "3b0a79c5aeb9e294",
+            "kullanici_id": "b0c4e2a1a1d89053",
+            "tur": "zincir",
+            "tarih": "2026-08-29",
+            "km": 23950,
+            "ucret": 390.0,
+            "not": "Uzun yol öncesi yağlama ve gerginlik kontrolü.",
+            "olusturma": "2026-08-29T19:37:00+03:00",
+            "guncelleme": "2026-08-29T19:37:00+03:00"
+        },
+        {
+            "id": "21bb6d658c18d337",
+            "kullanici_id": "b0c4e2a1a1d89053",
+            "tur": "diger",
+            "tarih": "2026-10-03",
+            "km": 24200,
+            "ucret": 650.0,
+            "not": "Sol ön sinyal ampulü değişti, aynalar ayarlandı.",
+            "olusturma": "2026-10-03T19:38:00+03:00",
+            "guncelleme": "2026-10-03T19:38:00+03:00"
+        }
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "kullanicilar": [
+        {
+            "id": "b0c4e2a1a1d89053",
+            "eposta": "demo@rodaj.test",
+            "ad": "Demo Sürücü",
+            "parola_hash": "$2y$12$CJ3nUjQUPob3WFuuI8ElluFz7i04hN4./7IJZpsrPtPreG9mm4z5m",
+            "guncel_km": 24350
+        }
+    ]
+}

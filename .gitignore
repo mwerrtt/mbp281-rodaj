@@ -1,0 +1,28 @@
+# Geliştirme bağımlılıkları
+node_modules/
+
+# Araç çıktıları (Playwright MCP, test ve ekran görüntüleri)
+.playwright-mcp/
+testler/cikti/
+
+# Çalışma anı dosyaları
+data/.kilit
+data/*.tmp
+data/.rodaj-*
+*.log
+
+# Blender yedekleri
+*.blend1
+*.blend2
+
+# Yerel yapılandırma ve gizli bilgiler
+.env
+.env.*
+yerel-ayarlar.php
+.claude/settings.local.json
+
+# İşletim sistemi / editör
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
