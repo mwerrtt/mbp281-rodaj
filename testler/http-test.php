@@ -196,7 +196,7 @@ test('doğru bilgilerle giriş: oturum kimliği yenilenir, çerez HttpOnly + Sam
 test('panel açılır, durumlar ve iki ayrı özet görünür', function () use ($oturum) {
     $y = $oturum->istek('index.php');
     dogru($y['kod'] === 200, "HTTP {$y['kod']}");
-    foreach (['TÜM KAYITLAR', 'FİLTRELENMİŞ KAYITLAR', 'Bakım durumu', 'Kayıt yok', 'örnek değerlerdir'] as $metin) {
+    foreach (['data-ozet="tum"', 'data-ozet="filtreli"', 'Tüm kayıtlar', 'Filtrelenmiş kayıtlar', 'Bakım durumu', 'Kayıt yok', 'örnek değerlerdir'] as $metin) {
         dogru(strpos($y['govde'], $metin) !== false, "'$metin' bulunamadı");
     }
 });
@@ -255,7 +255,7 @@ test('geçerli kayıt eklenir (HTML içeren not dahil) ve kalıcıdır', functio
 });
 test('filtre toplamı yalnızca filtrelenen kayıtları içerir', function () use ($oturum) {
     $panel = $oturum->istek('index.php?tur=buji&baslangic=2025-06-01&bitis=2025-06-01')['govde'];
-    dogru(preg_match('/FİLTRELENMİŞ KAYITLAR<\/p>\s*<p class="ozet-deger">480,50 ₺/u', $panel) === 1, 'filtrelenmiş toplam 480,50 ₺ değil');
+    dogru(preg_match('/data-ozet="filtreli">\s*<h3 class="ozet-baslik">Filtrelenmiş kayıtlar<\/h3>\s*<p class="ozet-deger" data-toplam>480,50 ₺/u', $panel) === 1, 'filtrelenmiş toplam 480,50 ₺ değil');
 });
 test('düzenleme: id değişmez, değer güncellenir', function () use ($oturum, &$eklenenId) {
     dogru($eklenenId !== null, 'önceki test başarısız');

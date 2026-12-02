@@ -75,8 +75,8 @@ if (post_istegi_mi()) {
 sayfa_basi('Bakımı düzenle', 'duzenle');
 ?>
 <section class="form-sayfasi" aria-labelledby="form-baslik">
-  <p class="etiket">KAYIT · <?= e(strtoupper($id)) ?></p>
   <h1 id="form-baslik">Bakımı düzenle</h1>
+  <p class="form-giris">Değişiklikler aynı kayda yazılır; kaydın kimliği değişmez.</p>
   <?php bakim_formu('duzenle.php', $degerler, $hatalar, 'Değişiklikleri kaydet', $id); ?>
 </section>
 <?php

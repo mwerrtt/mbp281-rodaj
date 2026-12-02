@@ -51,7 +51,6 @@ if ($kayit === null) {
 sayfa_basi('Kaydı sil', 'sil');
 ?>
 <section class="form-sayfasi" aria-labelledby="form-baslik">
-  <p class="etiket">KAYIT SİLME</p>
   <h1 id="form-baslik">Bu kayıt silinsin mi?</h1>
   <dl class="kayit-ozeti">
     <dt>Tür</dt><dd><?= e(tur_etiketi($kayit['tur'])) ?></dd>

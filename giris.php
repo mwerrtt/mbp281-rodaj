@@ -44,10 +44,13 @@ if (post_istegi_mi()) {
 sayfa_basi('Giriş', 'giris', false);
 ?>
 <section class="giris-alani">
+  <div class="giris-sahne">
+    <p class="giris-slogan">Bakım,<br>kilometresinde.</p>
+  </div>
+  <div class="giris-kutu">
   <div class="giris-baslik">
-    <p class="etiket">RDJ · BAKIM PANELİ</p>
     <h1>Giriş yap</h1>
-    <p class="soluk">Bakım kayıtlarınızı görmek için giriş yapın.</p>
+    <p class="soluk">Bakım kayıtlarınızı ve yaklaşan bakımları görmek için giriş yapın.</p>
   </div>
 
   <form method="post" action="giris.php" class="giris-formu" data-dogrula novalidate>
@@ -69,10 +72,15 @@ sayfa_basi('Giriş', 'giris', false);
     </div>
   </form>
 
-  <aside class="demo-notu">
-    <p class="etiket">DENEME HESABI</p>
-    <p>Yalnızca sunum ve test için hazırlanmış sentetik hesap: <code>demo@rodaj.test</code> · <code>Rodaj2026!</code></p>
+  <aside class="demo-notu" aria-labelledby="demo-baslik">
+    <h2 id="demo-baslik">Deneme hesabı</h2>
+    <p>Yalnızca sunum ve test için hazırlanmış sentetik hesap.</p>
+    <dl>
+      <dt>E-posta</dt><dd><code>demo@rodaj.test</code></dd>
+      <dt>Parola</dt><dd><code>Rodaj2026!</code></dd>
+    </dl>
   </aside>
+  </div>
 </section>
 <?php
 sayfa_sonu();

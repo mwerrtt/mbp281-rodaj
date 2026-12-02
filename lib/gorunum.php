@@ -13,6 +13,34 @@ function e(?string $metin): string
     return htmlspecialchars((string) $metin, ENT_QUOTES | ENT_SUBSTITUTE | ENT_HTML5, 'UTF-8');
 }
 
+/**
+ * Satır içi logo. SVG dosyası sabit bir yoldan okunur (kullanıcı girdisi yok);
+ * metin rengi currentColor olduğu için CSS ile renklendirilebilir.
+ */
+function logo_svg(string $sinif = '', bool $yalnizIsaret = false): string
+{
+    static $onbellek = [];
+    $dosya = __DIR__ . '/../assets/img/logo/' . ($yalnizIsaret ? 'rodaj-isaret-satir.svg' : 'rodaj-yatay-satir.svg');
+    if (!isset($onbellek[$dosya])) {
+        $onbellek[$dosya] = trim((string) @file_get_contents($dosya));
+    }
+    $svg = $onbellek[$dosya];
+    if ($svg === '') {
+        return '<span class="' . e($sinif) . '">Rodaj</span>';
+    }
+    // Erişilebilir ad bağlantı tarafından verildiği için SVG dekoratif işaretlenir.
+    $svg = str_replace(['role="img" aria-label="Rodaj"', '<title>Rodaj</title>'], ['aria-hidden="true" focusable="false" class="' . e($sinif) . '"', ''], $svg);
+    return $svg;
+}
+
+/** Metnin ilk harfini küçültür (sayıyla başlayan metinler değişmez). */
+function lcfirst_tr(string $metin): string
+{
+    $ilk = mb_substr($metin, 0, 1, 'UTF-8');
+    $harita = ['I' => 'ı', 'İ' => 'i'];
+    return ($harita[$ilk] ?? mb_strtolower($ilk, 'UTF-8')) . mb_substr($metin, 1, null, 'UTF-8');
+}
+
 /** Tüm sayfalarda gönderilen güvenlik başlıkları. */
 function guvenlik_basliklari(): void
 {
@@ -44,7 +72,7 @@ function hata_sayfasi(int $kod, string $mesaj): void
     ];
     sayfa_basi($basliklar[$kod] ?? 'Hata', 'hata', false);
     echo '<section class="hata-kutusu" role="alert">';
-    echo '<p class="etiket">HATA ' . $kod . '</p>';
+    echo '<p class="hata-kodu">' . $kod . '</p>';
     echo '<h1>' . e($basliklar[$kod] ?? 'Hata') . '</h1>';
     echo '<p>' . e($mesaj) . '</p>';
     echo '<p><a class="dugme" href="index.php">Bakım paneline dön</a></p>';
@@ -73,24 +101,31 @@ function sayfa_basi(string $baslik, string $aktif = '', bool $menu = true): void
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#101010">
 <title><?= e($baslik) ?> · Rodaj</title>
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/rodaj.css">
 <script src="assets/app.js" defer></script>
 </head>
 <body class="sayfa-<?= e($aktif) ?>">
 <a class="atla" href="#icerik">İçeriğe geç</a>
 <header class="ust-bar">
-  <a class="marka" href="index.php" aria-label="Rodaj bakım paneli">RODAJ</a>
+  <a class="marka" href="<?= $girisli ? 'index.php' : 'anasayfa.php' ?>" aria-label="Rodaj <?= $girisli ? 'bakım paneli' : 'ana sayfa' ?>"><?= logo_svg('marka-logo') ?></a>
   <?php if ($menu && $girisli): ?>
   <nav class="ust-menu" aria-label="Ana menü">
     <a href="index.php"<?= $aktif === 'panel' ? ' aria-current="page"' : '' ?>>Panel</a>
     <a href="ekle.php"<?= $aktif === 'ekle' ? ' aria-current="page"' : '' ?>>Bakım ekle</a>
+    <a href="anasayfa.php">Tanıtım</a>
     <form method="post" action="giris.php" class="cikis-formu">
       <input type="hidden" name="islem" value="cikis">
       <input type="hidden" name="csrf" value="<?= e(csrf_jetonu()) ?>">
       <button type="submit" class="metin-dugme">Çıkış</button>
     </form>
   </nav>
+  <?php elseif ($menu === false && !$girisli && $aktif !== 'giris'): ?>
+  <nav class="ust-menu" aria-label="Ana menü"><a href="giris.php">Giriş yap</a></nav>
   <?php endif; ?>
 </header>
 <main id="icerik" tabindex="-1">
@@ -108,7 +143,7 @@ function sayfa_sonu(): void
     ?>
 </main>
 <footer class="alt-bilgi">
-  <p>Rodaj · Motosiklet bakım takibi · MBP 281 dönem projesi</p>
+  <p>Rodaj, motosiklet bakım takibi için hazırlanmış bir MBP 281 dönem projesidir.</p>
   <p class="soluk"><?= e(ARALIK_UYARI_METNI) ?></p>
 </footer>
 </body>

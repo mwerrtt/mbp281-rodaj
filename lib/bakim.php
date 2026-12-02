@@ -109,6 +109,30 @@ function bakim_durumlari(array $kayitlar, int $guncelKm, int $esikKm = YAKLASAN_
     return $sonuc;
 }
 
+/**
+ * Bakım şeridi çizimi için oranlar. Şerit, aralığın %0–120'sini gösterir;
+ * %100 bakım noktası, eşik çizgisi ise "yaklaşıyor" bölgesinin başlangıcıdır.
+ * Kayıt yoksa null döner (uydurma ilerleme gösterilmez).
+ *
+ * @return array{kullanim: float, dolu: float, esik: float, bakim: float}|null
+ *         Değerler 0–1000 arası SVG birimidir (viewBox genişliği 1000).
+ */
+function serit_olculeri(array $durum, int $esikKm = YAKLASAN_ESIK_KM): ?array
+{
+    if ($durum['son_kayit'] === null || $durum['kalan_km'] === null || $durum['aralik_km'] <= 0) {
+        return null;
+    }
+    $aralik = (float) $durum['aralik_km'];
+    $kullanim = ($aralik - $durum['kalan_km']) / $aralik;      // 1.0 = bakım zamanı
+    $olcek = 1000 / 1.2;                                        // %120 → 1000 birim
+    return [
+        'kullanim' => $kullanim,
+        'dolu'     => round(max(0.0, min($kullanim, 1.2)) * $olcek, 1),
+        'esik'     => round(max(0.0, ($aralik - $esikKm) / $aralik) * $olcek, 1),
+        'bakim'    => round($olcek, 1),
+    ];
+}
+
 /** Durumları önem sırasına koyar: geciken, yaklaşan, kayıt yok, güncel. */
 function durumlari_onem_sirala(array $durumlar): array
 {

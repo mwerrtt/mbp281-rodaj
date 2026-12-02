@@ -67,8 +67,8 @@ if (post_istegi_mi()) {
 sayfa_basi('Bakım ekle', 'ekle');
 ?>
 <section class="form-sayfasi" aria-labelledby="form-baslik">
-  <p class="etiket">YENİ KAYIT</p>
   <h1 id="form-baslik">Bakım ekle</h1>
+  <p class="form-giris">Yapılan bakımı kaydedin. Girdiğiniz kilometre güncel kilometreden yüksekse panel kendini günceller.</p>
   <?php bakim_formu('ekle.php', $degerler, $hatalar, 'Kaydı ekle'); ?>
 </section>
 <?php
