@@ -320,3 +320,59 @@ testler/v2/  rodaj-motosiklet_EAS_v2_test.blend       v2 (gerçekçi yönler, Bl
 
 ### Sıradaki
 Profesyonel KTM 1390 Super Duke R modeli temin edilecek. Satın almadan önce REYSTUDIO'ya parçaların ayrı nesne olup olmadığı ve web görüntüleyici için genişletilmiş lisans sorulabilir (mesaj kullanıcı onayıyla gönderilir). Model gelince `build_v2.py` yeni modelin parça adlarına ve gruplarına uyarlanacak; çakışmalar, mekanik yönler ve bakım noktaları yeni model üzerinden değerlendirilecek. O zamana kadar web entegrasyonu yapılmayacak.
+
+## Aşama 5 — Ürün platformu (10 Aralık 2026)
+
+Proje yönü değişti: 3D, Blender exploded view ve harici yapay zekâyla 3D model üretimi iptal edildi; çalışmalar `arsiv/3d-prototip/` altına taşındı (commit `0e7a71d`). Hedef, gerçek kullanıcıların günlük kullanabileceği bir bakım platformu. Arayüz denetimi, bilgi mimarisi ve plan `GELISTIRME_PLANI.md` içinde (commit `10e7573`). Mevcut PHP, JSON, oturum, CRUD, localStorage ve güvenlik altyapısı korundu.
+
+### Yapılanlar
+- **Veri katmanı:** `lib/arac.php` (araç bilgisi, kullanıcı aralıkları, km geçmişi, okunan bildirimler, fotoğraf kaydetme), `lib/baglam.php` (sayfaların ortak verisi, güncel km kaydı, dönüş adresi beyaz listesi). `lib/bakim.php`'ye süre kuralı, metin araması, sıralama, aylık/yıllık/kategori masrafları, km başına maliyet, günlük ortalama ve tahmini bakım tarihi, takvim ızgarası ve olayları, bildirim üretimi eklendi.
+- **Sayfalar:** Kontrol merkezi (`index.php`) yeniden yazıldı; geçmiş, plan, takvim, masraflar, garaj, bildirimler, rapor, CSV ve fotoğraf sunumu sayfaları eklendi. Giriş ekranı yeniden tasarlandı. Ekleme, düzenleme ve silme sayfaları yeni yerleşime ve dönüş adresine uyarlandı.
+- **Ortak yerleşim:** Masaüstünde üst gezinme, bildirim zili, tema ve hesap menüsü; 960 px altında alt gezinme çubuğu. Özgün SVG ikon sprite'ı (`assets/img/ikonlar.svg`). Toast bildirimleri, `<dialog>` silme penceresi, form üstü hata özeti.
+- **İstemci:** `assets/app.js` yeniden yazıldı: tema, açılır menüler, toast, silme penceresi, filtre tercihi (`rodaj.filtre.v1`, arama ve sıralama eklendi), istemci doğrulaması (aralık alanları ve tür seçimi dahil), not sayacı, parola göster, yazdır, sayaç ve görünür olunca canlanan grafikler, yüklemeden önce fotoğraf küçültme.
+- **Hareket:** View Transitions, sayaç, grafik ve cetvel girişleri. `prefers-reduced-motion: reduce` altında kapalı.
+- **Güvenlik:** Bütün yeni değiştiren işlemler POST + CSRF. Fotoğraf: içerikten tür denetimi, boyut ve çözünürlük sınırı, GD ile yeniden kodlama (EXIF/GPS silinir), sunucuda üretilen ad, `data/fotograflar/` altında saklama, oturum denetimli `foto.php`. CSV'de formül enjeksiyonu koruması. Dönüş adresleri beyaz listede.
+- **Hata davranışı:** `lib/baslat.php` çıktıyı tamponluyor; sayfa yarıdayken hata olursa yarım sayfa yerine yalnızca hata sayfası gösteriliyor.
+- **Varlıklar ve bağımlılıklar:** Giriş görseli ve demo araç fotoğrafı arşivdeki özgün Blender renderından üretildi. `three`, `gsap`, `@gltf-transform/cli` ve `esbuild` kaldırıldı; `package.json` yalnızca Archivo yazı tipi kaynağını tutuyor. Statik varlık adreslerine dosya değişiklik zamanından sürüm parametresi eklendi. `.htaccess`'e sıkıştırma ve önbellek kuralları eklendi.
+- **Araçlar:** Demo veri üretici araç bilgisi, km geçmişi ve demo fotoğrafı da üretiyor. `araclar/xampp-senkron.sh` arşivi ve çalışma anındaki fotoğrafları dışarıda bırakıyor, `--veri` ile demo fotoğrafını da kopyalıyor. `testler/http-calistir.sh` yükleme sınırlarını 8/10 MB'a çıkarıyor.
+
+### Testler (gerçek çıktılar)
+| Komut | Sonuç |
+|---|---|
+| `php testler/calistir.php` (PHP 8.5.6) | ✅ 94/94 (57'si önceki testler) |
+| `/Applications/XAMPP/bin/php testler/calistir.php` (PHP 8.0.28) | ✅ 94/94 |
+| `bash testler/http-calistir.sh` (PHP 8.5.6 yerleşik sunucu) | ✅ 94/94 (önceki 58 test korundu; özet ve filtre testleri `gecmis.php`'ye taşındı) |
+| `bash testler/http-calistir.sh /Applications/XAMPP/bin/php` (PHP 8.0.28 yerleşik sunucu) | ✅ 94/94 |
+| `php testler/http-test.php http://localhost/rodaj/` (Apache) | ⏳ Çalıştırılmadı: Apache kapalı. Güncel kopya `htdocs/rodaj`'a aktarıldı. |
+
+Yeni HTTP testleri: yeni sayfaların oturumsuz erişimi ve POST reddi, `data/fotograflar/` erişim engeli, Türkçe büyük/küçük harf duyarsız arama, geçersiz filtre değerleri, açık yönlendirme denemesi, CSV (BOM, ayraç, formül koruması, filtre ve toplam satırı), takvim, masraf tablolarının CSV ve geçmiş toplamıyla tutarlılığı, aralık değişince durumun yeniden hesaplanması, örnek aralıklara dönme, bildirim okundu/okunmadı/tümü ve bilinmeyen anahtar, araç bilgisi doğrulaması, garajda km güncelleme, fotoğraf yükleme (CSRF'siz, sahte uzantı, küçük görüntü, geçerli yükleme, yeniden kodlama, oturumsuz erişim, silme), rapor.
+
+### Tarayıcı denetimi (Playwright ve Chrome DevTools)
+- Ekran görüntüleri: `testler/cikti/v2-*.png|jpg` (1440 px açık tema, 390 px koyu tema).
+- İşlev senaryoları: giriş, bildirim okundu işaretleme (rozet 3 → 2), istemci doğrulaması (negatif km, harfli ücret), HTML içeren notla ekleme (metin olarak gösterildi), silme penceresiyle silme, filtre tercihinin localStorage'dan geri yüklenmesi (localStorage'da yalnızca `rodaj.filtre.v1` ve `rodaj.tema`; oturum çerezi JavaScript'ten okunamıyor).
+- JavaScript kapalı ayrı bağlamda: giriş, sunucu doğrulaması, ekleme, onay sayfasıyla silme, grafikler ve filtre çalıştı; parola göster düğmesi gizli.
+- 320 ve 1440 px'te 11 sayfa: konsol hatası 0. Sayfalar iframe içinde açılmayı reddediyor (`frame-ancestors`).
+- Azaltılmış hareket: grafik sütunları animasyonsuz görünüyor, sayaç doğrudan son değeri gösteriyor.
+- Lighthouse (mobil; giriş, merkez, geçmiş, plan, takvim, masraflar, garaj, ekle): Erişilebilirlik, En iyi uygulamalar ve SEO 100. Bildirimler ve rapor sayfaları ölçülmedi. Raporlar `testler/cikti/lighthouse/`.
+- Performans izi, kontrol merkezi (4× CPU, Slow 4G, PHP yerleşik sunucu): LCP 2.171 ms, CLS 0,00. Yerleşik sunucu sıkıştırma ve önbellek yapmadığı için Apache ölçümü daha iyi olabilir; ölçülmedi.
+
+### Görsel ve işlev denetiminde bulunan ve düzeltilen sorunlar
+1. Giriş ekranında slogan sütun dışına taşıyordu; özellik metinlerinin kontrastı düşüktü.
+2. `gecmis.php` 500 hatası veriyordu: `strict_types` altında yıl anahtarı (int) `e()`'ye gönderiliyordu. Hata yarım sayfa üzerine basılıyordu; çıktı tamponlaması eklendi.
+3. Masraf grafiğinde eski HTML çubuk kuralı SVG sütunlarını sayfa genişliğine yayıyordu; kategori çubukları satır içi öğe olduğu için genişlik almıyordu.
+4. Plan sayfasında birim etiketleri giriş alanından uzak düşüyordu.
+5. Garajda araç adı tireden bölünüyordu; bölünmeyen tire ve dengeli satır kırma kullanıldı.
+6. Mobilde km cetveli etiketleri üst üste biniyordu; 760 px altında etiketler gizlendi (ayrıntı hemen alttaki listede).
+7. Rapor tablosu 320 px'te taşıyordu; ekranda yatay kaydırılabilir bölge yapıldı.
+8. Lighthouse: plakadaki turuncu "km" yazısının kontrastı 2,7:1 idi (plakaya kendi vurgu rengi verildi); geçmiş sayfasında başlık sırası h1 → h3 atlıyordu (görünmeyen h2 eklendi); meta açıklaması yoktu.
+9. HTTP testinde HTML içeren renk değeri kaydedilir sanılmıştı; sunucu bunu doğru biçimde "geçersiz karakter" olarak reddediyor. Test beklentisi düzeltildi.
+
+### MCP ve araç kullanımı
+- **Playwright:** ekran görüntüleri, işlev senaryoları, JavaScript kapalı bağlam, taşma ve konsol taraması, azaltılmış hareket.
+- **Chrome DevTools:** Lighthouse denetimleri ve performans izi.
+- **Illustrator:** bağlantı kurulamadı (ECONNREFUSED); bu aşamada gerekmedi.
+- Ücretli servis, satın alma veya uzak depoya gönderme yapılmadı.
+
+### Sıradaki
+- XAMPP Apache başlatılıp `php testler/http-test.php http://localhost/rodaj/` çalıştırılacak, ardından `bash araclar/xampp-senkron.sh --veri` ile demo verisi geri yüklenecek.
+- Bildirimler ve rapor sayfaları için Lighthouse; Apache üzerinde performans ölçümü.

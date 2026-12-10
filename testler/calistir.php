@@ -22,6 +22,7 @@ define('RODAJ_TEST_VERI_DIZINI', $geciciDizin);
 require_once __DIR__ . '/../lib/veri.php';
 require_once __DIR__ . '/../lib/dogrulama.php';
 require_once __DIR__ . '/../lib/bakim.php';
+require_once __DIR__ . '/../lib/arac.php';
 
 $sonuclar = ['gecti' => 0, 'kaldi' => 0];
 
@@ -334,8 +335,328 @@ test('eşzamanlı yazma: 6 süreç × 15 ekleme = 90 kayıt, kayıp yok', functi
 });
 
 // =============================================================================
+echo "\nSüre kuralı ve kullanıcı aralıkları (süre eşiği = " . YAKLASAN_ESIK_GUN . " gün)\n";
+// =============================================================================
+test('süre: kalan = eşik + 1 gün → güncel', fn() => esit('guncel', sure_durumu_hesapla(YAKLASAN_ESIK_GUN + 1)));
+test('süre: kalan = eşik → yaklaşan; 1 gün → yaklaşan', function () {
+    esit('yaklasan', sure_durumu_hesapla(YAKLASAN_ESIK_GUN));
+    esit('yaklasan', sure_durumu_hesapla(1));
+});
+test('süre: kalan 0 ve −1 → geciken', function () {
+    esit('geciken', sure_durumu_hesapla(0));
+    esit('geciken', sure_durumu_hesapla(-1));
+});
+test('ay ekleme ay sonunu ve artık yılı doğru taşır', function () {
+    esit('2026-02-28', tarihe_ay_ekle('2026-01-31', 1));
+    esit('2024-02-29', tarihe_ay_ekle('2024-01-31', 1));
+    esit('2026-05-10', tarihe_ay_ekle('2025-05-10', 12));
+});
+
+function tur_durumu(array $durumlar, string $tur): array
+{
+    return array_values(array_filter($durumlar, fn($d) => $d['tur'] === $tur))[0];
+}
+
+test('km uygun ama süre dolmuşsa geciken; nedeni "sure"', function () {
+    $ar = ['yag' => ['km' => 6000, 'ay' => 12]];
+    $d = tur_durumu(bakim_durumlari([kayit('yag', 1000, '2025-01-10')], 2000, YAKLASAN_ESIK_KM, $ar, '2026-02-01'), 'yag');
+    esit('geciken', $d['durum']);
+    esit('sure', $d['neden']);
+    esit('2026-01-10', $d['sonraki_tarih']);
+    esit(-22, $d['kalan_gun']);
+    esit(5000, $d['kalan_km'], 'km bilgisi de korunur');
+});
+test('km kuralı daha acilse nedeni "km"', function () {
+    $ar = ['yag' => ['km' => 6000, 'ay' => 12]];
+    $d = tur_durumu(bakim_durumlari([kayit('yag', 1000, '2026-01-10')], 7100, YAKLASAN_ESIK_KM, $ar, '2026-02-01'), 'yag');
+    esit('geciken', $d['durum']);
+    esit('km', $d['neden']);
+});
+test('süre aralığı yoksa kalan gün hesaplanmaz', function () {
+    $ar = ['zincir' => ['km' => 1000, 'ay' => null]];
+    $d = tur_durumu(bakim_durumlari([kayit('zincir', 1000, '2020-01-01')], 1100, YAKLASAN_ESIK_KM, $ar, '2026-02-01'), 'zincir');
+    esit(null, $d['kalan_gun']);
+    esit('guncel', $d['durum']);
+});
+test('aralık verilmezse eski davranış: yalnızca km, süre kuralı yok', function () {
+    $d = tur_durumu(bakim_durumlari([kayit('yag', 1000, '2015-01-01')], 2000), 'yag');
+    esit('guncel', $d['durum']);
+    esit(null, $d['aralik_ay']);
+});
+test('kullanıcı km aralığı durumu değiştirir', function () {
+    $ar = ['yag' => ['km' => 3000, 'ay' => null]];
+    $d = tur_durumu(bakim_durumlari([kayit('yag', 1000)], 3600, YAKLASAN_ESIK_KM, $ar, '2026-02-01'), 'yag');
+    esit(4000, $d['sonraki_km']);
+    esit('yaklasan', $d['durum']);
+});
+test('kayıtlı aralık yoksa varsayılanlar kullanılır', function () {
+    $a = kullanici_araliklari(['id' => 'k1']);
+    esit(6000, $a['yag']['km']);
+    esit(12, $a['yag']['ay']);
+    esit(false, $a['yag']['ozel']);
+    esit(null, $a['diger']['km']);
+});
+test('kayıtlı aralık uygulanır, bozuk tip yok sayılır', function () {
+    $a = kullanici_araliklari(['araliklar' => ['yag' => ['km' => 5000, 'ay' => null], 'zincir' => ['km' => 'çok', 'ay' => 'x']]]);
+    esit(5000, $a['yag']['km']);
+    esit(null, $a['yag']['ay']);
+    esit(true, $a['yag']['ozel']);
+    esit(1000, $a['zincir']['km']);
+});
+
+function aralik_girdisi(array $degisiklik = []): array
+{
+    $g = [];
+    foreach (varsayilan_araliklar() as $tur => $a) {
+        $g['km_' . $tur] = (string) $a['km'];
+        $g['ay_' . $tur] = $a['ay'] === null ? '' : (string) $a['ay'];
+    }
+    return array_merge($g, $degisiklik);
+}
+test('aralık formu: geçerli değerler, boş süre null olur', function () {
+    [$t, $h] = aralik_formunu_dogrula(aralik_girdisi(['km_yag' => '5000', 'ay_yag' => '']));
+    esit([], $h);
+    esit(['km' => 5000, 'ay' => null], $t['yag']);
+    dogru(!isset($t['diger']), 'aralıksız tür forma girmez');
+});
+test('aralık formu: negatif, boş, sınır dışı ve dizi değerler reddedilir', function () {
+    [$t, $h] = aralik_formunu_dogrula(aralik_girdisi(['km_yag' => '-500', 'km_zincir' => '', 'km_buji' => '50', 'ay_lastik' => '0', 'ay_buji' => '121', 'ay_yag' => ['1']]));
+    esit(null, $t);
+    dogru(strpos($h['km_yag'], 'negatif') !== false, 'negatif mesajı');
+    dogru(strpos($h['km_zincir'], 'boş') !== false, 'boş mesajı');
+    foreach (['km_buji', 'ay_lastik', 'ay_buji', 'ay_yag'] as $alan) {
+        dogru(isset($h[$alan]), "$alan reddedilmeliydi");
+    }
+});
+
+// =============================================================================
+echo "\nAraç bilgileri ve km geçmişi\n";
+// =============================================================================
+test('araç formu: geçerli değerler, plaka büyük harfe çevrilir', function () {
+    [$t, $h] = arac_formunu_dogrula(['marka' => 'Atölye', 'model' => 'N-890', 'yil' => '2024', 'plaka' => '35  rdj 281', 'renk' => 'Gri', 'motor_cc' => '890']);
+    esit([], $h);
+    esit('35 RDJ 281', $t['plaka']);
+    esit(2024, $t['yil']);
+    esit(890, $t['motor_cc']);
+});
+test('araç formu: boş alanlar kabul edilir', function () {
+    [$t, $h] = arac_formunu_dogrula(['marka' => '', 'model' => '', 'yil' => '', 'plaka' => '', 'renk' => '', 'motor_cc' => '']);
+    esit([], $h);
+    esit(null, $t['yil']);
+});
+test('araç formu: sınır dışı yıl, harfli hacim, HTML ve uzun metin reddedilir', function () {
+    [$t, $h] = arac_formunu_dogrula(['marka' => '<b>x</b>', 'model' => str_repeat('a', 61), 'yil' => '1900', 'plaka' => '35-ABC', 'renk' => '', 'motor_cc' => '9a']);
+    esit(null, $t);
+    foreach (['marka', 'model', 'yil', 'plaka', 'motor_cc'] as $alan) {
+        dogru(isset($h[$alan]), "$alan reddedilmeliydi");
+    }
+});
+test('km geçmişi: aynı gün tek kayıt, sıralı ve sınırlı', function () {
+    $g = km_gecmisine_ekle([], '2026-01-02', 100);
+    $g = km_gecmisine_ekle($g, '2026-01-01', 50);
+    $g = km_gecmisine_ekle($g, '2026-01-02', 120);
+    esit([['tarih' => '2026-01-01', 'km' => 50], ['tarih' => '2026-01-02', 'km' => 120]], $g);
+    $uzun = [];
+    for ($i = 0; $i < KM_GECMISI_SINIR + 10; $i++) {
+        $uzun = km_gecmisine_ekle($uzun, date('Y-m-d', strtotime("2020-01-01 +$i day")), $i);
+    }
+    esit(KM_GECMISI_SINIR, count($uzun));
+    esit(KM_GECMISI_SINIR + 9, $uzun[KM_GECMISI_SINIR - 1]['km']);
+});
+test('günlük km: ilk ve son noktadan hesaplanır', function () {
+    $v = gunluk_km([kayit('yag', 1000, '2026-01-01')], [['tarih' => '2026-03-02', 'km' => 1600]]);
+    esit(10.0, $v);
+});
+test('günlük km: 30 günden kısa veri veya artış yoksa tahmin yok', function () {
+    esit(null, gunluk_km([kayit('yag', 1000, '2026-01-01')], [['tarih' => '2026-01-20', 'km' => 1500]]));
+    esit(null, gunluk_km([kayit('yag', 1000, '2026-01-01'), kayit('zincir', 1000, '2026-06-01')], []));
+    esit(null, gunluk_km([], []));
+});
+test('tahmini tarih: km kuralı günlük ortalamayla, erken olan süre kuralı kazanır', function () {
+    $d = ['son_kayit' => ['id' => 'x'], 'kalan_km' => 300, 'sonraki_tarih' => null];
+    esit('2026-01-31', tahmini_bakim_tarihi($d, 10.0, '2026-01-01'));
+    $d['sonraki_tarih'] = '2026-01-15';
+    esit('2026-01-15', tahmini_bakim_tarihi($d, 10.0, '2026-01-01'));
+    $d = ['son_kayit' => ['id' => 'x'], 'kalan_km' => -50, 'sonraki_tarih' => null];
+    esit('2026-01-01', tahmini_bakim_tarihi($d, null, '2026-01-01'), 'gecikmiş bakım bugün');
+    $d = ['son_kayit' => ['id' => 'x'], 'kalan_km' => 300, 'sonraki_tarih' => null];
+    esit(null, tahmini_bakim_tarihi($d, null, '2026-01-01'), 'veri yoksa tarih uydurulmaz');
+});
+
+// =============================================================================
+echo "\nMasraf, takvim, bildirim ve arama\n";
+// =============================================================================
+$masrafOrnek = [
+    kayit('yag', 1000, '2025-12-05', 100.10), kayit('zincir', 1100, '2026-11-20', 50.25),
+    kayit('zincir', 1200, '2026-11-28', 49.75), kayit('lastik', 1300, '2024-05-01', 900.00),
+    kayit('yag', 1400, '2026-12-01', 0.0),
+];
+test('aylık masraf: son 12 ay, doğru aya ve kuruşa toplanır', function () use ($masrafOrnek) {
+    $a = aylik_masraflar($masrafOrnek, '2026-12-10');
+    esit(12, count($a));
+    esit('2026-01', $a[0]['ay']);
+    esit('2026-12', $a[11]['ay']);
+    esit(10000, $a[10]['kurus'], 'Kasım 2026 = 50,25 + 49,75');
+    esit(2, $a[10]['adet']);
+    esit(0, array_sum(array_column(array_filter($a, fn($x) => $x['ay'] === '2025-12'), 'kurus')), '12 ay dışı dahil edilmez');
+});
+test('yıllık masraf: ara yıllar 0 ile doldurulur', function () {
+    $y = yillik_masraflar([kayit('yag', 1, '2022-03-01', 10), kayit('yag', 2, '2024-03-01', 20)]);
+    esit([2022, 2023, 2024], array_column($y, 'yil'));
+    esit([1000, 0, 2000], array_column($y, 'kurus'));
+});
+test('kategori masrafı: büyükten küçüğe, oranların toplamı 1', function () use ($masrafOrnek) {
+    $k = kategori_masraflari($masrafOrnek);
+    esit('lastik', $k[0]['tur']);
+    esit(1.0, round(array_sum(array_column($k, 'oran')), 6));
+    esit(110010, toplam_kurus($masrafOrnek));
+});
+test('km başına maliyet', function () {
+    esit(10.0, km_basina_maliyet([kayit('yag', 1000, '2026-01-01', 50), kayit('yag', 2000, '2026-02-01', 50)]));
+    esit(null, km_basina_maliyet([kayit('yag', 1000)]));
+});
+test('takvim ızgarası pazartesiden başlar (Aralık 2026 salı başlar)', function () {
+    $iz = takvim_izgarasi('2026-12');
+    esit(null, $iz[0][0]);
+    esit('2026-12-01', $iz[0][1]);
+    esit(5, count($iz));
+    esit(7, count($iz[4]));
+});
+test('takvim olayları: yapılan bakım ve tahmini bakım günü', function () {
+    $kayitlar = [kayit('zincir', 1000, '2026-12-03')];
+    $durumlar = bakim_durumlari($kayitlar, 1500, YAKLASAN_ESIK_KM, ['zincir' => ['km' => 1000, 'ay' => null]], '2026-12-10');
+    $o = takvim_olaylari($kayitlar, $durumlar, 50.0, '2026-12', '2026-12-10');
+    esit('yapildi', $o['2026-12-03'][0]['tip']);
+    esit('planlandi', $o['2026-12-20'][0]['tip'], '500 km / 50 km günde = 10 gün');
+});
+test('bildirimler: yalnızca geciken ve yaklaşan; okundu işareti; yeni kayıtta yeni anahtar', function () {
+    $ar = ['yag' => ['km' => 6000, 'ay' => null], 'zincir' => ['km' => 1000, 'ay' => null], 'buji' => ['km' => 12000, 'ay' => null]];
+    $k1 = kayit('yag', 1000);
+    $d = bakim_durumlari([$k1, kayit('zincir', 6700)], 7200, YAKLASAN_ESIK_KM, $ar, '2026-02-01');
+    $b = bildirimleri_olustur($d, []);
+    esit(['yag', 'zincir'], array_column($b, 'tur'));
+    esit(2, okunmamis_sayisi($b));
+    $b2 = bildirimleri_olustur($d, [$b[0]['anahtar']]);
+    esit(1, okunmamis_sayisi($b2));
+    $k2 = kayit('yag', 1100);
+    $d3 = bakim_durumlari([$k2, kayit('zincir', 6700)], 7200, YAKLASAN_ESIK_KM, $ar, '2026-02-01');
+    dogru(bildirimleri_olustur($d3, [$b[0]['anahtar']])[0]['anahtar'] !== $b[0]['anahtar'], 'yeni kayıt yeni bildirim olmalı');
+});
+test('arama: Türkçe büyük/küçük harf duyarsız, kelimeler birlikte aranır', function () {
+    $k = [kayit('lastik', 1, '2026-01-01', 1, ['not' => 'İzmir dönüşü ön LASTİK']), kayit('yag', 2, '2026-01-01', 1, ['not' => 'izmir'])];
+    $f = ['tur' => '', 'baslangic' => '', 'bitis' => ''];
+    esit(2, count(kayitlari_filtrele($k, $f + ['q' => 'İZMİR'])));
+    esit(1, count(kayitlari_filtrele($k, $f + ['q' => 'izmir ön'])));
+    esit(1, count(kayitlari_filtrele($k, $f + ['q' => 'motor yağı'])), 'tür adında da aranır');
+    dogru(filtre_aktif_mi($f + ['q' => 'x']), 'arama filtreyi aktif yapar');
+});
+test('filtre doğrulama: arama kısaltılır, geçersiz sıralama yok sayılır', function () {
+    [$f, $u] = filtreyi_dogrula(['q' => '  ' . str_repeat('a', 150) . ' ', 'sirala' => 'rastgele']);
+    esit(ARAMA_UZUNLUK_SINIR, mb_strlen($f['q']));
+    esit('yeni', $f['sirala']);
+    esit(1, count($u));
+});
+test('sıralama: ücret ve en eski önce', function () {
+    $k = [kayit('yag', 1, '2026-01-01', 10), kayit('yag', 2, '2026-02-01', 30), kayit('yag', 3, '2026-03-01', 20)];
+    esit([30.0, 20.0, 10.0], array_column(kayitlari_sirala_secime_gore($k, 'ucret'), 'ucret'));
+    esit('2026-01-01', kayitlari_sirala_secime_gore($k, 'eski')[0]['tarih']);
+});
+
+// =============================================================================
+echo "\nAraç fotoğrafı (yükleme güvenliği)\n";
+// =============================================================================
+function test_gorsel(string $tur, int $g, int $y): string
+{
+    $im = imagecreatetruecolor($g, $y);
+    imagefilledrectangle($im, 0, 0, (int) ($g / 2), $y, imagecolorallocate($im, 255, 85, 0));
+    $yol = tempnam(sys_get_temp_dir(), 'rodaj-gorsel-');
+    $tur === 'png' ? imagepng($im, $yol) : imagejpeg($im, $yol, 90);
+    return $yol;
+}
+function yukleme(string $yol, int $hata = UPLOAD_ERR_OK, ?int $boyut = null): array
+{
+    return ['name' => 'x.jpg', 'type' => 'image/jpeg', 'tmp_name' => $yol, 'error' => $hata, 'size' => $boyut ?? (int) filesize($yol)];
+}
+/** JPEG dosyasına GPS ve yön (Orientation = 6) içeren bir EXIF bloğu ekler. */
+function exif_ekle(string $yol): void
+{
+    $tiff = "II*\x00" . pack('V', 8) . pack('v', 2)
+        . pack('vvVvv', 0x0112, 3, 1, 6, 0)          // Orientation = 6 (90° döndür)
+        . pack('vvVV', 0x8825, 4, 1, 38)               // GPS IFD işaretçisi
+        . pack('V', 0)
+        . pack('v', 1) . pack('vvVV', 0x0001, 2, 2, 0x4E) . pack('V', 0); // GPSLatitudeRef = "N"
+    $app1 = "Exif\x00\x00" . $tiff . 'GPS-GIZLI-KONUM';
+    $icerik = (string) file_get_contents($yol);
+    file_put_contents($yol, "\xFF\xD8\xFF\xE1" . pack('n', strlen($app1) + 2) . $app1 . substr($icerik, 2));
+}
+
+$fotoId = 'a1b2c3d4e5f6a7b8';
+test('JPEG: kaydedilir, uzun kenar ' . FOTO_UZUN_KENAR . ' px, EXIF/GPS silinir, yön uygulanır', function () use ($fotoId) {
+    $yol = test_gorsel('jpeg', 2400, 1200);
+    exif_ekle($yol);
+    dogru(strpos((string) file_get_contents($yol), 'GPS-GIZLI-KONUM') !== false, 'test dosyası EXIF içermeli');
+    $ad = foto_kaydet(yukleme($yol), $fotoId, false);
+    $kayitli = (string) foto_yolu($ad);
+    dogru(foto_adi_gecerli_mi($ad) && strpos($ad, $fotoId . '-') === 0, 'dosya adı sunucuda üretilmeli');
+    [$g, $y] = getimagesize($kayitli);
+    esit([800, 1600], [$g, $y], 'Orientation 6 → dikey');
+    $icerik = (string) file_get_contents($kayitli);
+    dogru(strpos($icerik, 'Exif') === false && strpos($icerik, 'GPS-GIZLI-KONUM') === false, 'EXIF kaydedilmemeli');
+    unlink($yol);
+});
+test('PNG kabul edilir ve JPEG olarak kaydedilir', function () use ($fotoId) {
+    $yol = test_gorsel('png', 400, 300);
+    $ad = foto_kaydet(yukleme($yol), $fotoId, false);
+    esit(IMAGETYPE_JPEG, getimagesize((string) foto_yolu($ad))[2]);
+    unlink($yol);
+});
+test('uzantısı .jpg olan metin dosyası reddedilir', function () use ($fotoId) {
+    $yol = tempnam(sys_get_temp_dir(), 'rodaj-sahte-');
+    file_put_contents($yol, "<?php echo 'saldırı'; ?>");
+    $h = istisna_bekle(FotoHatasi::class, fn() => foto_kaydet(yukleme($yol), $fotoId, false));
+    dogru(strpos($h->getMessage(), 'JPEG, PNG') !== false, $h->getMessage());
+    unlink($yol);
+});
+test('JPEG başlıklı ama bozuk/çok parçalı dosya ve GIF reddedilir', function () use ($fotoId) {
+    $yol = tempnam(sys_get_temp_dir(), 'rodaj-gif-');
+    $im = imagecreatetruecolor(300, 300);
+    imagegif($im, $yol);
+    istisna_bekle(FotoHatasi::class, fn() => foto_kaydet(yukleme($yol), $fotoId, false));
+    file_put_contents($yol, "\xFF\xD8\xFF\xE0" . str_repeat('A', 500));
+    istisna_bekle(FotoHatasi::class, fn() => foto_kaydet(yukleme($yol), $fotoId, false));
+    unlink($yol);
+});
+test('boyut sınırı, çok küçük görüntü ve yükleme hata kodu', function () use ($fotoId) {
+    $yol = test_gorsel('jpeg', 400, 300);
+    $h = istisna_bekle(FotoHatasi::class, fn() => foto_kaydet(yukleme($yol, UPLOAD_ERR_OK, FOTO_UST_BAYT + 1), $fotoId, false));
+    dogru(strpos($h->getMessage(), 'MB') !== false, $h->getMessage());
+    $h = istisna_bekle(FotoHatasi::class, fn() => foto_kaydet(yukleme($yol, UPLOAD_ERR_INI_SIZE), $fotoId, false));
+    dogru(strpos($h->getMessage(), 'büyük') !== false, $h->getMessage());
+    unlink($yol);
+    $kucuk = test_gorsel('jpeg', 100, 100);
+    istisna_bekle(FotoHatasi::class, fn() => foto_kaydet(yukleme($kucuk), $fotoId, false));
+    unlink($kucuk);
+    istisna_bekle(FotoHatasi::class, fn() => foto_kaydet(['error' => [0]], $fotoId, false));
+});
+test('fotoğraf adı yol içeremez', function () {
+    esit(null, foto_yolu('../kullanicilar.json'));
+    esit(null, foto_yolu('a1b2c3d4e5f6a7b8-a1b2c3d4e5f6a7b8.php'));
+    dogru(foto_yolu('a1b2c3d4e5f6a7b8-a1b2c3d4e5f6a7b8.jpg') !== null, 'geçerli ad');
+});
+test('kullanıcı kaydında yanlış tipte araç alanı veri hatası sayılır', function () {
+    istisna_bekle(VeriHatasi::class, fn() => veri_yapisini_dogrula('kullanicilar', ['kullanicilar' => [['id' => 'a', 'eposta' => 'b', 'parola_hash' => 'c', 'ad' => 'd', 'arac' => 'metin']]]));
+    veri_yapisini_dogrula('kullanicilar', ['kullanicilar' => [['id' => 'a', 'eposta' => 'b', 'parola_hash' => 'c', 'ad' => 'd']]]);
+});
+
+// =============================================================================
 // Temizlik ve sonuç
 // =============================================================================
+foreach (glob($geciciDizin . '/fotograflar/{,.}*', GLOB_BRACE) ?: [] as $dosya) {
+    if (is_file($dosya)) {
+        unlink($dosya);
+    }
+}
+@rmdir($geciciDizin . '/fotograflar');
 foreach (glob($geciciDizin . '/{,.}*', GLOB_BRACE) ?: [] as $dosya) {
     if (is_file($dosya)) {
         unlink($dosya);

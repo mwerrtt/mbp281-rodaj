@@ -33,25 +33,52 @@ const PAROLA_SECENEKLERI = ['cost' => 12];
 /** Aralıkların örnek olduğunu kullanıcıya gösteren ortak metin. */
 const ARALIK_UYARI_METNI = 'Bakım aralıkları örnek değerlerdir; motosikletinizin üretici bakım kılavuzunun yerini tutmaz.';
 
+/** Süre kuralı: kalan gün bu değere eşit veya daha az ise bakım "yaklaşan" sayılır. */
+const YAKLASAN_ESIK_GUN = 30;
+
+/** Kullanıcının düzenleyebileceği aralık sınırları */
+const ARALIK_KM_ALT = 100;
+const ARALIK_KM_UST = 100000;
+const ARALIK_AY_UST = 120;
+
+/** Tahmini bakım tarihi için en az bu kadar günlük kullanım verisi gerekir. */
+const TAHMIN_EN_AZ_GUN = 30;
+
+/** km geçmişinde tutulacak en fazla kayıt */
+const KM_GECMISI_SINIR = 200;
+
+/** Araç fotoğrafı */
+const FOTO_UST_BAYT   = 8 * 1024 * 1024;  // 8 MB (tarayıcı büyük fotoğrafı yüklemeden önce küçültür)
+const FOTO_UST_PIKSEL = 40000000;         // 40 megapiksel
+const FOTO_UZUN_KENAR = 1600;             // kaydedilen görüntünün en uzun kenarı (px)
+const FOTO_KALITE     = 82;               // JPEG kalitesi
+
+/** Arama metni sınırı */
+const ARAMA_UZUNLUK_SINIR = 100;
+
 /**
  * Bakım türleri.
  *  - etiket    : arayüzde görünen ad
  *  - aralik_km : örnek bakım aralığı (null = uyarı hesabına girmez)
- *  - parcalar  : 3D modelde ilişkili düğüm adları
+ *  - aralik_ay : örnek süre aralığı (null = yalnızca kilometreye bakılır)
+ *  - ikon      : assets/img/ikonlar.svg içindeki sembol
  *
- * @return array<string, array{etiket: string, aralik_km: ?int, parcalar: string[]}>
+ * Kullanıcı kendi aralıklarını Bakım planı sayfasından değiştirebilir; bu
+ * değerler yalnızca başlangıç önerisidir.
+ *
+ * @return array<string, array{etiket: string, aralik_km: ?int, aralik_ay: ?int, ikon: string}>
  */
 function bakim_turleri(): array
 {
     return [
-        'yag'           => ['etiket' => 'Motor yağı',    'aralik_km' => 6000,  'parcalar' => ['motor']],
-        'yag_filtresi'  => ['etiket' => 'Yağ filtresi',  'aralik_km' => 12000, 'parcalar' => ['motor']],
-        'zincir'        => ['etiket' => 'Zincir bakımı', 'aralik_km' => 1000,  'parcalar' => ['zincir']],
-        'lastik'        => ['etiket' => 'Lastik',        'aralik_km' => 12000, 'parcalar' => ['teker_on', 'teker_arka']],
-        'balata'        => ['etiket' => 'Fren balatası', 'aralik_km' => 10000, 'parcalar' => ['fren_on', 'fren_arka']],
-        'hava_filtresi' => ['etiket' => 'Hava filtresi', 'aralik_km' => 12000, 'parcalar' => ['motor']],
-        'buji'          => ['etiket' => 'Buji',          'aralik_km' => 12000, 'parcalar' => ['motor']],
-        'diger'         => ['etiket' => 'Diğer',         'aralik_km' => null,  'parcalar' => []],
+        'yag'           => ['etiket' => 'Motor yağı',    'aralik_km' => 6000,  'aralik_ay' => 12,   'ikon' => 'yag'],
+        'yag_filtresi'  => ['etiket' => 'Yağ filtresi',  'aralik_km' => 12000, 'aralik_ay' => 24,   'ikon' => 'filtre'],
+        'zincir'        => ['etiket' => 'Zincir bakımı', 'aralik_km' => 1000,  'aralik_ay' => null, 'ikon' => 'zincir'],
+        'lastik'        => ['etiket' => 'Lastik',        'aralik_km' => 12000, 'aralik_ay' => 60,   'ikon' => 'lastik'],
+        'balata'        => ['etiket' => 'Fren balatası', 'aralik_km' => 10000, 'aralik_ay' => null, 'ikon' => 'fren'],
+        'hava_filtresi' => ['etiket' => 'Hava filtresi', 'aralik_km' => 12000, 'aralik_ay' => 24,   'ikon' => 'hava'],
+        'buji'          => ['etiket' => 'Buji',          'aralik_km' => 12000, 'aralik_ay' => 24,   'ikon' => 'buji'],
+        'diger'         => ['etiket' => 'Diğer',         'aralik_km' => null,  'aralik_ay' => null, 'ikon' => 'anahtar'],
     ];
 }
 
@@ -66,4 +93,10 @@ function veri_dizini(): string
         return (string) constant('RODAJ_TEST_VERI_DIZINI');
     }
     return dirname(__DIR__) . DIRECTORY_SEPARATOR . 'data';
+}
+
+/** Araç fotoğraflarının klasörü (veri klasörü içinde, web'e kapalı). */
+function foto_dizini(): string
+{
+    return veri_dizini() . DIRECTORY_SEPARATOR . 'fotograflar';
 }

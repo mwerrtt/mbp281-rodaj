@@ -1,8 +1,8 @@
 {
     "kayitlar": [
         {
-            "id": "d0d5d7aab154df92",
-            "kullanici_id": "b0c4e2a1a1d89053",
+            "id": "a49c80f924c1e766",
+            "kullanici_id": "90c88b8367e6518f",
             "tur": "yag",
             "tarih": "2024-05-18",
             "km": 1000,
@@ -12,8 +12,8 @@
             "guncelleme": "2024-05-18T19:10:00+03:00"
         },
         {
-            "id": "c7296d63635c5015",
-            "kullanici_id": "b0c4e2a1a1d89053",
+            "id": "af329cc96c232e78",
+            "kullanici_id": "90c88b8367e6518f",
             "tur": "yag_filtresi",
             "tarih": "2024-05-18",
             "km": 1000,
@@ -23,8 +23,8 @@
             "guncelleme": "2024-05-18T19:11:00+03:00"
         },
         {
-            "id": "4c8df7f38e473417",
-            "kullanici_id": "b0c4e2a1a1d89053",
+            "id": "cc318c3fb1439bb5",
+            "kullanici_id": "90c88b8367e6518f",
             "tur": "zincir",
             "tarih": "2024-06-09",
             "km": 1950,
@@ -34,8 +34,8 @@
             "guncelleme": "2024-06-09T19:12:00+03:00"
         },
         {
-            "id": "273e503c05c82b15",
-            "kullanici_id": "b0c4e2a1a1d89053",
+            "id": "ba2c3a62d1232f89",
+            "kullanici_id": "90c88b8367e6518f",
             "tur": "zincir",
             "tarih": "2024-07-06",
             "km": 3080,
@@ -45,8 +45,8 @@
             "guncelleme": "2024-07-06T19:13:00+03:00"
         },
         {
-            "id": "fec690d663009bf6",
-            "kullanici_id": "b0c4e2a1a1d89053",
+            "id": "070cddeb33031f61",
+            "kullanici_id": "90c88b8367e6518f",
             "tur": "zincir",
             "tarih": "2024-08-03",
             "km": 4150,
@@ -56,8 +56,8 @@
             "guncelleme": "2024-08-03T19:14:00+03:00"
         },
         {
-            "id": "f5159f2880ef794b",
-            "kullanici_id": "b0c4e2a1a1d89053",
+            "id": "6614c0a71b20d9bb",
+            "kullanici_id": "90c88b8367e6518f",
             "tur": "yag",
             "tarih": "2024-08-31",
             "km": 6950,
@@ -67,8 +67,8 @@
             "guncelleme": "2024-08-31T19:15:00+03:00"
         },
         {
-            "id": "3b2660df6d8dc087",
-            "kullanici_id": "b0c4e2a1a1d89053",
+            "id": "7a4c51321c3c219a",
+            "kullanici_id": "90c88b8367e6518f",
             "tur": "zincir",
             "tarih": "2024-09-01",
             "km": 7050,
@@ -78,8 +78,8 @@
             "guncelleme": "2024-09-01T19:16:00+03:00"
         },
         {
-            "id": "f556163a8d7f34b2",
-            "kullanici_id": "b0c4e2a1a1d89053",
+            "id": "2714ca2644059f9a",
+            "kullanici_id": "90c88b8367e6518f",
             "tur": "zincir",
             "tarih": "2024-10-12",
             "km": 8200,
@@ -89,8 +89,8 @@
             "guncelleme": "2024-10-12T19:17:00+03:00"
         },
         {
-            "id": "5399040e710e4f05",
-            "kullanici_id": "b0c4e2a1a1d89053",
+            "id": "f32c74503802f5f6",
+            "kullanici_id": "90c88b8367e6518f",
             "tur": "diger",
             "tarih": "2024-11-16",
             "km": 9100,
@@ -100,8 +100,8 @@
             "guncelleme": "2024-11-16T19:18:00+03:00"
         },
         {
-            "id": "81e3b9209529a287",
-            "kullanici_id": "b0c4e2a1a1d89053",
+            "id": "a26dc156d39deca6",
+            "kullanici_id": "90c88b8367e6518f",
             "tur": "zincir",
             "tarih": "2025-03-22",
             "km": 9400,
@@ -111,8 +111,8 @@
             "guncelleme": "2025-03-22T19:19:00+03:00"
         },
         {
-            "id": "39fec90ee33243f9",
-            "kullanici_id": "b0c4e2a1a1d89053",
+            "id": "c5ec8849c7f676cb",
+            "kullanici_id": "90c88b8367e6518f",
             "tur": "zincir",
             "tarih": "2025-04-19",
             "km": 10600,
@@ -122,8 +122,8 @@
             "guncelleme": "2025-04-19T19:20:00+03:00"
         },
         {
-            "id": "8f4930e234248361",
-            "kullanici_id": "b0c4e2a1a1d89053",
+            "id": "3d106401ea9b5e40",
+            "kullanici_id": "90c88b8367e6518f",
             "tur": "yag",
             "tarih": "2025-05-10",
             "km": 12050,
@@ -133,8 +133,8 @@
             "guncelleme": "2025-05-10T19:21:00+03:00"
         },
         {
-            "id": "db84c5228afd17d0",
-            "kullanici_id": "b0c4e2a1a1d89053",
+            "id": "b4e3745cce4b9ca4",
+            "kullanici_id": "90c88b8367e6518f",
             "tur": "yag_filtresi",
             "tarih": "2025-05-10",
             "km": 12050,
@@ -144,8 +144,8 @@
             "guncelleme": "2025-05-10T19:22:00+03:00"
         },
         {
-            "id": "23df560da8e3fcd4",
-            "kullanici_id": "b0c4e2a1a1d89053",
+            "id": "c0b11c1140e56bcc",
+            "kullanici_id": "90c88b8367e6518f",
             "tur": "hava_filtresi",
             "tarih": "2025-05-31",
             "km": 12600,
@@ -155,8 +155,8 @@
             "guncelleme": "2025-05-31T19:23:00+03:00"
         },
         {
-            "id": "9cb6baef71f72b7c",
-            "kullanici_id": "b0c4e2a1a1d89053",
+            "id": "f0386fb86e4aec46",
+            "kullanici_id": "90c88b8367e6518f",
             "tur": "zincir",
             "tarih": "2025-05-31",
             "km": 12600,
@@ -166,8 +166,8 @@
             "guncelleme": "2025-05-31T19:24:00+03:00"
         },
         {
-            "id": "a06d80a557cfd903",
-            "kullanici_id": "b0c4e2a1a1d89053",
+            "id": "1f5791363abd10b3",
+            "kullanici_id": "90c88b8367e6518f",
             "tur": "lastik",
             "tarih": "2025-06-21",
             "km": 13400,
@@ -177,8 +177,8 @@
             "guncelleme": "2025-06-21T19:25:00+03:00"
         },
         {
-            "id": "eae12a6a3618acc5",
-            "kullanici_id": "b0c4e2a1a1d89053",
+            "id": "a3dee31a0a278e1f",
+            "kullanici_id": "90c88b8367e6518f",
             "tur": "zincir",
             "tarih": "2025-07-12",
             "km": 13700,
@@ -188,8 +188,8 @@
             "guncelleme": "2025-07-12T19:26:00+03:00"
         },
         {
-            "id": "1e139a5434032002",
-            "kullanici_id": "b0c4e2a1a1d89053",
+            "id": "f14f22e34d7b5b34",
+            "kullanici_id": "90c88b8367e6518f",
             "tur": "balata",
             "tarih": "2025-08-02",
             "km": 14700,
@@ -199,8 +199,8 @@
             "guncelleme": "2025-08-02T19:27:00+03:00"
         },
         {
-            "id": "fa1134b1f56573e9",
-            "kullanici_id": "b0c4e2a1a1d89053",
+            "id": "b1de085d95cde0aa",
+            "kullanici_id": "90c88b8367e6518f",
             "tur": "zincir",
             "tarih": "2025-08-23",
             "km": 15900,
@@ -210,8 +210,8 @@
             "guncelleme": "2025-08-23T19:28:00+03:00"
         },
         {
-            "id": "c00bb3c2cc6ee702",
-            "kullanici_id": "b0c4e2a1a1d89053",
+            "id": "88ffe101bc9b9c69",
+            "kullanici_id": "90c88b8367e6518f",
             "tur": "zincir",
             "tarih": "2025-09-27",
             "km": 17050,
@@ -221,8 +221,8 @@
             "guncelleme": "2025-09-27T19:29:00+03:00"
         },
         {
-            "id": "e68361a5e22ca975",
-            "kullanici_id": "b0c4e2a1a1d89053",
+            "id": "dd11887aff04c89b",
+            "kullanici_id": "90c88b8367e6518f",
             "tur": "zincir",
             "tarih": "2025-10-25",
             "km": 18500,
@@ -232,8 +232,8 @@
             "guncelleme": "2025-10-25T19:30:00+03:00"
         },
         {
-            "id": "265e1ceb0ceac7db",
-            "kullanici_id": "b0c4e2a1a1d89053",
+            "id": "c91169c7fd3030ff",
+            "kullanici_id": "90c88b8367e6518f",
             "tur": "diger",
             "tarih": "2025-11-15",
             "km": 18900,
@@ -243,8 +243,8 @@
             "guncelleme": "2025-11-15T19:31:00+03:00"
         },
         {
-            "id": "26ded57125b3e889",
-            "kullanici_id": "b0c4e2a1a1d89053",
+            "id": "b2c94462d95e7c8e",
+            "kullanici_id": "90c88b8367e6518f",
             "tur": "yag",
             "tarih": "2026-03-14",
             "km": 19980,
@@ -254,8 +254,8 @@
             "guncelleme": "2026-03-14T19:32:00+03:00"
         },
         {
-            "id": "2340970b2d10a449",
-            "kullanici_id": "b0c4e2a1a1d89053",
+            "id": "2c21985729b35989",
+            "kullanici_id": "90c88b8367e6518f",
             "tur": "zincir",
             "tarih": "2026-03-14",
             "km": 19980,
@@ -265,8 +265,8 @@
             "guncelleme": "2026-03-14T19:33:00+03:00"
         },
         {
-            "id": "1013afaac851105d",
-            "kullanici_id": "b0c4e2a1a1d89053",
+            "id": "c8593ff39c3fa8a6",
+            "kullanici_id": "90c88b8367e6518f",
             "tur": "zincir",
             "tarih": "2026-04-25",
             "km": 21100,
@@ -276,8 +276,8 @@
             "guncelleme": "2026-04-25T19:34:00+03:00"
         },
         {
-            "id": "ada355bd6599b314",
-            "kullanici_id": "b0c4e2a1a1d89053",
+            "id": "8417508a8910ac90",
+            "kullanici_id": "90c88b8367e6518f",
             "tur": "zincir",
             "tarih": "2026-06-06",
             "km": 22150,
@@ -287,8 +287,8 @@
             "guncelleme": "2026-06-06T19:35:00+03:00"
         },
         {
-            "id": "6cea3964be65634f",
-            "kullanici_id": "b0c4e2a1a1d89053",
+            "id": "353bedca04765117",
+            "kullanici_id": "90c88b8367e6518f",
             "tur": "zincir",
             "tarih": "2026-07-18",
             "km": 23050,
@@ -298,8 +298,8 @@
             "guncelleme": "2026-07-18T19:36:00+03:00"
         },
         {
-            "id": "3b0a79c5aeb9e294",
-            "kullanici_id": "b0c4e2a1a1d89053",
+            "id": "63367cdefe2b59f1",
+            "kullanici_id": "90c88b8367e6518f",
             "tur": "zincir",
             "tarih": "2026-08-29",
             "km": 23950,
@@ -309,8 +309,8 @@
             "guncelleme": "2026-08-29T19:37:00+03:00"
         },
         {
-            "id": "21bb6d658c18d337",
-            "kullanici_id": "b0c4e2a1a1d89053",
+            "id": "6568f59674ccd7d5",
+            "kullanici_id": "90c88b8367e6518f",
             "tur": "diger",
             "tarih": "2026-10-03",
             "km": 24200,

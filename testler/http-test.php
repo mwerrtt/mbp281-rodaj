@@ -5,8 +5,10 @@
  *   php testler/http-test.php http://127.0.0.1:8765/
  *   php testler/http-test.php http://localhost/rodaj/
  *
- * Test kendi eklediği kayıtları sonunda siler. Yalnızca sentetik demo verisiyle
- * çalışan bir kopyaya karşı çalıştırın.
+ * Test kendi eklediği kayıtları sonunda siler; aralıkları örnek değerlere döndürür.
+ * Fotoğraf testi demo araç fotoğrafını yeni bir sentetik görüntüyle değiştirir.
+ * Yalnızca sentetik demo verisiyle çalışan bir kopyaya karşı çalıştırın
+ * (testler/http-calistir.sh bunu otomatik yapar).
  */
 
 declare(strict_types=1);
@@ -51,7 +53,7 @@ final class Istemci
     }
 
     /** @return array{kod:int, govde:string, basliklar:array<string,string[]>} */
-    public function istek(string $yol, string $yontem = 'GET', array $alanlar = []): array
+    public function istek(string $yol, string $yontem = 'GET', array $alanlar = [], array $dosyalar = []): array
     {
         $ch = curl_init($this->taban . ltrim($yol, '/'));
         $basliklar = [];
@@ -76,7 +78,14 @@ final class Istemci
             curl_setopt($ch, CURLOPT_COOKIE, implode('; ', $cerez));
         }
         if ($yontem === 'POST') {
-            curl_setopt($ch, CURLOPT_POSTFIELDS, http_build_query($alanlar));
+            if ($dosyalar !== []) {
+                foreach ($dosyalar as $ad => [$yolu, $tip, $dosyaAdi]) {
+                    $alanlar[$ad] = new CURLFile($yolu, $tip, $dosyaAdi);
+                }
+                curl_setopt($ch, CURLOPT_POSTFIELDS, $alanlar); // multipart/form-data
+            } else {
+                curl_setopt($ch, CURLOPT_POSTFIELDS, http_build_query($alanlar));
+            }
         }
         $govde = curl_exec($ch);
         if ($govde === false) {
@@ -127,6 +136,7 @@ $yasakYollar = [
     'lib/veri.php', 'lib/ayarlar.php', 'lib/', 'testler/calistir.php', 'araclar/demo-veri-olustur.php',
     'tasarim/', '.gitignore', '.htaccess', '.git/HEAD', '.git/config',
     'README.md', 'CLAUDE.md', 'GELISTIRME_PLANI.md', 'router.php', 'assets/', 'assets/css/',
+    'data/fotograflar/', 'data/fotograflar/0123456789abcdef-0123456789abcdef.jpg', 'arsiv/', 'package.json',
     'DATA/bakim.json', 'data%2Fbakim.json', 'data/bakim.json%00.php', 'assets/../data/bakim.json',
 ];
 foreach ($yasakYollar as $yol) {
@@ -142,13 +152,19 @@ foreach ($yasakYollar as $yol) {
 // =============================================================================
 echo "\nOturumsuz erişim\n";
 // =============================================================================
-foreach (['index.php', '', 'ekle.php', 'duzenle.php?id=aaaaaaaaaaaaaaaa', 'sil.php?id=aaaaaaaaaaaaaaaa'] as $yol) {
+foreach (['index.php', '', 'ekle.php', 'duzenle.php?id=aaaaaaaaaaaaaaaa', 'sil.php?id=aaaaaaaaaaaaaaaa',
+          'gecmis.php', 'plan.php', 'takvim.php', 'masraflar.php', 'garaj.php', 'bildirimler.php', 'rapor.php', 'disa-aktar.php'] as $yol) {
     test("oturumsuz GET /$yol giriş sayfasına yönlenir", function () use ($anonim, $yol) {
         $y = $anonim->istek($yol);
         dogru(in_array($y['kod'], [302, 303], true) && strpos(konum($y), 'giris.php') !== false, "HTTP {$y['kod']} " . konum($y));
     });
 }
-foreach (['ekle.php', 'sil.php', 'duzenle.php', 'index.php'] as $yol) {
+test('oturumsuz foto.php 403 döner, görüntü vermez', function () use ($anonim) {
+    $y = $anonim->istek('foto.php');
+    dogru($y['kod'] === 403, "HTTP {$y['kod']}");
+    dogru(strpos($y['basliklar']['content-type'][0] ?? '', 'image/') === false, 'görüntü gönderildi');
+});
+foreach (['ekle.php', 'sil.php', 'duzenle.php', 'index.php', 'plan.php', 'garaj.php', 'bildirimler.php'] as $yol) {
     test("oturumsuz POST /$yol reddedilir (403)", function () use ($anonim, $yol) {
         $y = $anonim->istek($yol, 'POST', ['tur' => 'yag', 'tarih' => '2025-01-01', 'km' => '1', 'ucret' => '1', 'id' => 'aaaaaaaaaaaaaaaa']);
         dogru($y['kod'] === 403, "HTTP {$y['kod']}");
@@ -193,10 +209,17 @@ test('doğru bilgilerle giriş: oturum kimliği yenilenir, çerez HttpOnly + Sam
     dogru(stripos($cerez, 'httponly') !== false, 'HttpOnly yok: ' . $cerez);
     dogru(stripos($cerez, 'samesite=lax') !== false, 'SameSite=Lax yok: ' . $cerez);
 });
-test('panel açılır, durumlar ve iki ayrı özet görünür', function () use ($oturum) {
+test('kontrol merkezi açılır: güncel km, durumlar ve uyarı notu görünür', function () use ($oturum) {
     $y = $oturum->istek('index.php');
     dogru($y['kod'] === 200, "HTTP {$y['kod']}");
-    foreach (['data-ozet="tum"', 'data-ozet="filtreli"', 'Tüm kayıtlar', 'Filtrelenmiş kayıtlar', 'Bakım durumu', 'Kayıt yok', 'örnek değerlerdir'] as $metin) {
+    foreach (['Kontrol merkezi', 'Güncel kilometre', '24.350', 'Sıradaki bakımlar', 'Gecikti', 'Kayıt yok', 'örnek değerlerdir'] as $metin) {
+        dogru(strpos($y['govde'], $metin) !== false, "'$metin' bulunamadı");
+    }
+});
+test('geçmiş sayfasında tüm ve filtrelenmiş kayıt özetleri ayrı görünür', function () use ($oturum) {
+    $y = $oturum->istek('gecmis.php');
+    dogru($y['kod'] === 200, "HTTP {$y['kod']}");
+    foreach (['data-ozet="tum"', 'data-ozet="filtreli"', 'Tüm kayıtlar', 'Filtrelenmiş kayıtlar', 'data-filtre-formu'] as $metin) {
         dogru(strpos($y['govde'], $metin) !== false, "'$metin' bulunamadı");
     }
 });
@@ -232,7 +255,7 @@ test('geçersiz veri 422 ve Türkçe alan mesajları döndürür, kayıt eklenme
     foreach (['Geçersiz bakım türü', 'Geçerli bir tarih', 'Kilometre negatif olamaz', 'Ücret negatif olamaz'] as $m) {
         dogru(strpos($y['govde'], $m) !== false, "'$m' mesajı yok");
     }
-    dogru(strpos($oturum->istek('index.php')['govde'], $isaret) === false, 'geçersiz kayıt eklenmiş');
+    dogru(strpos($oturum->istek('gecmis.php')['govde'], $isaret) === false, 'geçersiz kayıt eklenmiş');
 });
 test('GET ile silme yapılamaz (yalnızca onay sayfası)', function () use ($oturum) {
     $y = $oturum->istek('sil.php');
@@ -243,7 +266,7 @@ test('geçerli kayıt eklenir (HTML içeren not dahil) ve kalıcıdır', functio
     $not = $isaret . ' <script>alert("xss")</script> & "tırnak"';
     $y = $oturum->istek('ekle.php', 'POST', ['csrf' => $jeton, 'tur' => 'buji', 'tarih' => '2025-06-01', 'km' => '15000', 'ucret' => '480,50', 'not' => $not]);
     dogru(in_array($y['kod'], [302, 303], true), "HTTP {$y['kod']}");
-    $panel = $oturum->istek('index.php?tur=buji')['govde'];
+    $panel = $oturum->istek('gecmis.php?tur=buji')['govde'];
     dogru(strpos($panel, $isaret) !== false, 'kayıt listede yok');
     dogru(strpos($panel, '<script>alert("xss")</script>') === false, 'not escape edilmemiş (XSS)');
     dogru(strpos($panel, '&lt;script&gt;') !== false, 'escape edilmiş metin yok');
@@ -254,16 +277,79 @@ test('geçerli kayıt eklenir (HTML içeren not dahil) ve kalıcıdır', functio
     dogru($eklenenId !== null, 'eklenen kaydın id\'si bulunamadı');
 });
 test('filtre toplamı yalnızca filtrelenen kayıtları içerir', function () use ($oturum) {
-    $panel = $oturum->istek('index.php?tur=buji&baslangic=2025-06-01&bitis=2025-06-01')['govde'];
+    $panel = $oturum->istek('gecmis.php?tur=buji&baslangic=2025-06-01&bitis=2025-06-01')['govde'];
     dogru(preg_match('/data-ozet="filtreli">\s*<h3 class="ozet-baslik">Filtrelenmiş kayıtlar<\/h3>\s*<p class="ozet-deger" data-toplam>480,50 ₺/u', $panel) === 1, 'filtrelenmiş toplam 480,50 ₺ değil');
 });
 test('düzenleme: id değişmez, değer güncellenir', function () use ($oturum, &$eklenenId) {
     dogru($eklenenId !== null, 'önceki test başarısız');
     $jeton = $oturum->csrf('duzenle.php?id=' . $eklenenId);
-    $y = $oturum->istek('duzenle.php', 'POST', ['csrf' => $jeton, 'id' => $eklenenId, 'tur' => 'buji', 'tarih' => '2025-06-02', 'km' => '15010', 'ucret' => '500', 'not' => 'güncellendi']);
+    $y = $oturum->istek('duzenle.php', 'POST', ['csrf' => $jeton, 'id' => $eklenenId, 'tur' => 'buji', 'tarih' => '2025-06-02', 'km' => '15010', 'ucret' => '500', 'not' => '=SUM(1+1) güncellendi']);
     dogru(in_array($y['kod'], [302, 303], true), "HTTP {$y['kod']}");
     $form = $oturum->istek('duzenle.php?id=' . $eklenenId)['govde'];
     dogru(strpos($form, 'value="15010"') !== false, 'km güncellenmemiş');
+});
+test('metin araması notta Türkçe büyük/küçük harf duyarsız eşleşir', function () use ($oturum, $isaret) {
+    $panel = $oturum->istek('gecmis.php?q=' . rawurlencode('GÜNCELLENDİ'))['govde'];
+    dogru(strpos($panel, '=SUM(1+1) güncellendi') !== false, 'arama düzenlenen kaydı bulmadı');
+    $bos = $oturum->istek('gecmis.php?q=' . rawurlencode('bu-metin-hicbir-kayitta-yok'))['govde'];
+    dogru(strpos($bos, 'Bu filtreye uyan kayıt yok') !== false, 'boş arama durumu gösterilmedi');
+});
+test('geçersiz filtre değerleri 200 döner ve yok sayılır (hata ayrıntısı yok)', function () use ($oturum) {
+    $y = $oturum->istek('gecmis.php?tur=nitro&baslangic=2026-02-30&sirala=' . rawurlencode('<x>'));
+    dogru($y['kod'] === 200 && stripos($y['govde'], 'Fatal') === false, "HTTP {$y['kod']}");
+    dogru(strpos($y['govde'], '<x>') === false, 'ham değer sayfaya yazıldı');
+});
+test('dönüş adresi beyaz listededir (açık yönlendirme yok)', function () use ($oturum) {
+    $jeton = $oturum->csrf('ekle.php');
+    $y = $oturum->istek('ekle.php', 'POST', ['csrf' => $jeton, 'donus' => 'https://kotu.example/', 'tur' => 'diger', 'tarih' => '2025-01-02', 'km' => '100', 'ucret' => '1', 'not' => 'YONLENDIRME-TESTI']);
+    dogru(in_array($y['kod'], [302, 303], true), "HTTP {$y['kod']}");
+    dogru(strpos(konum($y), 'kotu.example') === false && strpos(konum($y), 'gecmis.php') !== false, 'yönlendirme: ' . konum($y));
+    $liste = $oturum->istek('gecmis.php?q=YONLENDIRME-TESTI')['govde'];
+    if (preg_match('/duzenle\.php\?id=([a-f0-9]{16})/', $liste, $m)) {
+        $j = $oturum->csrf('gecmis.php');
+        $oturum->istek('sil.php', 'POST', ['csrf' => $j, 'id' => $m[1]]);
+    }
+});
+test('CSV: UTF-8 BOM, noktalı virgül ayraç, formül enjeksiyonu engellenir', function () use ($oturum) {
+    $y = $oturum->istek('disa-aktar.php');
+    dogru($y['kod'] === 200, "HTTP {$y['kod']}");
+    dogru(strpos($y['basliklar']['content-type'][0] ?? '', 'text/csv') !== false, 'Content-Type text/csv değil');
+    dogru(strpos($y['basliklar']['content-disposition'][0] ?? '', 'attachment') !== false, 'indirme başlığı yok');
+    dogru(strncmp($y['govde'], "\xEF\xBB\xBF", 3) === 0, 'BOM yok');
+    $satirlar = preg_split('/\r?\n/', trim(substr($y['govde'], 3)));
+    dogru(substr_count($satirlar[0], ';') >= 4, 'ayraç noktalı virgül değil: ' . $satirlar[0]);
+    dogru(strpos($y['govde'], "'=SUM(1+1)") !== false, 'formül hücresi korunmamış');
+    dogru(preg_match('/(^|;)"?=SUM/m', $y['govde']) !== 1, 'formül hücresi ham bırakılmış');
+});
+test('CSV filtreyi uygular ve toplam satırı filtreli tutarla tutarlıdır', function () use ($oturum) {
+    $csv = $oturum->istek('disa-aktar.php?tur=buji&baslangic=2025-06-02&bitis=2025-06-02')['govde'];
+    dogru(strpos($csv, '500,00') !== false, 'filtrelenmiş kayıt tutarı yok');
+    dogru(preg_match('/Toplam;;500,00;1 kayıt|Toplam.*500,00.*1 kayıt/u', $csv) === 1, 'toplam satırı yanlış');
+});
+test('takvim: kayıt doğru ayda görünür, geçersiz ay güvenle bu aya döner', function () use ($oturum, $isaret) {
+    $t = $oturum->istek('takvim.php?ay=2025-06');
+    dogru($t['kod'] === 200 && strpos($t['govde'], 'Haziran 2025') !== false, "HTTP {$t['kod']}");
+    dogru(strpos($t['govde'], 'Buji') !== false, 'eklenen buji kaydı takvimde yok');
+    $g = $oturum->istek('takvim.php?ay=' . rawurlencode('2026-13<script>'));
+    dogru($g['kod'] === 200 && strpos($g['govde'], '2026-13<script>') === false, "HTTP {$g['kod']}");
+    dogru(strpos($g['govde'], '2026-13') === false, 'geçersiz ay sayfaya yazıldı');
+});
+test('masraf grafikleri JSON verisiyle tutarlı (yıllık tablo = CSV = geçmiş toplamı)', function () use ($oturum) {
+    $csv = substr($oturum->istek('disa-aktar.php')['govde'], 3);
+    $kurus = 0;
+    foreach (preg_split('/\r?\n/', trim($csv)) as $i => $satir) {
+        $h = str_getcsv($satir, ';', '"', '');
+        if ($i === 0 || ($h[2] ?? '') === 'Toplam' || count($h) < 5) { continue; }
+        $kurus += (int) round((float) str_replace(',', '.', $h[4]) * 100);
+    }
+    $m = $oturum->istek('masraflar.php')['govde'];
+    dogru(preg_match_all('/<table class="veri-tablosu">.*?<\/table>/s', $m, $tablolar) >= 2, 'grafik tabloları yok');
+    preg_match_all('/data-kurus="(\d+)"/', $tablolar[0][1], $y);
+    dogru(array_sum(array_map('intval', $y[1])) === $kurus, 'yıllık tablo toplamı ' . array_sum($y[1]) . ", CSV $kurus");
+    $gecmis = $oturum->istek('gecmis.php')['govde'];
+    $bicimli = number_format($kurus / 100, 2, ',', '.') . ' ₺';
+    dogru(strpos($gecmis, $bicimli) !== false, "geçmiş toplamı $bicimli değil");
+    dogru(substr_count($m, 'class="grafik-cubuk') >= 12, 'aylık grafik sütunları eksik');
 });
 test('bilinmeyen id ile düzenleme 404', function () use ($oturum) {
     $y = $oturum->istek('duzenle.php?id=ffffffffffffffff');
@@ -298,6 +384,137 @@ test('kayıt silinir', function () use ($oturum, &$eklenenId) {
     $y = $oturum->istek('sil.php', 'POST', ['csrf' => $jeton, 'id' => $eklenenId]);
     dogru(in_array($y['kod'], [302, 303], true), "HTTP {$y['kod']}");
     dogru($oturum->istek('duzenle.php?id=' . $eklenenId)['kod'] === 404, 'kayıt hâlâ var');
+});
+
+// =============================================================================
+echo "\nBakım planı, bildirimler, garaj ve rapor\n";
+// =============================================================================
+test('bakım aralığı değişince durumlar güncellenir; geçersiz aralık 422', function () use ($oturum) {
+    $sayfa = $oturum->istek('plan.php')['govde'];
+    preg_match_all('/name="((?:km|ay)_[a-z_]+)"[^>]*value="(\d*)"/', $sayfa, $m, PREG_SET_ORDER);
+    dogru(count($m) >= 14, 'aralık alanları bulunamadı');
+    $alanlar = ['csrf' => $oturum->csrf('plan.php'), 'islem' => 'araliklar'];
+    foreach ($m as [, $ad, $deger]) { $alanlar[$ad] = $deger; }
+    dogru(strpos($sayfa, 'Her 1.000 km') !== false, 'zincir örnek aralığı yok');
+
+    $hatali = $alanlar; $hatali['km_zincir'] = '-5';
+    $y = $oturum->istek('plan.php', 'POST', $hatali);
+    dogru($y['kod'] === 422 && strpos($y['govde'], 'aralık negatif olamaz') !== false, "HTTP {$y['kod']}");
+
+    $alanlar['km_zincir'] = '500';
+    $alanlar['csrf'] = $oturum->csrf('plan.php');
+    $y = $oturum->istek('plan.php', 'POST', $alanlar);
+    dogru(in_array($y['kod'], [302, 303], true), "HTTP {$y['kod']}");
+    $sonra = $oturum->istek('plan.php')['govde'];
+    dogru(strpos($sonra, 'Her 500 km') !== false && strpos($sonra, '100 km kaldı') !== false, 'zincir durumu yeni aralıkla hesaplanmadı');
+});
+test('örnek aralıklara dönülebilir', function () use ($oturum) {
+    $y = $oturum->istek('plan.php', 'POST', ['csrf' => $oturum->csrf('plan.php'), 'islem' => 'varsayilan']);
+    dogru(in_array($y['kod'], [302, 303], true), "HTTP {$y['kod']}");
+    dogru(strpos($oturum->istek('plan.php')['govde'], 'Her 1.000 km') !== false, 'örnek aralık geri gelmedi');
+});
+test('CSRF jetonsuz aralık değişikliği reddedilir', function () use ($oturum) {
+    $y = $oturum->istek('plan.php', 'POST', ['islem' => 'varsayilan']);
+    dogru($y['kod'] === 403, "HTTP {$y['kod']}");
+});
+test('bildirim okundu / okunmadı / tümü işaretlenir; bilinmeyen anahtar 404', function () use ($oturum) {
+    $sayfa = $oturum->istek('bildirimler.php')['govde'];
+    dogru(preg_match('/(\d+) okunmamış, (\d+) bildirim/u', $sayfa, $s) === 1 && (int) $s[2] > 0, 'bildirim özeti yok');
+    preg_match_all('/name="anahtar" value="([^"]+)"/', $sayfa, $a);
+    $ilk = html_entity_decode($a[1][0]);
+    $once = (int) $s[1];
+    $sayi = static function () use ($oturum): int {
+        preg_match('/(\d+) okunmamış/u', $oturum->istek('bildirimler.php')['govde'], $x);
+        return (int) $x[1];
+    };
+    $oturum->istek('bildirimler.php', 'POST', ['csrf' => $oturum->csrf('bildirimler.php'), 'islem' => 'okundu', 'anahtar' => $ilk]);
+    dogru($sayi() === $once - 1, 'okundu sayısı düşmedi');
+    $oturum->istek('bildirimler.php', 'POST', ['csrf' => $oturum->csrf('bildirimler.php'), 'islem' => 'okunmadi', 'anahtar' => $ilk]);
+    dogru($sayi() === $once, 'okunmadı geri alınmadı');
+    $y = $oturum->istek('bildirimler.php', 'POST', ['csrf' => $oturum->csrf('bildirimler.php'), 'islem' => 'okundu', 'anahtar' => 'yok:anahtar']);
+    dogru($y['kod'] === 404, "bilinmeyen anahtar HTTP {$y['kod']}");
+    $y = $oturum->istek('bildirimler.php', 'POST', ['csrf' => $oturum->csrf('bildirimler.php'), 'islem' => 'sil']);
+    dogru($y['kod'] === 400, "bilinmeyen işlem HTTP {$y['kod']}");
+    $oturum->istek('bildirimler.php', 'POST', ['csrf' => $oturum->csrf('bildirimler.php'), 'islem' => 'tumu']);
+    dogru($sayi() === 0, 'tümü okundu işaretlenmedi');
+    foreach (array_unique($a[1]) as $k) {
+        $oturum->istek('bildirimler.php', 'POST', ['csrf' => $oturum->csrf('bildirimler.php'), 'islem' => 'okunmadi', 'anahtar' => html_entity_decode($k)]);
+    }
+    dogru($sayi() === (int) $s[2], 'okunmamış durum geri yüklenmedi');
+});
+test('araç bilgisi doğrulanır (geçersiz yıl 422) ve kaydedilir', function () use ($oturum) {
+    $temel = ['islem' => 'arac', 'marka' => 'Atölye', 'model' => 'N-890 Naked', 'plaka' => '35 RDJ 281', 'motor_cc' => '890'];
+    $y = $oturum->istek('garaj.php', 'POST', $temel + ['csrf' => $oturum->csrf('garaj.php'), 'yil' => '1800', 'renk' => 'Mat karbon']);
+    dogru($y['kod'] === 422 && strpos($y['govde'], 'Model yılı 1950 ile') !== false, "HTTP {$y['kod']}");
+    $y = $oturum->istek('garaj.php', 'POST', $temel + ['csrf' => $oturum->csrf('garaj.php'), 'yil' => '2024', 'renk' => 'Test <b>grisi</b>']);
+    dogru($y['kod'] === 422 && strpos($y['govde'], 'geçersiz karakterler') !== false, "HTML içeren renk HTTP {$y['kod']}");
+    dogru(strpos($y['govde'], '<b>grisi</b>') === false, 'geri gösterilen değer escape edilmemiş');
+    $y = $oturum->istek('garaj.php', 'POST', $temel + ['csrf' => $oturum->csrf('garaj.php'), 'yil' => '2024', 'renk' => 'Test grisi']);
+    dogru(in_array($y['kod'], [302, 303], true), "HTTP {$y['kod']}");
+    dogru(strpos($oturum->istek('garaj.php')['govde'], 'Test grisi') !== false, 'renk kaydedilmedi');
+    $oturum->istek('garaj.php', 'POST', $temel + ['csrf' => $oturum->csrf('garaj.php'), 'yil' => '2024', 'renk' => 'Mat karbon']);
+});
+test('garajda km güncellenir ve km geçmişine eklenir; küçük değer 422', function () use ($oturum) {
+    $y = $oturum->istek('garaj.php', 'POST', ['csrf' => $oturum->csrf('garaj.php'), 'islem' => 'km', 'guncel_km' => '100']);
+    dogru($y['kod'] === 422 && strpos($y['govde'], 'küçük olamaz') !== false, "HTTP {$y['kod']}");
+    $y = $oturum->istek('garaj.php', 'POST', ['csrf' => $oturum->csrf('garaj.php'), 'islem' => 'km', 'guncel_km' => '24360']);
+    dogru(in_array($y['kod'], [302, 303], true), "HTTP {$y['kod']}");
+    dogru(strpos($oturum->istek('garaj.php')['govde'], '24.360 km') !== false, 'km geçmişinde yeni değer yok');
+});
+
+$gecici = sys_get_temp_dir() . '/rodaj-http-' . bin2hex(random_bytes(4));
+mkdir($gecici);
+$sahte = $gecici . '/sahte.jpg';
+file_put_contents($sahte, "<?php echo 'bu bir resim degil'; ?>\n" . str_repeat('A', 2048));
+$kucuk = $gecici . '/kucuk.png';
+$im = imagecreatetruecolor(40, 30); imagepng($im, $kucuk);
+$gercek = $gecici . '/arac.jpg';
+$im = imagecreatetruecolor(640, 400);
+imagefilledrectangle($im, 0, 0, 640, 400, imagecolorallocate($im, 40, 40, 40));
+imagefilledrectangle($im, 100, 150, 540, 300, imagecolorallocate($im, 255, 85, 0));
+imagejpeg($im, $gercek, 90);
+
+test('fotoğraf: CSRF jetonsuz yükleme reddedilir', function () use ($oturum, $gercek) {
+    $y = $oturum->istek('garaj.php', 'POST', ['islem' => 'foto'], ['foto' => [$gercek, 'image/jpeg', 'arac.jpg']]);
+    dogru($y['kod'] === 403, "HTTP {$y['kod']}");
+});
+test('fotoğraf: sahte uzantılı görüntü olmayan dosya reddedilir (422)', function () use ($oturum, $sahte) {
+    $y = $oturum->istek('garaj.php', 'POST', ['csrf' => $oturum->csrf('garaj.php'), 'islem' => 'foto'], ['foto' => [$sahte, 'image/jpeg', 'arac.jpg']]);
+    dogru($y['kod'] === 422 && strpos($y['govde'], 'Yalnızca JPEG, PNG veya WebP') !== false, "HTTP {$y['kod']}");
+});
+test('fotoğraf: çok küçük görüntü reddedilir (422)', function () use ($oturum, $kucuk) {
+    $y = $oturum->istek('garaj.php', 'POST', ['csrf' => $oturum->csrf('garaj.php'), 'islem' => 'foto'], ['foto' => [$kucuk, 'image/png', 'kucuk.png']]);
+    dogru($y['kod'] === 422 && strpos($y['govde'], 'çok küçük') !== false, "HTTP {$y['kod']}");
+});
+test('fotoğraf yüklenir, yeniden kodlanır ve yalnızca oturumla sunulur', function () use ($oturum, $gercek) {
+    $y = $oturum->istek('garaj.php', 'POST', ['csrf' => $oturum->csrf('garaj.php'), 'islem' => 'foto'], ['foto' => [$gercek, 'image/jpeg', '../../kotu.php.jpg']]);
+    dogru(in_array($y['kod'], [302, 303], true), "HTTP {$y['kod']}");
+    $g = $oturum->istek('garaj.php')['govde'];
+    dogru(preg_match('/foto\.php\?v=([a-f0-9]+)/', $g) === 1, 'garajda fotoğraf bağlantısı yok');
+    dogru(strpos($g, 'kotu.php') === false, 'kullanıcı dosya adı sayfaya yazıldı');
+    $f = $oturum->istek('foto.php');
+    dogru($f['kod'] === 200 && ($f['basliklar']['content-type'][0] ?? '') === 'image/jpeg', "HTTP {$f['kod']}");
+    dogru(strncmp($f['govde'], "\xFF\xD8", 2) === 0, 'JPEG değil');
+    dogru(isset($f['basliklar']['x-content-type-options']), 'nosniff yok');
+    dogru(stripos(implode(',', $f['basliklar']['cache-control'] ?? []), 'private') !== false, 'Cache-Control private değil');
+    dogru(strpos($f['govde'], 'Exif') === false, 'EXIF verisi kalmış');
+    $yabanci = new Istemci($GLOBALS['taban']);
+    dogru($yabanci->istek('foto.php')['kod'] === 403, 'oturumsuz istemci fotoğrafı aldı');
+});
+test('fotoğraf kaldırılır; sonra foto.php 404 döner', function () use ($oturum) {
+    $y = $oturum->istek('garaj.php', 'POST', ['csrf' => $oturum->csrf('garaj.php'), 'islem' => 'foto_sil']);
+    dogru(in_array($y['kod'], [302, 303], true), "HTTP {$y['kod']}");
+    dogru($oturum->istek('foto.php')['kod'] === 404, 'fotoğraf hâlâ sunuluyor');
+});
+array_map('unlink', glob($gecici . '/*'));
+rmdir($gecici);
+
+test('yazdırılabilir rapor araç, km ve kayıt tablosunu içerir', function () use ($oturum) {
+    $y = $oturum->istek('rapor.php');
+    dogru($y['kod'] === 200, "HTTP {$y['kod']}");
+    foreach (['Bakım raporu', '35 RDJ 281', '24.360 km', 'rapor-kayitlar', 'yazdir.css'] as $metin) {
+        dogru(strpos($y['govde'], $metin) !== false, "'$metin' bulunamadı");
+    }
 });
 
 // =============================================================================

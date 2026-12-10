@@ -25,6 +25,8 @@ rsync -a --delete \
   --exclude 'node_modules/' \
   --exclude '.playwright-mcp/' \
   --exclude 'testler/cikti/' \
+  --exclude 'arsiv/' \
+  --exclude '/data/fotograflar/' \
   --exclude '.DS_Store' \
   --exclude '/data/*.json' \
   --exclude '/data/.kilit' \
@@ -34,6 +36,8 @@ rsync -a --delete \
 # Apache (daemon) data/ klasörüne yazabilmeli: atomik yazma (geçici dosya + rename)
 # için klasörün yazılabilir olması gerekir. Bu izin yalnızca yerel geliştirme kopyası içindir.
 chmod 0777 "$HEDEF/data"
+mkdir -p "$HEDEF/data/fotograflar"
+if [[ -O "$HEDEF/data/fotograflar" ]]; then chmod 0777 "$HEDEF/data/fotograflar"; fi
 
 for dosya in bakim.json kullanicilar.json; do
   if [[ "${1:-}" == "--veri" || ! -f "$HEDEF/data/$dosya" ]]; then
@@ -44,6 +48,13 @@ for dosya in bakim.json kullanicilar.json; do
     echo "Veri kopyalandı: data/$dosya"
   fi
 done
+
+# Demo verisi araç fotoğrafına adıyla bağlıdır; veri kopyalanınca fotoğraf da kopyalanır.
+if [[ "${1:-}" == "--veri" && -d "$KOK/data/fotograflar" ]]; then
+  for f in "$HEDEF/data/fotograflar/"*.jpg; do [[ -O "$f" ]] && rm -f "$f"; done
+  cp "$KOK/data/fotograflar/"*.jpg "$HEDEF/data/fotograflar/" 2>/dev/null || true
+  chmod 0666 "$HEDEF/data/fotograflar/"*.jpg 2>/dev/null || true
+fi
 
 # Yalnızca bu kullanıcıya ait dosyaların izni değiştirilebilir; daemon'a ait
 # dosyalar zaten Apache tarafından yazılabilir durumdadır.

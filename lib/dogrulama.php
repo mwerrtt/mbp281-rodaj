@@ -9,6 +9,7 @@
 declare(strict_types=1);
 
 require_once __DIR__ . '/ayarlar.php';
+require_once __DIR__ . '/bakim.php';
 
 /**
  * Formdan gelen bir alanı metin olarak alır. Dizi gibi beklenmeyen tipler null döner.
@@ -42,7 +43,7 @@ function tarih_coz(string $metin): ?DateTimeImmutable
 
 function bugun(): string
 {
-    return (new DateTimeImmutable('today'))->format('Y-m-d');
+    return bugun_tarihi();
 }
 
 /**
@@ -179,12 +180,30 @@ function bakim_formunu_dogrula(array $girdi): array
  * filtreye uygulanmaz ve kullanıcıya bildirilir.
  *
  * @param array<string, mixed> $girdi
- * @return array{0: array{tur: string, baslangic: string, bitis: string}, 1: string[]}
+ * @return array{0: array{tur: string, baslangic: string, bitis: string, q: string, sirala: string}, 1: string[]}
  */
 function filtreyi_dogrula(array $girdi): array
 {
-    $filtre = ['tur' => '', 'baslangic' => '', 'bitis' => ''];
+    $filtre = ['tur' => '', 'baslangic' => '', 'bitis' => '', 'q' => '', 'sirala' => 'yeni'];
     $uyarilar = [];
+
+    $q = alan_metni($girdi, 'q');
+    if ($q !== null && $q !== '') {
+        $q = (string) preg_replace('/[\x00-\x1F\x7F]/u', ' ', $q);
+        if (!mb_check_encoding($q, 'UTF-8')) {
+            $uyarilar[] = 'Arama metni geçersiz karakterler içerdiği için yok sayıldı.';
+        } else {
+            $filtre['q'] = mb_substr(trim($q), 0, ARAMA_UZUNLUK_SINIR, 'UTF-8');
+        }
+    }
+    $sirala = alan_metni($girdi, 'sirala');
+    if ($sirala !== null && $sirala !== '') {
+        if (array_key_exists($sirala, siralama_secenekleri())) {
+            $filtre['sirala'] = $sirala;
+        } else {
+            $uyarilar[] = 'Geçersiz sıralama seçeneği yok sayıldı.';
+        }
+    }
 
     $tur = alan_metni($girdi, 'tur');
     if ($tur !== null && $tur !== '') {

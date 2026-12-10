@@ -24,6 +24,7 @@ if (isset($secenekler['dizin'])) {
 }
 
 require_once __DIR__ . '/../lib/veri.php';
+require_once __DIR__ . '/../lib/arac.php';
 
 $dizin = veri_dizini();
 if (!is_dir($dizin) && !mkdir($dizin, 0775, true)) {
@@ -89,6 +90,27 @@ foreach ($satirlar as $i => [$tarih, $tur, $km, $ucret, $not]) {
     ];
 }
 
+// Kilometre okumaları: bakım dışında sürücünün girdiği sayaç değerleri (sentetik).
+$kmGecmisi = [];
+foreach ([['2026-09-15', 24050], ['2026-10-20', 24280], ['2026-11-22', 24350]] as [$tarih, $km]) {
+    $kmGecmisi = km_gecmisine_ekle($kmGecmisi, $tarih, $km);
+}
+
+// Demo fotoğrafı: projenin kendi (özgün) Blender renderı. Eski demo fotoğrafları silinir.
+$fotoAdi = null;
+$demoFoto = __DIR__ . '/demo/arac-demo.jpg';
+if (is_file($demoFoto)) {
+    if (!is_dir(foto_dizini())) {
+        mkdir(foto_dizini(), 0775, true);
+    }
+    foreach (glob(foto_dizini() . '/*.jpg') ?: [] as $eski) {
+        unlink($eski);
+    }
+    $fotoAdi = $kullaniciId . '-' . yeni_kimlik() . '.jpg';
+    copy($demoFoto, foto_dizini() . DIRECTORY_SEPARATOR . $fotoAdi);
+    @chmod(foto_dizini() . DIRECTORY_SEPARATOR . $fotoAdi, 0664);
+}
+
 $kullanicilar = [
     'kullanicilar' => [[
         'id'          => $kullaniciId,
@@ -96,6 +118,11 @@ $kullanicilar = [
         'ad'          => 'Demo Sürücü',
         'parola_hash' => password_hash('Rodaj2026!', PASSWORD_DEFAULT, PAROLA_SECENEKLERI),
         'guncel_km'   => 24350,
+        // Uydurma araç; gerçek bir marka veya modeli temsil etmez.
+        'arac'        => ['marka' => 'Atölye', 'model' => 'N-890 Naked', 'yil' => 2024, 'plaka' => '35 RDJ 281', 'renk' => 'Mat karbon', 'motor_cc' => 890, 'foto' => $fotoAdi],
+        'araliklar'   => [],
+        'km_gecmisi'  => $kmGecmisi,
+        'okunan_bildirimler' => [],
     ]],
 ];
 

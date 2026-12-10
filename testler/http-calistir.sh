@@ -18,10 +18,11 @@ temizle() {
 }
 trap temizle EXIT
 
-rsync -a --exclude node_modules --exclude .playwright-mcp --exclude 'data/*.json' "$KOK/" "$GECICI/"
+rsync -a --exclude node_modules --exclude .playwright-mcp --exclude arsiv --exclude testler/cikti \
+  --exclude 'data/*.json' --exclude 'data/fotograflar' "$KOK/" "$GECICI/"
 "$PHP_IKILI" "$GECICI/araclar/demo-veri-olustur.php" >/dev/null
 
-"$PHP_IKILI" -S "127.0.0.1:$PORT" -t "$GECICI" "$GECICI/router.php" >"$GECICI/sunucu.log" 2>&1 &
+"$PHP_IKILI" -d upload_max_filesize=8M -d post_max_size=10M -S "127.0.0.1:$PORT" -t "$GECICI" "$GECICI/router.php" >"$GECICI/sunucu.log" 2>&1 &
 SUNUCU_PID=$!
 for _ in $(seq 1 50); do
   curl -s -o /dev/null "http://127.0.0.1:$PORT/giris.php" && break

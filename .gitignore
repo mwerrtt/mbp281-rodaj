@@ -31,3 +31,6 @@ Thumbs.db
 arsiv/3d-prototip/blender/testler/
 # Ham GLB, .blend dosyasından yeniden üretilebilir
 arsiv/3d-prototip/blender/cikti/*-ham.glb
+
+# Kullanıcının yüklediği araç fotoğrafları (demo fotoğrafı araclar/demo içinde)
+data/fotograflar/

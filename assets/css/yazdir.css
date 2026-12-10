@@ -1,0 +1,26 @@
+/* Rodaj — yazdırma stili (rapor ve diğer sayfalar). Beyaz kâğıt, siyah metin. */
+@page { size: A4; margin: 14mm 12mm; }
+:root, :root[data-tema] {
+  --zemin: #fff; --yuzey: #fff; --yuzey-2: #f1f1f1; --yuzey-3: #e5e5e5;
+  --cizgi: #cfcfcf; --cizgi-guclu: #888; --metin: #111; --soluk: #444;
+  --vurgu-metin: #111; --geciken: #b00020; --yaklasan: #6b4a00; --guncel: #111; --kayit-yok: #555;
+}
+html, body { background: #fff !important; color: #111 !important; font-size: 10pt; }
+.ust-bar, .alt-menu, .alt-bilgi, .toast-alani, .atla, .ekranda, .js-gerekli, .pencere, .bolum-eylem, .kayit-islem, .filtre-formu { display: none !important; }
+main { padding: 0 !important; max-width: none !important; }
+h1 { font-size: 20pt; }
+h2 { font-size: 13pt; margin-top: 8mm; }
+.sayfa-baslik { margin-bottom: 4mm; }
+.rapor-logo { margin-bottom: 3mm; }
+.rapor-logo-svg { height: 7mm; width: auto; color: #111; }
+.rapor-bolum { break-inside: auto; }
+.veri-tablosu { font-size: 9pt; }
+.veri-tablosu th, .veri-tablosu td { padding: 1.4mm 2mm 1.4mm 0; }
+.veri-tablosu tr { break-inside: avoid; }
+thead { display: table-header-group; }
+.bilgi-listesi { grid-template-columns: repeat(3, 1fr) !important; }
+.bilgi-listesi div { padding-right: 3mm !important; }
+a { color: inherit; text-decoration: none; }
+* { animation: none !important; transition: none !important; box-shadow: none !important; }
+[data-belir], [data-canlandir] * { opacity: 1 !important; transform: none !important; }
+.tablo-kaydir { overflow: visible !important; }

@@ -10,6 +10,8 @@ declare(strict_types=1);
 require __DIR__ . '/lib/baslat.php';
 
 $kullanici = giris_zorunlu();
+$donus = is_string($_POST['donus'] ?? null) ? $_POST['donus'] : (is_string($_GET['donus'] ?? null) ? $_GET['donus'] : '');
+$donusAdresi = donus_adresi($donus);
 $degerler = ['tur' => '', 'tarih' => bugun(), 'km' => '', 'ucret' => '', 'not' => ''];
 $hatalar = [];
 
@@ -49,6 +51,7 @@ if (post_istegi_mi()) {
             foreach ($v['kullanicilar']['kullanicilar'] as $i => $k) {
                 if ($k['id'] === $kullanici['id'] && $yeniKayit['km'] > (int) ($k['guncel_km'] ?? 0)) {
                     $v['kullanicilar']['kullanicilar'][$i]['guncel_km'] = $yeniKayit['km'];
+                    $v['kullanicilar']['kullanicilar'][$i]['km_gecmisi'] = km_gecmisine_ekle(km_gecmisi($k), $yeniKayit['tarih'], $yeniKayit['km']);
                     $yazilacak['kullanicilar'] = $v['kullanicilar'];
                     $kmYukseldi = true;
                 }
@@ -59,17 +62,21 @@ if (post_istegi_mi()) {
         if ($kmYukseldi) {
             bildirim_ekle('bilgi', 'Güncel kilometre yeni kayda göre ' . km_bicimle($temiz['km']) . ' olarak güncellendi.');
         }
-        yonlendir('index.php#kayitlar');
+        yonlendir($donusAdresi);
     }
     http_response_code(422);
 }
 
-sayfa_basi('Bakım ekle', 'ekle');
+sayfa_basi('Bakım ekle', 'ekle', true, uygulama_baglami($kullanici));
 ?>
 <section class="form-sayfasi" aria-labelledby="form-baslik">
-  <h1 id="form-baslik">Bakım ekle</h1>
-  <p class="form-giris">Yapılan bakımı kaydedin. Girdiğiniz kilometre güncel kilometreden yüksekse panel kendini günceller.</p>
-  <?php bakim_formu('ekle.php', $degerler, $hatalar, 'Kaydı ekle'); ?>
+  <div class="sayfa-baslik">
+    <div>
+      <h1 id="form-baslik">Bakım ekle</h1>
+      <p>Yaptırdığınız bakımı kaydedin. Girdiğiniz kilometre güncel kilometreden yüksekse sayaç da güncellenir.</p>
+    </div>
+  </div>
+  <?php bakim_formu('ekle.php', $degerler, $hatalar, 'Kaydı ekle', null, $donus !== '' ? $donus : '', $donusAdresi); ?>
 </section>
 <?php
 sayfa_sonu();

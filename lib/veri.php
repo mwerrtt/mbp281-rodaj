@@ -121,7 +121,11 @@ function veri_yapisini_dogrula(string $ad, $veri): void
                 && is_string($oge['eposta'] ?? null)
                 && is_string($oge['parola_hash'] ?? null)
                 && is_string($oge['ad'] ?? null)
-                && (!array_key_exists('guncel_km', $oge) || $oge['guncel_km'] === null || is_int($oge['guncel_km']));
+                && (!array_key_exists('guncel_km', $oge) || $oge['guncel_km'] === null || is_int($oge['guncel_km']))
+                && (!array_key_exists('arac', $oge) || is_array($oge['arac']))
+                && (!array_key_exists('araliklar', $oge) || is_array($oge['araliklar']))
+                && (!array_key_exists('km_gecmisi', $oge) || is_array($oge['km_gecmisi']))
+                && (!array_key_exists('okunan_bildirimler', $oge) || is_array($oge['okunan_bildirimler']));
         }
         if (!$tamam) {
             throw $hata;

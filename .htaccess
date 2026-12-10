@@ -21,5 +21,20 @@ DirectoryIndex index.php
     Header always set Referrer-Policy "same-origin"
 </IfModule>
 
-# GLB modelleri için doğru MIME türü
-AddType model/gltf-binary .glb
+# Metin varlıklarını sıkıştır (modül yoksa yok sayılır)
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/css text/csv application/javascript image/svg+xml
+</IfModule>
+
+# Sürümlü statik varlıklar uzun süre önbellekte tutulabilir; PHP sayfaları kendi başlıklarını gönderir
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/css "access plus 7 days"
+    ExpiresByType application/javascript "access plus 7 days"
+    ExpiresByType image/svg+xml "access plus 30 days"
+    ExpiresByType image/webp "access plus 30 days"
+    ExpiresByType image/jpeg "access plus 30 days"
+    ExpiresByType image/png "access plus 30 days"
+    ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>
+AddType font/woff2 .woff2

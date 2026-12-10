@@ -2,62 +2,96 @@
 
 İzmir Ekonomi Üniversitesi · İnternet Programcılığı II · 2026–2027 Güz dönem projesi
 
-Rodaj, motosiklet sahiplerinin bakım kayıtlarını tek yerde tutmasını sağlayan bir PHP web uygulamasıdır. Yapılan bakımları (yağ, zincir, lastik, balata vb.) tarih, kilometre, ücret ve notla kaydeder. Güncel kilometreye göre yaklaşan veya geciken bakımları listeler ve toplam bakım masrafını gösterir.
+Rodaj, motosiklet sahiplerinin bakım kayıtlarını tek yerde tutmasını sağlayan bir PHP web uygulamasıdır. Yapılan bakımları (yağ, zincir, lastik, balata vb.) tarih, kilometre, ücret ve notla kaydeder. Güncel kilometreye ve son bakımdan bu yana geçen süreye göre yaklaşan veya geciken bakımları gösterir; masrafları aylık, yıllık ve kategoriye göre çizer.
 
 ## Özellikler
 
-- **Bakım kaydı (CRUD):** Bakım ekleme, listeleme, düzenleme ve silme.
-- **Yaklaşan bakım uyarısı:** Kullanıcı güncel kilometreyi girer. Uygulama her bakım türünün aralığına göre yaklaşan ya da geciken bakımları gösterir.
-- **Filtreleme ve özet:** İşlem türüne veya tarihe göre filtreleme, filtre sonucunda toplam harcama.
-- **Kalıcı veri:** Kayıtlar `data/bakim.json` dosyasında tutulur. Sayfa yenilense ya da uygulama kapatılıp açılsa da veriler kalır.
-- **Giriş sistemi:** Parolalar `password_hash` ile hashlenir, giriş `password_verify` ile doğrulanır, oturum PHP `session` ile yönetilir.
-- **localStorage tercihi:** Son seçilen filtre tarayıcının localStorage alanında saklanır ve sayfa tekrar açıldığında uygulanır. Parola, parola hashi ve giriş yetkisi localStorage'a yazılmaz.
-- **Doğrulama:** Boş alan, yanlış veri tipi ve negatif fiyat gibi değerler hem tarayıcıda hem PHP tarafında kontrol edilir.
+### Ödevin zorunlu kapsamı
+- **Bakım kaydı (CRUD):** Bakım ekleme, listeleme, düzenleme ve silme. Her kaydın değişmeyen benzersiz bir `id` alanı vardır.
+- **Yaklaşan bakım uyarısı:** Kullanıcı güncel kilometreyi girer. Uygulama her bakım türünün son kaydına ve aralığına göre kalan kilometreyi hesaplar; kaydı olmayan türleri ayrıca gösterir.
+- **Filtreleme ve özet:** Bakım türü, tarih aralığı ve metin aramasıyla filtreleme. "Tüm kayıtlar" ve "Filtrelenmiş kayıtlar" toplamları ayrı gösterilir.
+- **Kalıcı veri:** Kayıtlar `data/bakim.json`, kullanıcılar `data/kullanicilar.json` dosyasında tutulur.
+- **Giriş sistemi:** `password_hash` / `password_verify` ve PHP `session`. Başarılı girişte oturum kimliği yenilenir; çerez HttpOnly ve SameSite=Lax'tır.
+- **localStorage tercihi:** Son filtre (tür, tarih aralığı, arama, sıralama) ve tema tercihi saklanır. Parola, parola hashi ve oturum bilgisi localStorage'a yazılmaz.
+- **Doğrulama:** Boş alan, yanlış veri tipi, negatif değer, geçersiz tarih ve bakım türü, bilinmeyen kayıt kimliği hem tarayıcıda hem PHP tarafında Türkçe mesajla reddedilir.
+
+### Ek ürün özellikleri
+| Sayfa | İçerik |
+|---|---|
+| `giris.php` | Karşılama ve giriş ekranı |
+| `index.php` | Kontrol merkezi: güncel km, önce bakılacak tür, km cetveli, sıradaki bakımlar, son kayıtlar, araç kartı, 12 aylık masraf özeti, hızlı ekleme |
+| `gecmis.php` | Kronolojik bakım geçmişi (yıl ve ay gruplu), gelişmiş filtre, arama, sıralama, CSV bağlantısı |
+| `plan.php` | Her tür için durum şeridi; kullanıcının düzenleyebildiği km ve süre aralıkları, örnek değerlere dönme |
+| `takvim.php` | Aylık takvim: yapılan bakımlar ve tahmini bakım günleri, yaklaşan bakım ajandası |
+| `masraflar.php` | Toplam, yıllık, kayıt başına ve km başına maliyet; aylık, yıllık ve kategori grafikleri |
+| `garaj.php` | Araç bilgileri, kullanıcının yüklediği araç fotoğrafı, güncel km ve km geçmişi |
+| `bildirimler.php` | Geciken ve yaklaşan bakımlardan üretilen bildirimler; okundu / okunmadı işaretleme |
+| `rapor.php` | Yazdırılabilir bakım raporu |
+| `disa-aktar.php` | Filtreye uygun kayıtların CSV dışa aktarımı |
+
+- **Tema:** Açık, koyu ve sistem teması; tercih localStorage'da saklanır.
+- **Mobil kullanım:** 960 px altında alt gezinme çubuğu ve ortada büyük "Ekle" düğmesi; dokunma hedefleri en az 44 px.
+- **Durum arayüzleri:** Boş, başarılı (toast), hatalı (alan altı mesaj ve form üstü hata özeti) ve yükleniyor (gönderim sırasında `aria-busy`) durumları.
+- **Hareket:** Sayfa geçişleri (View Transitions), sayaç ve grafik girişleri. `prefers-reduced-motion: reduce` altında hepsi kapanır.
+- **Grafikler:** Sunucuda SVG olarak çizilir; her grafiğin altında aynı verinin erişilebilir tablosu bulunur.
+
+### JavaScript kapalıyken
+Bütün işlevler sunucu tarafında çalışır: giriş, ekleme, düzenleme, silme (onay sayfasıyla), filtre, grafikler, takvim, bildirimler, fotoğraf yükleme ve CSV. JavaScript yalnızca kolaylık ekler: anlık doğrulama, silme penceresi, filtre tercihinin geri yüklenmesi, tema düğmeleri, parola göster, yüklemeden önce fotoğrafı küçültme ve hareketler. JavaScript gerektiren düğmeler (ör. parola göster, yazdır) JavaScript yokken gizlenir.
 
 ## Kullanılan teknolojiler
 
 | Amaç | Kullanım |
 |---|---|
-| Sunucu işlemleri | PHP (8.0 ve üzeri) |
+| Sunucu işlemleri | PHP (8.0 ve üzeri), GD eklentisi (fotoğraf yeniden kodlama) |
 | Arayüz | HTML ve CSS |
 | Tarayıcı işlemleri | JavaScript (framework yok) |
-| Kalıcı veri | JSON dosyası (`data/`) |
+| Kalıcı veri | JSON dosyaları (`data/`) |
 | Tercih saklama | localStorage |
+| Yazı tipi | Archivo (SIL Open Font License, `assets/fonts/OFL-Archivo.txt`), yerel olarak sunulur |
 | Yerel çalıştırma | XAMPP veya PHP yerleşik sunucusu |
-| Sürüm kontrolü | Git ve public GitHub deposu |
+| Sürüm kontrolü | Git |
+
+CDN veya uzak kaynak kullanılmaz. Node yalnızca yazı tipi kaynağını tutmak için `package.json` içinde yer alır; uygulamayı çalıştırmak için gerekmez.
 
 ## Klasör yapısı
 
 ```
 rodaj/
-├── data/
+├── data/                   Web'e kapalı
 │   ├── bakim.json          Bakım kayıtları (sentetik demo verisi)
-│   └── kullanicilar.json   Deneme hesabı (hashli parola)
+│   ├── kullanicilar.json   Deneme hesabı (hashli parola), araç, aralıklar, km geçmişi
+│   └── fotograflar/        Yüklenen araç fotoğrafları (sunucuda üretilen adlarla)
 ├── lib/
-│   ├── ayarlar.php         Bakım türleri, örnek aralıklar, yaklaşan eşiği (tek ayar yeri)
+│   ├── ayarlar.php         Bakım türleri, örnek aralıklar, eşikler (tek ayar yeri)
 │   ├── veri.php            JSON okuma ve yazma (kilit + atomik yazma)
 │   ├── oturum.php          Oturum, giriş/çıkış, CSRF
 │   ├── dogrulama.php       Sunucu tarafı doğrulama
-│   ├── bakim.php           Bakım durumu, filtre ve toplam hesapları
-│   ├── gorunum.php         HTML escape, ortak sayfa iskeleti ve form
-│   └── baslat.php          Ortak başlatıcı
+│   ├── bakim.php           Durum, filtre, arama, masraf, takvim ve bildirim hesapları
+│   ├── arac.php            Araç bilgisi, aralıklar, km geçmişi, fotoğraf kaydetme
+│   ├── baglam.php          Sayfaların ortak verisi (durumlar, güncel km, bildirimler)
+│   ├── gorunum.php         HTML escape, ortak sayfa iskeleti, form ve bileşenler
+│   └── baslat.php          Ortak başlatıcı ve hata yakalayıcı
 ├── assets/
-│   ├── app.js              localStorage filtre tercihi, istemci doğrulaması
-│   └── css/rodaj.css       Arayüz stilleri
-├── araclar/                Demo veri üretici ve XAMPP kopyalama betiği (web'e kapalı)
+│   ├── app.js              Doğrulama, filtre tercihi, tema, silme penceresi, hareketler
+│   ├── js/tema.js          Tema tercihini sayfa çizilmeden uygular
+│   ├── css/rodaj.css       Arayüz stilleri ve tasarım belirteçleri
+│   ├── css/yazdir.css      Yazdırma stilleri
+│   ├── fonts/              Archivo woff2 ve lisansı
+│   └── img/                Logo, favicon, ikon sprite'ı, giriş görseli
+├── araclar/                Demo veri üretici, demo fotoğraf, XAMPP kopyalama betiği (web'e kapalı)
 ├── testler/                Birim ve HTTP testleri (web'e kapalı)
-├── index.php               Bakım paneli: durumlar, filtre, liste, özetler
-├── ekle.php                Yeni bakım ekleme
-├── duzenle.php             Bakım güncelleme
-├── sil.php                 Bakım silme
-├── giris.php               Giriş ve çıkış
+├── tasarim/                Logo ve tasarım kaynakları (web'e kapalı)
+├── arsiv/                  İptal edilen 3D çalışmaları (web'e kapalı, uygulamada kullanılmaz)
+├── index.php, gecmis.php, plan.php, takvim.php, masraflar.php, garaj.php,
+├── bildirimler.php, rapor.php, ekle.php, duzenle.php, sil.php, giris.php
+├── foto.php                Araç fotoğrafını yalnızca sahibine sunar
+├── disa-aktar.php          CSV dışa aktarma
 ├── router.php              PHP yerleşik sunucusu için erişim kuralları
-├── .htaccess               Apache erişim kuralları
-├── .gitignore
+├── .htaccess               Apache erişim, sıkıştırma ve önbellek kuralları
 └── README.md
 ```
 
-`data/`, `lib/`, `araclar/`, `testler/`, `tasarim/`, `.git` ve `.md`/`.json` dosyaları web üzerinden açılamaz. Apache'de `.htaccess`, PHP yerleşik sunucusunda `router.php` bu kuralları uygular.
+`data/`, `lib/`, `araclar/`, `testler/`, `tasarim/`, `arsiv/`, `.git` ve `.md`/`.json` dosyaları web üzerinden açılamaz. Apache'de `.htaccess`, PHP yerleşik sunucusunda `router.php` bu kuralları uygular.
 
 ## Kurulum ve çalıştırma
 
@@ -75,52 +109,58 @@ macOS'ta Apache `daemon` kullanıcısıyla çalışır; Masaüstü gibi kişisel
    ```bash
    sudo mkdir /Applications/XAMPP/htdocs/rodaj && sudo chown "$(whoami)":admin /Applications/XAMPP/htdocs/rodaj
    ```
-3. Proje klasöründe kopyalama betiğini çalıştırın. Betik, Apache'nin yazabilmesi için `data/` iznini de ayarlar:
+3. Proje klasöründe kopyalama betiğini çalıştırın. Betik, Apache'nin yazabilmesi için `data/` ve `data/fotograflar/` iznini de ayarlar (`--veri` demo verisini ve demo fotoğrafını da kopyalar):
    ```bash
-   bash araclar/xampp-senkron.sh
+   bash araclar/xampp-senkron.sh --veri
    ```
 4. `http://localhost/rodaj/` adresini açın.
 
 ### Yöntem 3 — PHP yerleşik sunucusu (yalnızca yerel geliştirme)
 ```bash
-php -S 127.0.0.1:8000 router.php
+php -d upload_max_filesize=8M -d post_max_size=10M -S 127.0.0.1:8000 router.php
 ```
-Ardından `http://127.0.0.1:8000/` adresini açın. Sunucuyu yalnızca `127.0.0.1` üzerinde çalıştırın. `router.php` olmadan başlatırsanız erişim kuralları çalışmaz.
+Ardından `http://127.0.0.1:8000/` adresini açın. Sunucuyu yalnızca `127.0.0.1` üzerinde çalıştırın. `router.php` olmadan başlatırsanız erişim kuralları çalışmaz. `-d` seçenekleri 8 MB'a kadar fotoğraf yüklemeye izin verir; PHP'nin varsayılan sınırı 2 MB'dır.
 
 GitHub Pages üzerinde PHP çalışmaz. Uygulamayı mutlaka `localhost` üzerinden açın.
 
 ## JSON dosyaları
 
-- `data/bakim.json`: Bakım kayıtları. Her kaydın değişmeyen bir `id` alanı vardır. Liste sırası kimlik olarak kullanılmaz.
-- `data/kullanicilar.json`: Kullanıcı bilgileri ve güncel kilometre. Parolalar düz metin değil, `password_hash` ile üretilmiş hash olarak saklanır. Web üzerinden doğrudan erişilemeyecek şekilde korunmuştur.
+- `data/bakim.json`: Bakım kayıtları. Liste sırası kimlik olarak kullanılmaz; her kaydın değişmeyen `id` alanı vardır.
+- `data/kullanicilar.json`: Kullanıcı bilgileri, güncel kilometre ve km geçmişi, araç bilgileri, kullanıcıya özel bakım aralıkları ve okunan bildirim anahtarları. Parolalar `password_hash` ile üretilmiş hash olarak saklanır.
 
 Bu dosyalar okunamazsa ya da JSON bozuksa uygulama mevcut veriyi boş listeyle **ezmez** ve anlaşılır bir hata gösterir. Yazma işlemleri kilit altında, önce aynı klasördeki geçici bir dosyaya yapılır ve sonra atomik olarak yer değiştirilir.
 
-Demo verisini yeniden üretmek için (mevcut kayıtlar silinir):
+Demo verisini yeniden üretmek için (mevcut kayıtlar ve fotoğraflar silinir):
 ```bash
 php araclar/demo-veri-olustur.php --zorla
 ```
 
+## Araç fotoğrafı
+
+Garaj sayfasından JPEG, PNG veya WebP fotoğraf yüklenebilir (en fazla 8 MB, en az 200 × 150 piksel). Sunucu dosya türünü uzantıdan değil içerikten denetler, görüntüyü GD ile en fazla 1600 piksele küçültüp yeniden kodlar (EXIF ve GPS bilgileri silinir), dosya adını kendisi üretir ve dosyayı web'e kapalı `data/fotograflar/` altında saklar. Fotoğraf `foto.php` üzerinden yalnızca oturum açmış sahibine sunulur. Demo fotoğrafı, projenin arşivindeki özgün Blender renderından üretilmiştir.
+
 ## Bakım aralıkları ve uyarı eşiği
 
-Bakım aralıkları **örnek değerlerdir; motosikletinizin üretici bakım kılavuzunun yerini tutmaz.** Aralıklar ve yaklaşan bakım eşiği yalnızca `lib/ayarlar.php` dosyasında tanımlıdır ve oradan değiştirilebilir.
+Bakım aralıkları **örnek değerlerdir; motosikletinizin üretici bakım kılavuzunun yerini tutmaz.** Örnek değerler ve eşikler `lib/ayarlar.php` dosyasında tanımlıdır. Her kullanıcı kendi aralıklarını Bakım planı sayfasından değiştirebilir ve örnek değerlere dönebilir.
 
 | Tür | Örnek aralık |
 |---|---|
-| Motor yağı | 6.000 km |
-| Yağ filtresi | 12.000 km |
+| Motor yağı | 6.000 km veya 12 ay |
+| Yağ filtresi | 12.000 km veya 24 ay |
 | Zincir bakımı | 1.000 km |
-| Lastik | 12.000 km |
+| Lastik | 12.000 km veya 60 ay |
 | Fren balatası | 10.000 km |
-| Hava filtresi | 12.000 km |
-| Buji | 12.000 km |
+| Hava filtresi | 12.000 km veya 24 ay |
+| Buji | 12.000 km veya 24 ay |
 | Diğer | aralık yok (uyarıya girmez) |
 
-Durum kuralı (`YAKLASAN_ESIK_KM = 500`):
+Durum kuralı (`YAKLASAN_ESIK_KM = 500`, `YAKLASAN_ESIK_GUN = 30`). Kilometre ve süre kuralı ayrı hesaplanır, kötü olan sonuç kullanılır:
 - Türde kayıt yoksa → **Kayıt yok**
-- Kalan km 0 veya daha az → **Gecikti** (0 ise "Bakım zamanı geldi")
-- Kalan km 1 ile eşik arasında (eşik dahil) → **Yaklaşıyor**
-- Kalan km eşikten büyük → **Güncel**
+- Kalan km 0 veya daha az ya da süre dolmuşsa → **Gecikti**
+- Kalan km 1 ile 500 arasında ya da kalan süre 30 gün veya daha azsa → **Yaklaşıyor**
+- Diğer durumlarda → **Güncel**
+
+Tahmini bakım tarihi, km geçmişinden hesaplanan günlük ortalama kullanımla bulunur. En az 30 günlük veri yoksa tahmin yapılmaz.
 
 ## Deneme hesabı
 
@@ -129,38 +169,38 @@ Yalnızca bu proje için hazırlanmış sentetik test hesabıdır:
 - **E-posta:** `demo@rodaj.test`
 - **Parola:** `Rodaj2026!`
 
-Bu hesap sadece sunum ve test içindir; gerçek bir ortamda kullanılacak güvenli bir kimlik bilgisi değildir. Demo bakım kayıtları tamamen uydurmadır.
+Bu hesap sadece sunum ve test içindir; gerçek bir ortamda kullanılacak güvenli bir kimlik bilgisi değildir. Demo bakım kayıtları ve araç bilgileri tamamen uydurmadır.
 
 ## Testler
 
 ```bash
 php testler/calistir.php                       # birim ve işlev testleri (geçici klasörde)
-bash testler/http-calistir.sh                  # HTTP güvenlik ve CRUD testleri (izole kopya)
-php testler/http-test.php http://localhost/rodaj/   # çalışan XAMPP kopyasına karşı
+bash testler/http-calistir.sh                  # HTTP güvenlik ve işlev testleri (izole kopya)
+bash testler/http-calistir.sh /Applications/XAMPP/bin/php   # aynı testler, XAMPP'ın PHP 8.0 sunucusuyla
 ```
 
-Son ölçülen sonuçlar ve bulunan sorunlar için bkz. [GELISTIRME_GUNLUGU.md](GELISTIRME_GUNLUGU.md).
+`http-calistir.sh` projenin geçici bir kopyasını oluşturur ve gerçek `data/` klasörüne dokunmaz. Çalışan bir XAMPP kopyasına karşı `php testler/http-test.php http://localhost/rodaj/` de kullanılabilir; bu test demo fotoğrafını değiştirir, sonra `bash araclar/xampp-senkron.sh --veri` ile demo verisi geri yüklenir.
 
-## Proje durumu
+Son ölçülen sonuçlar (10 Aralık 2026):
 
-- [x] Proje yapısı ve README
-- [x] JSON okuma ve yazma (`lib/veri.php`)
-- [x] Bakım kaydı CRUD işlemleri
-- [x] Giriş, parola hashleme ve oturum kontrolü
-- [x] Yaklaşan bakım uyarısı
-- [x] Filtreleme ve toplam harcama
-- [x] localStorage tercih saklama
-- [x] Doğrulama ve hata mesajları
-- [x] Apache (XAMPP) altında erişim kuralları testi
-- [ ] Marka kimliği ve arayüz tasarımı
-- [ ] 3D tanıtım ve garaj (Three.js, GSAP)
+| Kontrol | Sonuç |
+|---|---|
+| Birim testleri, PHP 8.5.6 ve PHP 8.0.28 | 94/94 |
+| HTTP testleri, PHP 8.5.6 ve PHP 8.0.28 yerleşik sunucu | 94/94 |
+| Lighthouse (mobil): giriş, merkez, geçmiş, plan, takvim, masraflar, garaj, ekle | Erişilebilirlik 100, En iyi uygulamalar 100, SEO 100 |
+| Performans izi, kontrol merkezi (4× CPU, Slow 4G, yerel sunucu) | LCP 2.171 ms, CLS 0,00 |
+| Konsol hatası (bütün sayfalar, 320 ve 1440 px) | 0 |
+| 320 px'te yatay taşma | Yok |
+
+Apache/XAMPP üzerindeki yeni sürüm testi henüz çalıştırılmadı (ayrıntı: [GELISTIRME_GUNLUGU.md](GELISTIRME_GUNLUGU.md)).
 
 ## Bilinen eksikler
 
 - Birden fazla motosiklet desteği bu sürümde yok.
 - PHP 8.0 uyumu için `fsync` kullanılmıyor. Atomik değiştirme eski dosyanın bozulmasını önler, ancak ani güç kesintisinde son yazmanın diske ulaşması garanti edilmez.
 - Giriş denemesi sınırı oturum tabanlıdır (eğitim amaçlı basit bir önlem).
+- Bildirimler uygulama içidir; e-posta veya anlık bildirim gönderilmez.
 
 ## Lisans ve not
 
-Bu proje eğitim amaçlı hazırlanmıştır. Kullanılan yapay zekâ araçlarından yararlanılan kısımlar, kodu anlamak ve doğrulamak öğrencinin sorumluluğundadır.
+Bu proje eğitim amaçlı hazırlanmıştır. Logo, ikonlar ve demo görselleri proje için özgün olarak üretilmiştir. Archivo yazı tipi SIL Open Font License 1.1 ile dağıtılır. Geliştirmede Claude Code (yapay zekâ kodlama aracı) ve Playwright, Chrome DevTools gibi test araçları kullanılmıştır; kullanılan araçlar ve gerçek test çıktıları [GELISTIRME_GUNLUGU.md](GELISTIRME_GUNLUGU.md) dosyasında kayıtlıdır. Kodu anlamak ve doğrulamak öğrencinin sorumluluğundadır.

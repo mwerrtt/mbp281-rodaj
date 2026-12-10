@@ -9,6 +9,8 @@ declare(strict_types=1);
 require __DIR__ . '/lib/baslat.php';
 
 $kullanici = giris_zorunlu();
+$donus = is_string($_POST['donus'] ?? null) ? $_POST['donus'] : (is_string($_GET['donus'] ?? null) ? $_GET['donus'] : '');
+$donusAdresi = donus_adresi($donus);
 
 $id = post_istegi_mi() ? ($_POST['id'] ?? '') : ($_GET['id'] ?? '');
 if (!is_string($id) || !kimlik_gecerli_mi($id)) {
@@ -54,6 +56,7 @@ if (post_istegi_mi()) {
                 foreach ($v['kullanicilar']['kullanicilar'] as $j => $k) {
                     if ($k['id'] === $kullanici['id'] && $temiz['km'] > (int) ($k['guncel_km'] ?? 0)) {
                         $v['kullanicilar']['kullanicilar'][$j]['guncel_km'] = $temiz['km'];
+                        $v['kullanicilar']['kullanicilar'][$j]['km_gecmisi'] = km_gecmisine_ekle(km_gecmisi($k), $temiz['tarih'], $temiz['km']);
                         $yazilacak['kullanicilar'] = $v['kullanicilar'];
                         $kmYukseldi = true;
                     }
@@ -67,17 +70,23 @@ if (post_istegi_mi()) {
         if ($kmYukseldi) {
             bildirim_ekle('bilgi', 'Güncel kilometre ' . km_bicimle($temiz['km']) . ' olarak güncellendi.');
         }
-        yonlendir('index.php#kayitlar');
+        yonlendir($donusAdresi);
     }
     http_response_code(422);
 }
 
-sayfa_basi('Bakımı düzenle', 'duzenle');
+sayfa_basi('Bakımı düzenle', 'duzenle', true, uygulama_baglami($kullanici));
 ?>
 <section class="form-sayfasi" aria-labelledby="form-baslik">
-  <h1 id="form-baslik">Bakımı düzenle</h1>
-  <p class="form-giris">Değişiklikler aynı kayda yazılır; kaydın kimliği değişmez.</p>
-  <?php bakim_formu('duzenle.php', $degerler, $hatalar, 'Değişiklikleri kaydet', $id); ?>
+  <div class="sayfa-baslik">
+    <div>
+      <h1 id="form-baslik">Bakımı düzenle</h1>
+      <p>Değişiklikler aynı kayda yazılır; kaydın kimliği değişmez.</p>
+    </div>
+    <?= silme_baglantisi($kayitlar[$sira], $donus !== '' ? $donus : 'gecmis') ?>
+  </div>
+  <?php bakim_formu('duzenle.php', $degerler, $hatalar, 'Değişiklikleri kaydet', $id, $donus, $donusAdresi); ?>
 </section>
+<?= silme_penceresi() ?>
 <?php
 sayfa_sonu();

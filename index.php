@@ -1,10 +1,10 @@
 <?php
 /**
- * Rodaj — bakım paneli.
- *  - Güncel kilometre girişi (POST + CSRF)
- *  - Bakım durumları (kalan / geciken / kayıt yok)
- *  - Tür ve tarih filtresi, tüm ve filtrelenmiş kayıtların ayrı özetleri
- *  - Kayıt listesi (düzenle / sil)
+ * Rodaj — kontrol merkezi.
+ *  - Güncel kilometre girişi (POST islem=km_guncelle + CSRF)
+ *  - Önce bakılacak iş, durum sayaçları ve km cetveli
+ *  - Yaklaşan bakımlar (tahmini tarihle), son kayıtlar, araç ve masraf özeti
+ * Ayrıntılı liste ve filtreler gecmis.php, aralıklar plan.php sayfasındadır.
  */
 
 declare(strict_types=1);
@@ -23,21 +23,9 @@ if (post_istegi_mi()) {
     }
     $kmGirdisi = alan_metni($_POST, 'guncel_km');
     [$yeniKm, $kmHatasi] = km_dogrula($kmGirdisi, 'Güncel kilometre');
-
     if ($kmHatasi === null) {
         try {
-            veri_guncelle(['bakim', 'kullanicilar'], static function (array $v) use ($kullanici, $yeniKm): array {
-                $enYuksek = en_yuksek_km(kullanici_kayitlari($v['bakim']['kayitlar'], $kullanici['id']));
-                if ($yeniKm < $enYuksek) {
-                    throw new DomainException('Güncel kilometre, en yüksek bakım kaydındaki kilometreden (' . km_bicimle($enYuksek) . ') küçük olamaz.');
-                }
-                foreach ($v['kullanicilar']['kullanicilar'] as $i => $k) {
-                    if ($k['id'] === $kullanici['id']) {
-                        $v['kullanicilar']['kullanicilar'][$i]['guncel_km'] = $yeniKm;
-                    }
-                }
-                return ['kullanicilar' => $v['kullanicilar']];
-            });
+            guncel_km_kaydet($kullanici['id'], $yeniKm);
             bildirim_ekle('basari', 'Güncel kilometre ' . km_bicimle($yeniKm) . ' olarak kaydedildi.');
             yonlendir('index.php');
         } catch (DomainException $hata) {
@@ -47,196 +35,229 @@ if (post_istegi_mi()) {
     http_response_code(422);
 }
 
-// --- Veri ve hesaplar --------------------------------------------------------
-$tumKayitlar = kayitlari_sirala(kullanici_kayitlari(veri_oku('bakim')['kayitlar'], $kullanici['id']));
-// Kilometre sayacı geri gitmez: güncel km hiçbir zaman en yüksek kayıttan düşük kabul edilmez.
-$guncelKm = max((int) ($kullanici['guncel_km'] ?? 0), en_yuksek_km($tumKayitlar));
-
-[$filtre, $filtreUyarilari] = filtreyi_dogrula($_GET);
-$filtreAktif = filtre_aktif_mi($filtre);
-$filtreliKayitlar = kayitlari_filtrele($tumKayitlar, $filtre);
-$durumlar = durumlari_onem_sirala(bakim_durumlari($tumKayitlar, $guncelKm));
-
+$b = uygulama_baglami($kullanici);
+$durumlar = durumlari_onem_sirala($b['durumlar']);
 $sayac = ['geciken' => 0, 'yaklasan' => 0, 'kayit_yok' => 0, 'guncel' => 0];
 foreach ($durumlar as $d) {
     $sayac[$d['durum']]++;
 }
-
 $siradaki = $durumlar[0] ?? null;
 
-sayfa_basi('Bakım paneli', 'panel');
-?>
-<section class="panel-ust" aria-labelledby="panel-baslik">
-  <div class="panel-kimlik">
-    <h1 id="panel-baslik" class="panel-baslik">Bakım paneli</h1>
-    <p class="selam">Merhaba, <?= e($kullanici['ad']) ?>.</p>
-  </div>
+// --- km cetveli --------------------------------------------------------------
+// Sıfır noktası güncel km. Gecikmiş bakımlar soldaki taralı bölgede, diğerleri
+// kalan mesafeye göre sağda. Etiketler çakışmasın diye üç şeride dağıtılır.
+$cetvel = [];
+$gecmisPay = 0;
+$ileriKm = 0;
+$olcuAdimi = 1000;
+$kayitliDurumlar = array_values(array_filter($durumlar, static fn(array $d): bool => $d['kalan_km'] !== null));
+if ($kayitliDurumlar !== []) {
+    $gecikenVar = min(array_column($kayitliDurumlar, 'kalan_km')) < 0;
+    $gecmisPay = $gecikenVar ? 12 : 0;
+    $enUzak = max(1000, max(array_column($kayitliDurumlar, 'kalan_km')));
+    foreach ([1000, 2000, 2500, 5000, 10000, 20000] as $adim) {
+        $olcuAdimi = $adim;
+        if ($enUzak / $adim <= 6) {
+            break;
+        }
+    }
+    $ileriKm = (int) (ceil($enUzak / $olcuAdimi) * $olcuAdimi);
+    $enCokGecikme = max(1, -min(0, min(array_column($kayitliDurumlar, 'kalan_km'))));
+    $konum = static function (int $kalan) use ($gecmisPay, $ileriKm, $enCokGecikme): float {
+        if ($kalan < 0) {
+            return $gecmisPay * (0.85 - 0.75 * min(1, (-$kalan) / $enCokGecikme));
+        }
+        return $gecmisPay + (100 - $gecmisPay - 3) * $kalan / $ileriKm;
+    };
+    $siraliCetvel = $kayitliDurumlar;
+    usort($siraliCetvel, static fn(array $x, array $y): int => $x['kalan_km'] <=> $y['kalan_km']);
+    $seritSon = [-100, -100, -100];
+    foreach ($siraliCetvel as $d) {
+        $x = max(3, min(96, $konum((int) $d['kalan_km'])));
+        $serit = null;
+        foreach ($seritSon as $i => $son) {
+            if ($x - $son >= 11) {
+                $serit = $i;
+                break;
+            }
+        }
+        $serit = $serit ?? (int) array_search(min($seritSon), $seritSon, true);
+        $seritSon[$serit] = $x;
+        $cetvel[] = ['d' => $d, 'x' => (int) round($x), 'serit' => $serit];
+    }
+}
 
+// --- Yan bloklar -------------------------------------------------------------
+$yaklasanlar = array_slice(array_values(array_filter($durumlar, static fn(array $d): bool => $d['durum'] !== 'guncel')), 0, 5);
+if (count($yaklasanlar) < 3) {
+    $yaklasanlar = array_slice($durumlar, 0, 4);
+}
+$sonKayitlar = array_slice($b['kayitlar'], 0, 4);
+$aylik = aylik_masraflar($b['kayitlar'], $b['bugun']);
+$aylikEnBuyuk = max(1, max(array_column($aylik, 'kurus')));
+$buYil = (int) substr($b['bugun'], 0, 4);
+$buYilToplam = toplam_kurus(yil_kayitlari($b['kayitlar'], $buYil));
+$son12Toplam = array_sum(array_column($aylik, 'kurus'));
+$arac = $b['arac'];
+
+sayfa_basi('Kontrol merkezi', 'merkez', true, $b);
+?>
+<div class="sayfa-baslik">
+  <div>
+    <h1>Kontrol merkezi</h1>
+    <p class="selam">Merhaba <strong><?= e($kullanici['ad']) ?></strong>, <?= e(tarih_uzun($b['bugun'])) ?>.</p>
+  </div>
+</div>
+
+<section class="merkez-ust" aria-label="Kilometre ve bakım özeti">
   <form method="post" action="index.php" class="plaka" data-dogrula novalidate aria-labelledby="plaka-baslik">
     <input type="hidden" name="islem" value="km_guncelle">
     <input type="hidden" name="csrf" value="<?= e(csrf_jetonu()) ?>">
-    <p class="plaka-baslik" id="plaka-baslik">Güncel kilometre</p>
-    <p class="plaka-deger" aria-hidden="true"><?= e(number_format($guncelKm, 0, ',', '.')) ?><span class="plaka-birim">km</span></p>
-    <div class="alan plaka-alan">
-      <label for="guncel_km">Yeni kilometre</label>
-      <div class="satir">
+    <div class="plaka-ust">
+      <h2 class="plaka-baslik" id="plaka-baslik">Güncel kilometre</h2>
+      <a class="plaka-arac" href="garaj.php"><?= e(arac_adi($arac)) ?></a>
+    </div>
+    <p class="plaka-deger"><span data-sayac-hedef="<?= $b['guncel_km'] ?>"><?= e(number_format($b['guncel_km'], 0, ',', '.')) ?></span><span class="plaka-birim">km</span></p>
+    <div class="alan">
+      <label for="guncel_km" class="gorsel-gizli">Yeni kilometre</label>
+      <div class="satir-form">
         <input id="guncel_km" name="guncel_km" type="number" inputmode="numeric" required min="0" max="<?= KM_UST_SINIR ?>" step="1"
-               value="<?= e($kmGirdisi ?? (string) $guncelKm) ?>"<?= $kmHatasi !== null ? ' aria-invalid="true" aria-describedby="hata-guncel_km"' : '' ?>>
-        <button type="submit" class="dugme dugme-plaka">Güncelle</button>
+               placeholder="Sayaçtaki değer" value="<?= e($kmGirdisi ?? '') ?>"<?= $kmHatasi !== null ? ' aria-invalid="true" aria-describedby="hata-guncel_km"' : '' ?>>
+        <button type="submit" class="dugme">Kaydet</button>
       </div>
       <?php if ($kmHatasi !== null): ?><p class="alan-hatasi" id="hata-guncel_km" role="alert"><?= e($kmHatasi) ?></p><?php endif; ?>
+      <p class="plaka-alt"><?= $b['gunluk_km'] !== null ? 'Günde ortalama ' . e(number_format($b['gunluk_km'], 0, ',', '.')) . ' km sürüyorsunuz.' : 'Kilometreyi düzenli girdikçe tahmini bakım tarihleri hesaplanır.' ?></p>
     </div>
   </form>
 
-  <div class="panel-ozet" aria-label="Durum özeti">
+  <div class="durum-paneli<?= $siradaki !== null && in_array($siradaki['durum'], ['geciken', 'yaklasan'], true) ? ' vurgu-' . e($siradaki['durum']) : '' ?>">
     <?php if ($siradaki !== null): ?>
-    <div class="siradaki siradaki-<?= e($siradaki['durum']) ?>">
-      <p class="siradaki-baslik">Önce bakılacak</p>
-      <p class="siradaki-tur"><?= e($siradaki['etiket']) ?></p>
-      <p class="siradaki-mesaj"><span class="durum-isaret" aria-hidden="true"></span><?= e(in_array($siradaki['durum'], ['geciken', 'kayit_yok'], true) ? $siradaki['mesaj'] : $siradaki['durum_etiketi'] . ', ' . lcfirst_tr($siradaki['mesaj'])) ?></p>
+    <div class="siradaki">
+      <h2 class="siradaki-baslik">Önce bakılacak</h2>
+      <p class="siradaki-tur"><?= ikon($siradaki['ikon']) ?><?= e($siradaki['etiket']) ?></p>
+      <p class="siradaki-mesaj"><?= durum_rozeti($siradaki['durum']) ?> <span><?= e($siradaki['durum'] === 'kayit_yok' ? $siradaki['mesaj'] : lcfirst_tr($siradaki['mesaj'])) ?></span></p>
+      <?php if ($siradaki['durum'] === 'guncel'): ?>
+      <p class="soluk">Bütün bakımlar güncel. Sıradaki iş en yakın olanı.</p>
+      <?php endif; ?>
+      <a class="ok-baglanti" href="ekle.php?tur=<?= e(rawurlencode($siradaki['tur'])) ?>&amp;donus=index"><?= e($siradaki['durum'] === 'kayit_yok' ? 'İlk kaydı ekle' : 'Bakımı kaydet') ?><?= ikon('sag') ?></a>
+    </div>
+    <?php else: ?>
+    <div class="siradaki">
+      <h2 class="siradaki-baslik">Önce bakılacak</h2>
+      <p class="siradaki-mesaj">Bakım aralığı tanımlı bir tür yok.</p>
+      <a class="ok-baglanti" href="plan.php">Bakım planını aç<?= ikon('sag') ?></a>
     </div>
     <?php endif; ?>
-    <ul class="sayac-listesi">
-      <li class="sayac sayac-geciken"><span class="sayac-sayi"><?= $sayac['geciken'] ?></span> gecikti</li>
-      <li class="sayac sayac-yaklasan"><span class="sayac-sayi"><?= $sayac['yaklasan'] ?></span> yaklaşıyor</li>
-      <li class="sayac sayac-guncel"><span class="sayac-sayi"><?= $sayac['guncel'] ?></span> güncel</li>
-      <li class="sayac sayac-kayit_yok"><span class="sayac-sayi"><?= $sayac['kayit_yok'] ?></span> kayıt yok</li>
+    <ul class="sayac-listesi" aria-label="Durum sayıları">
+      <?php foreach (['geciken' => 'Gecikti', 'yaklasan' => 'Yaklaşıyor', 'guncel' => 'Güncel', 'kayit_yok' => 'Kayıt yok'] as $durum => $etiket): ?>
+      <li><a class="sayac-<?= $durum ?><?= $sayac[$durum] === 0 ? ' sifir' : '' ?>" href="plan.php#durum-<?= $durum ?>"><span class="sayac-sayi"><?= $sayac[$durum] ?></span><?= e($etiket) ?></a></li>
+      <?php endforeach; ?>
     </ul>
   </div>
 </section>
 
-<section class="serit-bolumu" aria-labelledby="durum-baslik">
-  <div class="bolum-baslik">
-    <h2 id="durum-baslik">Bakım durumu</h2>
-    <p class="bolum-aciklama"><?= km_bicimle($guncelKm) ?> için hesaplandı. Kalan mesafe <?= km_bicimle(YAKLASAN_ESIK_KM) ?> veya altına inince bakım “yaklaşıyor” sayılır.</p>
+<?php if ($cetvel !== []): ?>
+<section class="cetvel-bolumu" aria-labelledby="cetvel-baslik">
+  <?= bolum_basligi('cetvel-baslik', 'Kilometre cetveli', 'Turuncu çizgi bugünkü kilometreniz. Her işaret, o bakımın kaç km sonra geldiğini gösterir.', '<a class="ok-baglanti" href="plan.php">Bakım planı' . ikon('sag') . '</a>') ?>
+  <div class="cetvel" data-canlandir aria-hidden="true">
+    <div class="cetvel-yol">
+      <?php if ($gecmisPay > 0): ?><div class="cetvel-gecmis genislik-<?= $gecmisPay ?>"><span class="cetvel-gecmis-etiket">Gecikmiş</span></div><?php endif; ?>
+      <?php for ($km = 0; $km <= $ileriKm; $km += (int) ($olcuAdimi / 2)):
+          $x = (int) round($gecmisPay + (100 - $gecmisPay - 3) * $km / $ileriKm); ?>
+      <span class="cetvel-cizgi konum-<?= $x ?><?= $km % $olcuAdimi === 0 ? ' buyuk' : '' ?>"></span>
+      <?php endfor; ?>
+      <div class="cetvel-simdi konum-<?= $gecmisPay ?>"><span><?= e(km_bicimle($b['guncel_km'])) ?></span></div>
+      <?php foreach ($cetvel as $c): $d = $c['d']; ?>
+      <span class="cetvel-isaret durum-<?= e($d['durum']) ?> serit-<?= $c['serit'] ?> konum-<?= $c['x'] ?>">
+        <span class="isaret-etiket"><?= e($d['etiket']) ?><small><?= $d['kalan_km'] < 0 ? e(km_bicimle(-$d['kalan_km'])) . ' geçti' : '+' . e(km_bicimle($d['kalan_km'])) ?></small></span>
+        <span class="isaret-sap"></span>
+        <span class="durum-isaret"></span>
+      </span>
+      <?php endforeach; ?>
+    </div>
+    <div class="cetvel-olcu">
+      <?php for ($km = 0; $km <= $ileriKm; $km += $olcuAdimi):
+          $x = (int) round($gecmisPay + (100 - $gecmisPay - 3) * $km / $ileriKm); ?>
+      <span class="konum-<?= $x ?><?= $x === 0 ? ' basta' : ($km === $ileriKm ? ' sonda' : '') ?>"><?= $km === 0 ? 'Bugün' : '+' . e(number_format($km, 0, ',', '.')) ?></span>
+      <?php endfor; ?>
+    </div>
   </div>
-  <ol class="serit-listesi">
-    <?php foreach ($durumlar as $d): $o = serit_olculeri($d); ?>
-    <li class="serit serit-<?= e($d['durum']) ?>" data-tur="<?= e($d['tur']) ?>" data-durum="<?= e($d['durum']) ?>">
-      <div class="serit-ad">
-        <h3><?= e($d['etiket']) ?></h3>
-        <p class="serit-aralik">Örnek aralık <?= km_bicimle($d['aralik_km']) ?></p>
-      </div>
-      <p class="durum-rozet"><span class="durum-isaret" aria-hidden="true"></span><?= e($d['durum_etiketi']) ?></p>
-      <div class="serit-cubuk" aria-hidden="true">
-        <svg viewBox="0 0 1000 28" preserveAspectRatio="none" focusable="false">
-          <?php if ($o === null): ?>
-          <line class="cubuk-bos" x1="0" y1="14" x2="1000" y2="14"/>
-          <?php else: ?>
-          <rect class="cubuk-ray" x="0" y="11" width="1000" height="6"/>
-          <rect class="cubuk-asim" x="<?= $o['bakim'] ?>" y="11" width="<?= round(1000 - $o['bakim'], 1) ?>" height="6"/>
-          <rect class="cubuk-dolu" x="0" y="11" width="<?= $o['dolu'] ?>" height="6"/>
-          <rect class="cubuk-esik" x="<?= $o['esik'] ?>" y="5" width="2" height="18"/>
-          <rect class="cubuk-bakim" x="<?= $o['bakim'] - 1 ?>" y="2" width="3" height="24"/>
-          <rect class="cubuk-ibre" x="<?= max(0, $o['dolu'] - 2) ?>" y="0" width="4" height="28"/>
-          <?php endif; ?>
-        </svg>
-      </div>
-      <div class="serit-bilgi">
-        <p class="serit-mesaj"><?= e($d['mesaj']) ?></p>
-        <?php if ($d['son_kayit'] !== null): ?>
-        <p class="serit-ayrinti">Son bakım <?= km_bicimle($d['son_kayit']['km']) ?> (<?= e(tarih_bicimle($d['son_kayit']['tarih'])) ?>), sonraki <?= km_bicimle((int) $d['sonraki_km']) ?>.</p>
-        <?php else: ?>
-        <p class="serit-ayrinti">İlk kaydı ekleyince kalan mesafe hesaplanır.</p>
-        <?php endif; ?>
-      </div>
-      <p class="serit-eylem">
-        <?php if ($d['son_kayit'] !== null): ?>
-        <a href="index.php?tur=<?= e(rawurlencode($d['tur'])) ?>#kayitlar">Geçmişi göster<span class="gorsel-gizli">: <?= e($d['etiket']) ?></span></a>
-        <?php else: ?>
-        <a href="ekle.php?tur=<?= e(rawurlencode($d['tur'])) ?>">Kayıt ekle<span class="gorsel-gizli">: <?= e($d['etiket']) ?></span></a>
-        <?php endif; ?>
-      </p>
-    </li>
-    <?php endforeach; ?>
-  </ol>
-  <p class="dipnot"><?= e(ARALIK_UYARI_METNI) ?> Aralıklar <code>lib/ayarlar.php</code> dosyasından değiştirilebilir.</p>
+  <p class="cetvel-not"><span><?= durum_rozeti('geciken') ?></span><span><?= durum_rozeti('yaklasan', 'Yaklaşıyor (≤ ' . km_bicimle(YAKLASAN_ESIK_KM) . ' veya ≤ ' . YAKLASAN_ESIK_GUN . ' gün)') ?></span><span><?= durum_rozeti('guncel') ?></span></p>
 </section>
+<?php endif; ?>
 
-<section class="kayit-bolumu" id="kayitlar" aria-labelledby="kayit-baslik">
-  <div class="bolum-baslik">
-    <h2 id="kayit-baslik">Bakım kayıtları</h2>
-    <a class="dugme dugme-birincil" href="ekle.php">Bakım ekle</a>
-  </div>
-
-  <form method="get" action="index.php" class="filtre-formu" id="filtre-formu" data-filtre-formu>
-    <div class="alan">
-      <label for="f-tur">Bakım türü</label>
-      <select id="f-tur" name="tur"><?= tur_secenekleri($filtre['tur'], true, 'Tümü') ?></select>
-    </div>
-    <div class="alan">
-      <label for="f-baslangic">Başlangıç</label>
-      <input id="f-baslangic" name="baslangic" type="date" value="<?= e($filtre['baslangic']) ?>">
-    </div>
-    <div class="alan">
-      <label for="f-bitis">Bitiş</label>
-      <input id="f-bitis" name="bitis" type="date" value="<?= e($filtre['bitis']) ?>">
-    </div>
-    <div class="form-eylemleri">
-      <button type="submit" class="dugme">Filtrele</button>
-      <a class="dugme dugme-ikincil" href="index.php?filtre=temiz#kayitlar" data-filtre-temizle>Temizle</a>
-    </div>
-  </form>
-
-  <?php foreach ($filtreUyarilari as $uyari): ?>
-    <p class="bildirim bildirim-uyari" role="status"><?= e($uyari) ?></p>
-  <?php endforeach; ?>
-  <p class="bildirim bildirim-bilgi" role="status" data-geri-yukleme-notu hidden>Son filtre tercihiniz bu tarayıcıdan geri yüklendi.</p>
-
-  <div class="ozetler">
-    <div class="ozet" data-ozet="tum">
-      <h3 class="ozet-baslik">Tüm kayıtlar</h3>
-      <p class="ozet-deger" data-toplam><?= e(para_bicimle(toplam_kurus($tumKayitlar))) ?></p>
-      <p class="ozet-alt"><?= count($tumKayitlar) ?> kayıt, toplam harcama</p>
-    </div>
-    <div class="ozet<?= $filtreAktif ? ' ozet-vurgu' : '' ?>" data-ozet="filtreli">
-      <h3 class="ozet-baslik">Filtrelenmiş kayıtlar</h3>
-      <p class="ozet-deger" data-toplam><?= e(para_bicimle(toplam_kurus($filtreliKayitlar))) ?></p>
-      <p class="ozet-alt">
-        <?php if ($filtreAktif):
-            $parcalar = [$filtre['tur'] !== '' ? tur_etiketi($filtre['tur']) : 'Tüm türler'];
-            if ($filtre['baslangic'] !== '') { $parcalar[] = tarih_bicimle($filtre['baslangic']) . ' ve sonrası'; }
-            if ($filtre['bitis'] !== '') { $parcalar[] = tarih_bicimle($filtre['bitis']) . ' ve öncesi'; }
-        ?>
-          <?= count($filtreliKayitlar) ?> kayıt. <?= e(implode(', ', $parcalar)) ?>.
-        <?php else: ?>
-          <?= count($filtreliKayitlar) ?> kayıt. Filtre uygulanmadı.
-        <?php endif; ?>
-      </p>
-    </div>
-  </div>
-
-  <?php if ($filtreliKayitlar === []): ?>
-    <p class="bos-durum"><?= $tumKayitlar === [] ? 'Henüz bakım kaydı yok. İlk kaydı ekleyerek başlayın.' : 'Bu filtreye uyan kayıt bulunamadı.' ?></p>
-  <?php else: ?>
-  <div class="tablo-sarmal">
-    <table class="kayit-tablosu">
-      <caption class="gorsel-gizli">Bakım kayıtları<?= $filtreAktif ? ' (filtrelenmiş)' : '' ?></caption>
-      <thead>
-        <tr><th scope="col">Tarih</th><th scope="col">Tür</th><th scope="col" class="sayi">Kilometre</th><th scope="col" class="sayi">Ücret</th><th scope="col">Not</th><th scope="col"><span class="gorsel-gizli">İşlemler</span></th></tr>
-      </thead>
-      <tbody>
-        <?php foreach ($filtreliKayitlar as $k): ?>
-        <tr>
-          <td data-etiket="Tarih"><?= e(tarih_bicimle($k['tarih'])) ?></td>
-          <td data-etiket="Tür"><?= e(tur_etiketi($k['tur'])) ?></td>
-          <td data-etiket="Kilometre" class="sayi"><?= e(km_bicimle($k['km'])) ?></td>
-          <td data-etiket="Ücret" class="sayi"><?= e(para_bicimle((int) round($k['ucret'] * 100))) ?></td>
-          <td data-etiket="Not" class="not-hucre"><?= $k['not'] !== '' ? nl2br(e($k['not'])) : '<span class="soluk">—</span>' ?></td>
-          <td class="islemler">
-            <a href="duzenle.php?id=<?= e($k['id']) ?>">Düzenle</a>
-            <form method="post" action="sil.php" data-onay="<?= e(tarih_bicimle($k['tarih']) . ' tarihli ' . tur_etiketi($k['tur']) . ' kaydı silinsin mi? Bu işlem geri alınamaz.') ?>">
-              <input type="hidden" name="csrf" value="<?= e(csrf_jetonu()) ?>">
-              <input type="hidden" name="id" value="<?= e($k['id']) ?>">
-              <button type="submit" class="metin-dugme tehlike">Sil</button>
-            </form>
-          </td>
-        </tr>
+<div class="merkez-izgara">
+  <div>
+    <section aria-labelledby="yaklasan-baslik">
+      <?= bolum_basligi('yaklasan-baslik', 'Sıradaki bakımlar', '', '<a class="ok-baglanti" href="takvim.php">Takvim' . ikon('sag') . '</a>') ?>
+      <ul class="satir-listesi">
+        <?php foreach ($yaklasanlar as $d): $tahmin = tahmini_bakim_tarihi($d, $b['gunluk_km'], $b['bugun']); ?>
+        <li>
+          <a class="satir" href="ekle.php?tur=<?= e(rawurlencode($d['tur'])) ?>&amp;donus=index">
+            <span class="satir-ikon"><?= ikon($d['ikon']) ?></span>
+            <span class="satir-ana"><strong><?= e($d['etiket']) ?></strong><span><?= e($d['mesaj']) ?></span></span>
+            <span class="satir-sag"><?= durum_rozeti($d['durum']) ?><span class="soluk"><?= $tahmin !== null ? ($tahmin === $b['bugun'] ? 'Bugün' : 'Tahmini ' . e(tarih_bicimle($tahmin))) : ($d['durum'] === 'kayit_yok' ? 'Kayıt ekleyin' : 'Tarih için veri yetersiz') ?></span></span>
+          </a>
+        </li>
         <?php endforeach; ?>
-      </tbody>
-    </table>
+      </ul>
+    </section>
+
+    <section class="bolum" aria-labelledby="son-baslik">
+      <?= bolum_basligi('son-baslik', 'Son kayıtlar', '', '<a class="ok-baglanti" href="gecmis.php">Tüm geçmiş' . ikon('sag') . '</a>') ?>
+      <?php if ($sonKayitlar === []): ?>
+      <div class="bos-durum"><?= ikon('anahtar') ?><h3>Henüz bakım kaydı yok</h3><p>Yaptırdığınız ilk bakımı ekleyin; kalan mesafeler buna göre hesaplanır.</p><a class="dugme dugme-birincil" href="ekle.php"><?= ikon('ekle') ?>Bakım ekle</a></div>
+      <?php else: ?>
+      <ul class="satir-listesi">
+        <?php foreach ($sonKayitlar as $k): ?>
+        <li>
+          <a class="satir" href="duzenle.php?id=<?= e($k['id']) ?>&amp;donus=index">
+            <span class="satir-ikon"><?= ikon(bakim_turleri()[$k['tur']]['ikon'] ?? 'anahtar') ?></span>
+            <span class="satir-ana"><strong><?= e(tur_etiketi($k['tur'])) ?></strong><span><?= e(tarih_bicimle($k['tarih'])) ?> · <?= e(km_bicimle($k['km'])) ?></span></span>
+            <span class="satir-sag"><strong><?= e(para_bicimle((int) round($k['ucret'] * 100))) ?></strong></span>
+          </a>
+        </li>
+        <?php endforeach; ?>
+      </ul>
+      <?php endif; ?>
+    </section>
   </div>
-  <?php endif; ?>
-</section>
+
+  <aside aria-label="Araç ve masraf">
+    <section class="yan-blok" aria-labelledby="arac-baslik">
+      <h2 id="arac-baslik" class="gorsel-gizli">Aracım</h2>
+      <a class="arac-karti" href="garaj.php">
+        <?php if ($b['foto_var']): ?>
+        <span class="arac-foto"><img src="foto.php?v=<?= e(substr((string) $arac['foto'], 17, 8)) ?>" alt="<?= e(arac_adi($arac)) ?> fotoğrafı" width="1600" height="900" loading="lazy" decoding="async"></span>
+        <?php else: ?>
+        <span class="arac-foto bos"><?= ikon('foto') ?><span class="gorsel-gizli">Fotoğraf yok</span></span>
+        <?php endif; ?>
+        <span class="arac-ad"><?= e(arac_adi($arac)) ?></span>
+        <span class="arac-alt"><?php if ($arac['plaka'] !== ''): ?><span class="plaka-rozet"><?= e($arac['plaka']) ?></span> <?php endif; ?><?= e(implode(', ', array_filter([$arac['yil'] !== null ? (string) $arac['yil'] : '', $arac['motor_cc'] !== null ? $arac['motor_cc'] . ' cc' : '']))) ?: 'Araç bilgilerini garajdan ekleyin.' ?></span>
+      </a>
+    </section>
+
+    <section class="yan-blok" aria-labelledby="masraf-baslik">
+      <?= bolum_basligi('masraf-baslik', 'Masraf', '', '<a class="ok-baglanti" href="masraflar.php">Ayrıntı' . ikon('sag') . '</a>') ?>
+      <div class="masraf-ozeti">
+        <p><span class="buyuk-sayi" data-sayac-hedef="<?= (int) round($son12Toplam / 100) ?>" data-sayac-son=" ₺"><?= e(para_kisa($son12Toplam)) ?></span></p>
+        <p class="soluk">Son 12 ay. Bu yıl <?= e(para_kisa($buYilToplam)) ?>.</p>
+        <div class="kucuk-grafik" data-canlandir aria-hidden="true">
+          <?php foreach ($aylik as $i => $a): ?><span class="yukseklik-<?= max(2, olcek($a['kurus'] / $aylikEnBuyuk)) ?><?= $i === count($aylik) - 1 ? ' bu-ay' : '' ?>"></span><?php endforeach; ?>
+        </div>
+        <p class="kucuk-grafik-olcu" aria-hidden="true"><span><?= e($aylik[0]['etiket']) ?></span><span><?= e($aylik[count($aylik) - 1]['etiket']) ?></span></p>
+      </div>
+    </section>
+
+    <section class="yan-blok hizli-ekle" aria-labelledby="hizli-baslik">
+      <?= bolum_basligi('hizli-baslik', 'Hızlı ekle') ?>
+      <ul class="cip-listesi">
+        <?php foreach (bakim_turleri() as $tur => $bilgi): ?>
+        <li><a class="cip" href="ekle.php?tur=<?= e(rawurlencode($tur)) ?>&amp;donus=index"><span><?= ikon($bilgi['ikon']) ?><?= e($bilgi['etiket']) ?></span></a></li>
+        <?php endforeach; ?>
+      </ul>
+    </section>
+  </aside>
+</div>
 <?php
 sayfa_sonu();
