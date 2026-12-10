@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/rodaj-kapak.svg" alt="Rodaj — motosiklet bakım, kilometre ve masraf yönetimi" width="100%">
+  <img src="docs/rodaj-kapak.png" alt="Rodaj — motosiklet bakım, kilometre ve masraf yönetimi" width="100%">
 </p>
 
 <p align="center">
