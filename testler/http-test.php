@@ -614,10 +614,9 @@ test('görsel kaynakları sayfası herkese açık ve her katalog görselini list
         dogru(strpos($y['govde'], htmlspecialchars($m['gorsel_kaynak'], ENT_QUOTES)) !== false, $m['id'] . ' kaynağı yok');
     }
 });
-test('giriş ekranı Blender renderı değil, atıflı katalog fotoğrafı kullanır', function () use ($katalogModelleri) {
+test('giriş ekranı Rodaj işaretini giriş alanında gösterir', function () {
     $g = (new Istemci($GLOBALS['taban']))->istek('giris.php')['govde'];
-    dogru(strpos($g, 'giris-sahne') !== false && strpos($g, 'assets/img/giris-sahne') === false, 'eski görsel hâlâ kullanılıyor');
-    dogru(strpos($g, $katalogModelleri[DEMO_MODELI]['gorsel']) !== false && strpos($g, 'Wikimedia Commons') !== false, 'katalog fotoğrafı veya atıf yok');
+    dogru(strpos($g, 'class="giris-apeks"') !== false && strpos($g, '<header class="ust-bar">') === false, 'Giriş marka yerleşimi hatalı' );
 });
 test('garajda km güncellenir ve km geçmişine eklenir; küçük değer 422', function () use ($oturum) {
     $y = $oturum->istek('garaj.php', 'POST', ['csrf' => $oturum->csrf('garaj.php'), 'islem' => 'km', 'guncel_km' => '100']);

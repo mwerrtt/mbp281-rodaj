@@ -21,7 +21,7 @@ sayfa_basi('Bakım raporu', 'rapor', true, $b, 'rapor-sayfasi');
 ?>
 <div class="sayfa-baslik rapor-ust">
   <div>
-    <p class="rapor-logo"><?= logo_svg('rapor-logo-svg') ?></p>
+    <p class="rapor-logo"><?= rodaj_logo('rapor-logo-svg') ?></p>
     <h1>Bakım raporu</h1>
     <p><?= e(arac_adi($arac)) ?><?= $arac['plaka'] !== '' ? ', ' . e($arac['plaka']) : '' ?>. <?= e(tarih_uzun($b['bugun'])) ?> tarihinde, <?= e(km_bicimle($b['guncel_km'])) ?> için hazırlandı.</p>
   </div>
@@ -46,6 +46,9 @@ sayfa_basi('Bakım raporu', 'rapor', true, $b, 'rapor-sayfasi');
 
 <section class="rapor-bolum" aria-labelledby="r-durum">
   <h2 id="r-durum">Bakım durumu</h2>
+  <?php if ($b['kayitlar'] === []): ?>
+  <p>Henüz bakım kaydı yok.</p>
+  <?php else: ?>
   <div class="tablo-kaydir" tabindex="0" role="region" aria-label="Kaydırılabilir tablo"><table class="veri-tablosu">
     <thead><tr><th scope="col">Bakım</th><th scope="col">Durum</th><th scope="col">Aralık</th><th scope="col">Son bakım</th><th scope="col">Açıklama</th></tr></thead>
     <tbody>
@@ -61,6 +64,7 @@ sayfa_basi('Bakım raporu', 'rapor', true, $b, 'rapor-sayfasi');
     </tbody>
   </table></div>
   <p class="dipnot"><?= e(ARALIK_UYARI_METNI) ?></p>
+  <?php endif; ?>
 </section>
 
 <section class="rapor-bolum" aria-labelledby="r-kategori">

@@ -144,7 +144,7 @@ sayfa_basi('Kontrol merkezi', 'merkez', true, $b);
     <?php else: ?>
     <div class="siradaki">
       <h2 class="siradaki-baslik">Önce bakılacak</h2>
-      <p class="siradaki-mesaj">Bakım aralığı tanımlı bir tür yok.</p>
+      <p class="siradaki-mesaj"><?= $b['kayitlar'] === [] ? 'İlk bakım kaydınızdan sonra burada bir bakım önerisi göreceksiniz.' : 'Bakım aralığı tanımlı bir tür yok.' ?></p>
       <a class="ok-baglanti" href="plan.php">Bakım planını aç<?= ikon('sag') ?></a>
     </div>
     <?php endif; ?>
@@ -158,7 +158,7 @@ sayfa_basi('Kontrol merkezi', 'merkez', true, $b);
 
 <?php if ($cetvel !== []): ?>
 <section class="cetvel-bolumu" aria-labelledby="cetvel-baslik">
-  <?= bolum_basligi('cetvel-baslik', 'Kilometre cetveli', 'Turuncu çizgi bugünkü kilometreniz. Her işaret, o bakımın kaç km sonra geldiğini gösterir.', '<a class="ok-baglanti" href="plan.php">Bakım planı' . ikon('sag') . '</a>') ?>
+  <?= bolum_basligi('cetvel-baslik', 'Kilometre cetveli', 'Kırmızı çizgi bugünkü kilometreniz. Her işaret, o bakımın kaç km sonra geldiğini gösterir.', '<a class="ok-baglanti" href="plan.php">Bakım planı' . ikon('sag') . '</a>') ?>
   <div class="cetvel" data-canlandir aria-hidden="true">
     <div class="cetvel-yol">
       <?php if ($gecmisPay > 0): ?><div class="cetvel-gecmis genislik-<?= $gecmisPay ?>"><span class="cetvel-gecmis-etiket">Gecikmiş</span></div><?php endif; ?>
@@ -190,6 +190,15 @@ sayfa_basi('Kontrol merkezi', 'merkez', true, $b);
   <div>
     <section aria-labelledby="yaklasan-baslik">
       <?= bolum_basligi('yaklasan-baslik', 'Sıradaki bakımlar', '', '<a class="ok-baglanti" href="takvim.php">Takvim' . ikon('sag') . '</a>') ?>
+      <?php
+      $planlar = array_filter($kullanici['takvim_planlari'] ?? [], static fn(array $p): bool => $p['tarih'] >= $b['bugun']);
+      ksort($planlar);
+      foreach (array_slice($planlar, 0, 5) as $plan): ?>
+      <a class="satir" href="takvim.php?ay=<?= e(substr($plan['tarih'], 0, 7)) ?>"><span class="satir-ikon"><?= ikon('takvim') ?></span><span class="satir-ana"><strong><?= e(tur_etiketi($plan['tur'])) ?></strong><span>Planlanan bakım</span></span><time><?= e(tarih_bicimle($plan['tarih'])) ?></time></a>
+      <?php endforeach; ?>
+      <?php if ($yaklasanlar === [] && $planlar === []): ?>
+      <p class="soluk">Planlanmış bakım yok.</p>
+      <?php elseif ($yaklasanlar !== []): ?>
       <ul class="satir-listesi">
         <?php foreach ($yaklasanlar as $d): $tahmin = tahmini_bakim_tarihi($d, $b['gunluk_km'], $b['bugun']); ?>
         <li>
@@ -201,6 +210,7 @@ sayfa_basi('Kontrol merkezi', 'merkez', true, $b);
         </li>
         <?php endforeach; ?>
       </ul>
+      <?php endif; ?>
     </section>
 
     <section class="bolum" aria-labelledby="son-baslik">

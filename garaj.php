@@ -125,13 +125,18 @@ $yilOnerileri = array_values(array_unique(array_filter(array_column($seciliSurum
 // Kayıtlı modelin üretici görselleri var ama girilen yıla ait değilse bunu açıkça söyle.
 $yilUyusmuyor = $gorsel['tur'] !== 'uretici' && $gorsel['tur'] !== 'kisisel' && $arac['yil'] !== null && katalog_surumleri($katalogModel) !== [];
 $markaAdi = $arac['marka'] !== '' ? $arac['marka'] : null;
-$modelAdi = $arac['model'] !== '' ? $arac['model'] : ($markaAdi === null ? 'Motosikletim' : '');
+$aracVar = count(array_filter($arac, static fn ($v) => $v !== null && $v !== '')) > 0;
+$modelAdi = $arac['model'] !== '' ? $arac['model'] : ($markaAdi === null ? ($aracVar ? 'Motosikletim' : 'Motosiklet ekle') : '');
 
 sayfa_basi('Garaj', 'garaj', true, $b);
 ?>
-<section class="arac-sahne gorsel-<?= e($gorsel['tur']) ?>" aria-labelledby="arac-adi" data-arac-sahne>
+<section class="arac-sahne gorsel-<?= e($gorsel['tur']) ?>" aria-labelledby="arac-adi" data-arac-sahne data-surum-boyasi="<?= e($gorsel['surum']['renk'] ?? '') ?>" data-boya="<?= e($arac['renk']) ?>">
   <div class="arac-sahne-gorsel">
-    <?php if ($gorsel['tur'] === 'uretici'): ?><?php $izMetni = mb_strtoupper($arac['model'], 'UTF-8'); $izUzunluk = mb_strlen($izMetni); ?><span class="sahne-iz iz-<?= $izUzunluk <= 6 ? 'k' : ($izUzunluk <= 9 ? 'o' : ($izUzunluk <= 13 ? 'u' : ($izUzunluk <= 18 ? 'cu' : 'en'))) ?>" aria-hidden="true"><?= e($izMetni) ?></span><?php endif; ?>
+    <?php if ($gorsel['tur'] === 'uretici'): $izMetni = mb_strtoupper($modelAdi, 'UTF-8'); ?>
+    <svg class="sahne-iz" viewBox="0 -85 <?= max(120, mb_strlen($izMetni) * 65) ?> 100" aria-hidden="true" focusable="false">
+      <text><?= e($izMetni) ?></text>
+    </svg>
+    <?php endif; ?>
     <?php if ($gorsel['src'] !== null): ?>
     <img src="<?= e($gorsel['src']) ?>"<?= $gorsel['srcset'] !== null ? ' srcset="' . e($gorsel['srcset']) . '" sizes="(max-width: 960px) 100vw, 64vw"' : '' ?> alt="<?= e($gorsel['alt']) ?>" width="<?= $gorsel['en'] ?>" height="<?= $gorsel['boy'] ?>" fetchpriority="high" decoding="async" data-arac-gorsel>
     <?php endif; ?>
@@ -153,8 +158,9 @@ sayfa_basi('Garaj', 'garaj', true, $b);
       <div><dt>Sınıf</dt><dd><?= $kategori !== null ? e($kategori) : '—' ?></dd></div>
     </dl>
     <div class="arac-eylemleri">
-      <a class="dugme dugme-birincil" href="#arac-duzenle"><?= ikon('duzenle') ?>Motosikleti düzenle</a>
+      <a class="dugme dugme-birincil" href="#arac-duzenle"><?= ikon('duzenle') ?><?= $aracVar ? 'Motosikleti düzenle' : 'Motosiklet ekle' ?></a>
       <a class="dugme" href="#foto"><?= ikon('foto') ?><?= $gorsel['tur'] === 'kisisel' ? 'Fotoğrafı değiştir' : 'Fotoğraf ekle' ?></a>
+      <?php if ($aracVar): ?><a class="dugme" href="garaj-sil.php?kapsam=motosiklet"><?= ikon('sil') ?>Motosikleti kaldır</a><?php endif; ?>
     </div>
   </div>
   <?php if ($gorsel['tur'] === 'uretici'): $sv = $gorsel['surum']; ?>
@@ -200,6 +206,7 @@ sayfa_basi('Garaj', 'garaj', true, $b);
             <option value="<?= e($m['id']) ?>" data-marka="<?= e($m['marka']) ?>" data-model="<?= e($m['model']) ?>"<?php
               if ($ilkSurum !== null) { echo ' data-gorsel="' . e($ilkSurum['gorsel_kucuk'] ?? $ilkSurum['gorsel']) . '" data-uretici="1" data-atif="' . e(surum_etiketi($ilkSurum) . ', ' . $m['marka'] . ' resmî sitesi') . '"'; }
               elseif ($atif !== null) { echo ' data-gorsel="' . e($m['gorsel_kucuk'] ?? $m['gorsel']) . '" data-atif="' . e($atif['yazar'] . ', ' . $atif['lisans']) . '"'; }
+              if (!empty($ilkSurum['renk'])) { echo ' data-renk="' . e($ilkSurum['renk']) . '"'; }
               if (is_int($m['motor_cc'] ?? null)) { echo ' data-cc="' . $m['motor_cc'] . '"'; }
               if (is_int($m['yil_baslangic'] ?? null)) { echo ' data-yil-bas="' . $m['yil_baslangic'] . '"'; }
               if (is_int($m['yil_bitis'] ?? null)) { echo ' data-yil-bit="' . $m['yil_bitis'] . '"'; }
@@ -321,5 +328,10 @@ sayfa_basi('Garaj', 'garaj', true, $b);
   </section>
   </div>
 </div>
+<section class="bolum" aria-labelledby="garaj-yonetimi">
+  <h2 id="garaj-yonetimi">Garaj yönetimi</h2>
+  <p>Araçla birlikte bütün bakım ve kilometre kayıtlarını silerek yeniden başlayabilirsiniz.</p>
+  <a class="dugme" href="garaj-sil.php?kapsam=garaj"><?= ikon('sil') ?>Garajı tamamen temizle</a>
+</section>
 <?php
 sayfa_sonu();

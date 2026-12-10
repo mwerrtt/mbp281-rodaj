@@ -70,6 +70,13 @@ sayfa_basi('Bakım planı', 'plan', true, $b);
 
 <section aria-labelledby="durum-baslik">
   <h2 id="durum-baslik" class="gorsel-gizli">Bakım durumu</h2>
+  <?php if ($b['kayitlar'] === []): ?>
+  <div class="bos-durum">
+    <?= ikon('anahtar') ?><h3>Henüz bakım kaydı yok</h3>
+    <p>İlk bakımı eklediğinizde kalan mesafeyi ve sıradaki bakım tarihini burada görebilirsiniz.</p>
+    <a class="dugme dugme-birincil" href="ekle.php?donus=plan"><?= ikon('ekle') ?>Bakım ekle</a>
+  </div>
+  <?php else: ?>
   <p class="serit-lejant" aria-hidden="true">
     <span><i class="l-ibre"></i>Şu anki kullanım</span>
     <span><i class="l-esik"></i>Yaklaşıyor eşiği</span>
@@ -125,6 +132,7 @@ sayfa_basi('Bakım planı', 'plan', true, $b);
     </ol>
   </div>
   <?php endforeach; ?>
+  <?php endif; ?>
 </section>
 
 <section class="bolum" id="araliklar" aria-labelledby="aralik-baslik">

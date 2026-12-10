@@ -25,7 +25,7 @@ function uygulama_baglami(array $kullanici, ?array $tumKayitlar = null): array
     $guncelKm = max((int) ($kullanici['guncel_km'] ?? 0), en_yuksek_km($kayitlar));
     $araliklar = kullanici_araliklari($kullanici);
     $bugun = bugun_tarihi();
-    $durumlar = bakim_durumlari($kayitlar, $guncelKm, YAKLASAN_ESIK_KM, $araliklar, $bugun);
+    $durumlar = $kayitlar === [] ? [] : bakim_durumlari($kayitlar, $guncelKm, YAKLASAN_ESIK_KM, $araliklar, $bugun);
     $kmGecmisi = km_gecmisi($kullanici);
     $bildirimler = bildirimleri_olustur($durumlar, okunan_bildirimler($kullanici));
     $arac = arac_bilgisi($kullanici);

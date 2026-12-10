@@ -113,7 +113,10 @@ $kullanicilar = [
         'parola_hash' => password_hash('Rodaj2026!', PASSWORD_DEFAULT, PAROLA_SECENEKLERI),
         'guncel_km'   => 24350,
         // Katalogdaki gerçek bir model; plaka, renk ve bakım kayıtları uydurmadır.
-        'arac'        => ['katalog_id' => DEMO_KATALOG_ID, 'marka' => $demoModel['marka'] ?? 'Yamaha', 'model' => $demoModel['model'] ?? 'MT-07', 'yil' => 2021, 'plaka' => '35 RDJ 281', 'renk' => 'Gri', 'motor_cc' => $demoModel['motor_cc'] ?? 689, 'foto' => null],
+        // Model yılı kayıtlarla tutarlıdır: ilk (rodaj) yağ değişimi Mayıs 2024'te 1.000 km'de.
+        // Üretici kataloğunda 2024 sürümü yoktur; garaj başka yılın üretici görselini değil,
+        // atıflı Commons fotoğrafını gösterir (model yılları karıştırılmaz).
+        'arac'        => ['katalog_id' => DEMO_KATALOG_ID, 'marka' => $demoModel['marka'] ?? 'Yamaha', 'model' => $demoModel['model'] ?? 'MT-07', 'yil' => 2024, 'plaka' => '35 RDJ 281', 'renk' => 'Gri', 'motor_cc' => $demoModel['motor_cc'] ?? 689, 'foto' => null],
         'araliklar'   => [],
         'km_gecmisi'  => $kmGecmisi,
         'okunan_bildirimler' => [],

@@ -25,29 +25,17 @@ function e(?string $metin): string
     return htmlspecialchars((string) $metin, ENT_QUOTES | ENT_SUBSTITUTE | ENT_HTML5, 'UTF-8');
 }
 
-/**
- * Satır içi logo. SVG dosyası sabit bir yoldan okunur (kullanıcı girdisi yok);
- * metin rengi currentColor olduğu için CSS ile renklendirilebilir.
- */
-function logo_svg(string $sinif = '', bool $yalnizIsaret = false): string
+/** Ortak işaret ve tema rengini izleyen Rodaj logotipi. */
+function rodaj_logo(string $sinif, bool $yalnizIsaret = false): string
 {
-    static $onbellek = [];
-    $dosya = __DIR__ . '/../assets/img/logo/' . ($yalnizIsaret ? 'rodaj-isaret-satir.svg' : 'rodaj-yatay-satir.svg');
-    if (!isset($onbellek[$dosya])) {
-        $onbellek[$dosya] = trim((string) @file_get_contents($dosya));
-    }
-    $svg = $onbellek[$dosya];
-    if ($svg === '') {
-        return '<span class="' . e($sinif) . '">Rodaj</span>';
-    }
-    // Erişilebilir ad bağlantı tarafından verildiği için SVG dekoratif işaretlenir.
-    return str_replace(['role="img" aria-label="Rodaj"', '<title>Rodaj</title>'], ['aria-hidden="true" focusable="false" class="' . e($sinif) . '"', ''], $svg);
+    $isaret = '<img src="' . e(varlik('assets/img/logo/rodaj-apeks.png')) . '" alt="" width="40" height="24">';
+    return '<span class="rodaj-logo ' . e($sinif) . '">' . $isaret . ($yalnizIsaret ? '' : '<b>RODAJ</b>') . '</span>';
 }
 
 /** Dekoratif ikon (anlamı yanındaki metin verir). */
 function ikon(string $ad, string $sinif = ''): string
 {
-    return '<svg class="ikon' . ($sinif !== '' ? ' ' . e($sinif) : '') . '" aria-hidden="true" focusable="false"><use href="assets/img/ikonlar.svg#' . e($ad) . '"/></svg>';
+    return '<svg class="ikon' . ($sinif !== '' ? ' ' . e($sinif) : '') . '" aria-hidden="true" focusable="false"><use href="#rodaj-ikon-' . e($ad) . '"/></svg>';
 }
 
 /** Metnin ilk harfini küçültür (sayıyla başlayan metinler değişmez). */
@@ -86,7 +74,7 @@ function guvenlik_basliklari(): void
     header('Referrer-Policy: same-origin');
     header('X-Frame-Options: DENY');
     header('Permissions-Policy: camera=(), microphone=(), geolocation=()');
-    header("Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'");
+    header("Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'");
 }
 
 function yonlendir(string $hedef): void
@@ -156,22 +144,29 @@ function sayfa_basi(string $baslik, string $aktif = '', bool $menu = true, ?arra
 <meta name="theme-color" content="#edece7" media="(prefers-color-scheme: light)">
 <title><?= e($baslik) ?> · Rodaj</title>
 <script src="<?= e(varlik('assets/js/tema.js')) ?>"></script>
-<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="icon" href="assets/img/logo/rodaj-ikon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/logo/rodaj-ikon.png">
+<link rel="preload" href="<?= e(varlik('assets/img/logo/rodaj-apeks.png')) ?>" as="image">
 <link rel="preload" href="assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="<?= e(varlik('assets/css/rodaj.css')) ?>">
 <link rel="stylesheet" href="<?= e(varlik('assets/css/yazdir.css')) ?>" media="print">
 <script src="<?= e(varlik('assets/app.js')) ?>" defer></script>
+<script src="<?= e(varlik('assets/js/yildizlar.js')) ?>" defer></script>
 </head>
 <body class="sayfa-<?= e($aktif) ?><?= $menuGoster ? ' menulu' : '' ?><?= $govdeSinifi !== '' ? ' ' . e($govdeSinifi) : '' ?>">
+<div hidden aria-hidden="true"><?php
+    // Ortak simgeler ilk HTML yanıtıyla birlikte çizilebilir.
+    echo str_replace('<symbol id="', '<symbol id="rodaj-ikon-', (string) file_get_contents(__DIR__ . '/../assets/img/ikonlar.svg'));
+?></div>
 <a class="atla" href="#icerik">İçeriğe geç</a>
+<?php if ($aktif !== 'giris'): ?>
 <header class="ust-bar">
   <div class="ust-ic">
-    <a class="marka" href="<?= $girisli ? 'index.php' : 'giris.php' ?>" aria-label="Rodaj <?= $girisli ? 'kontrol merkezi' : 'giriş sayfası' ?>"><?= logo_svg('marka-logo') ?></a>
+    <a class="marka" href="<?= $girisli ? 'index.php' : 'giris.php' ?>" aria-label="Rodaj <?= $girisli ? 'kontrol merkezi' : 'giriş sayfası' ?>"><?= rodaj_logo('marka-logo') ?></a>
     <?php if ($menuGoster): ?>
     <nav class="ana-menu" aria-label="Ana menü">
       <?php foreach (menu_ogeleri() as $anahtar => [$etiket, $adres, $ikonAdi]): ?>
-      <a href="<?= e($adres) ?>"<?= $aktif === $anahtar ? ' aria-current="page"' : '' ?>><?= ikon($ikonAdi) ?><span><?= e($etiket) ?></span></a>
+      <a href="<?= e($adres) ?>" aria-label="<?= e($etiket) ?>"<?= $aktif === $anahtar ? ' aria-current="page"' : '' ?>><span><?= e($etiket) ?></span><?php if ($aktif === $anahtar): ?><i class="pit-isaret" aria-hidden="true"></i><?php endif; ?></a>
       <?php endforeach; ?>
     </nav>
     <div class="ust-eylemler">
@@ -202,14 +197,15 @@ function sayfa_basi(string $baslik, string $aktif = '', bool $menu = true, ?arra
     <?php endif; ?>
   </div>
 </header>
+<?php endif; ?>
 <?php if ($menuGoster): ?>
 <nav class="alt-menu" aria-label="Hızlı gezinme">
   <?php foreach (['merkez', 'gecmis'] as $anahtar): [$etiket, $adres, $ikonAdi] = menu_ogeleri()[$anahtar]; ?>
-  <a href="<?= e($adres) ?>"<?= $aktif === $anahtar ? ' aria-current="page"' : '' ?>><?= ikon($ikonAdi) ?><span><?= e($etiket) ?></span></a>
+  <a href="<?= e($adres) ?>" aria-label="<?= e($etiket) ?>"<?= $aktif === $anahtar ? ' aria-current="page"' : '' ?>><?= ikon($ikonAdi) ?><span><?= e($etiket) ?></span></a>
   <?php endforeach; ?>
   <a class="alt-ekle" href="ekle.php"<?= $aktif === 'ekle' ? ' aria-current="page"' : '' ?>><?= ikon('ekle') ?><span>Ekle</span></a>
   <?php foreach (['plan', 'masraf'] as $anahtar): [$etiket, $adres, $ikonAdi] = menu_ogeleri()[$anahtar]; ?>
-  <a href="<?= e($adres) ?>"<?= $aktif === $anahtar ? ' aria-current="page"' : '' ?>><?= ikon($ikonAdi) ?><span><?= $anahtar === 'masraf' ? 'Masraf' : e($etiket) ?></span></a>
+  <a href="<?= e($adres) ?>" aria-label="<?= e($etiket) ?>"<?= $aktif === $anahtar ? ' aria-current="page"' : '' ?>><?= ikon($ikonAdi) ?><span><?= $anahtar === 'masraf' ? 'Masraf' : e($etiket) ?></span></a>
   <?php endforeach; ?>
 </nav>
 <?php endif; ?>
@@ -250,7 +246,7 @@ function sayfa_sonu(): void
 </main>
 <footer class="alt-bilgi">
   <div class="alt-ic">
-    <p><?= logo_svg('alt-logo', true) ?><span>Rodaj, motosiklet bakım takibi.</span></p>
+    <p><?= rodaj_logo('alt-logo', true) ?><span>Rodaj, motosiklet bakım takibi.</span></p>
     <p class="soluk"><?= e(ARALIK_UYARI_METNI) ?> <a href="kaynaklar.php">Görsel kaynakları ve lisanslar</a></p>
   </div>
 </footer>

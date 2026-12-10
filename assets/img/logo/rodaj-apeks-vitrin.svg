@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-24 -26 302 212">
+  <defs>
+    <path id="apeks" d="M57 0H229C247 0 258 17 256 35C253 65 231 88 188 98L226 151H145L99 98C135 86 178 74 192 56C205 40 186 35 155 35H41Z M62 36C94 37 136 42 149 47C163 52 158 60 146 68L93 101L64 151H0L45 70H94C110 69 126 63 128 56C130 48 110 41 62 36Z"/>
+    <linearGradient id="boya" x2="1" y2=".6"><stop stop-color="#ff566b"/><stop offset=".48" stop-color="#ec233f"/><stop offset="1" stop-color="#b91932"/></linearGradient>
+  </defs>
+  <g transform="rotate(-7 128 76)">
+    <use href="#apeks" transform="translate(-4 6)" fill="#4a0c18"/>
+    <use href="#apeks" transform="translate(-1 2)" fill="#89182c"/>
+    <use href="#apeks" fill="url(#boya)"/>
+  </g>
+</svg>

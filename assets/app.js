@@ -60,11 +60,11 @@
     dugmeler.forEach(function (dugme) {
       dugme.addEventListener('click', function () {
         var secim = dugme.getAttribute('data-tema-sec');
-        var uygula = function () {
-          if (secim === 'sistem') kok.removeAttribute('data-tema'); else kok.setAttribute('data-tema', secim);
-        };
-        kok.classList.add('tema-gecisi');
-        if (document.startViewTransition && !hareketAzalt.matches) document.startViewTransition(uygula); else uygula();
+        // Tema değişimi yalnızca CSS renk geçişiyle yapılır. Aynı sayfa içi View Transition
+        // kullanılmaz: kullanıcı hemen başka sayfaya geçerse tarayıcı o geçişi "invalid state"
+        // ile iptal eder ve yarım kalmış (soluk) içerik sayfalar arası geçişte arkada görünür.
+        if (!hareketAzalt.matches) kok.classList.add('tema-gecisi');
+        if (secim === 'sistem') kok.removeAttribute('data-tema'); else kok.setAttribute('data-tema', secim);
         window.setTimeout(function () { kok.classList.remove('tema-gecisi'); }, 300);
         if (depo) {
           if (secim === 'sistem') depo.removeItem(TEMA_ANAHTARI); else depo.setItem(TEMA_ANAHTARI, secim);
@@ -556,7 +556,7 @@
       var gorsel = katalogda ? o.getAttribute('data-gorsel') : null;
       if (gorsel) {
         onizlemeGoster(gorsel, o.getAttribute('data-marka') + ' ' + o.getAttribute('data-model'),
-          (o.getAttribute('data-uretici') ? '' : 'Fotoğraf: ') + o.getAttribute('data-atif'), !!o.getAttribute('data-uretici'));
+          (o.getAttribute('data-uretici') ? '' : 'Fotoğraf: ') + o.getAttribute('data-atif'), !!o.getAttribute('data-uretici'), o.dataset.renk);
       } else {
         onizlemeGoster(null, '', katalogda ? 'Bu model için katalog görseli yok; kendi fotoğrafınızı ekleyebilirsiniz.' : 'Katalogda olmayan motosikletler için kendi fotoğrafınızı ekleyebilirsiniz.', false);
       }
@@ -564,13 +564,15 @@
 
     // Önizleme görseli yumuşak geçişle değişir: eski görsel solar, yenisi yüklenince belirir.
     var gecisSayaci = 0;
-    function onizlemeGoster(src, ad, yaziMetni, uretici) {
+    function onizlemeGoster(src, ad, yaziMetni, uretici, surumBoyasi) {
       if (!onizleme) return;
       var resim = onizleme.querySelector('img');
       var yazi = onizleme.querySelector('figcaption');
       var bu = ++gecisSayaci;
       yazi.textContent = yaziMetni;
       onizleme.classList.toggle('uretici', !!uretici);
+      var paletModeli = ad || (markaSec.value + ' ' + (modelSec.value || modelGirdi.value));
+      motosikletPaleti(onizleme, null, paletModeli, '', surumBoyasi);
       if (!src) {
         onizleme.classList.add('bos');
         onizleme.classList.remove('degisiyor');
@@ -579,7 +581,8 @@
         resim.alt = '';
         return;
       }
-      if (resim.getAttribute('src') === src && !resim.hidden) {
+      if (resim.getAttribute('src') === src && !resim.hidden && resim.complete && resim.naturalWidth) {
+        motosikletPaleti(onizleme, resim, paletModeli, '', surumBoyasi);
         onizleme.classList.remove('degisiyor');
         return;
       }
@@ -590,6 +593,7 @@
       };
       yeni.onload = function () {
         if (bu !== gecisSayaci) return;
+        motosikletPaleti(onizleme, yeni, paletModeli, '', surumBoyasi);
         resim.src = src;
         resim.alt = ad + (uretici ? ' (üretici görseli)' : ' (katalog fotoğrafı)');
         resim.hidden = false;
@@ -647,7 +651,7 @@
       if (secimDegisti && yil && o.getAttribute('data-yil')) yil.value = o.getAttribute('data-yil');
       if (secimDegisti && renk && o.getAttribute('data-renk')) renk.value = Array.from(o.getAttribute('data-renk')).slice(0, 30).join('');
       onizlemeGoster(o.getAttribute('data-gorsel'), m ? m.getAttribute('data-marka') + ' ' + m.getAttribute('data-model') : '',
-        o.textContent + '. Görsel: ' + (m ? m.getAttribute('data-marka') : '') + ' resmî sitesi.', true);
+        o.textContent + '. Görsel: ' + (m ? m.getAttribute('data-marka') : '') + ' resmî sitesi.', true, o.dataset.renk);
     }
     if (surumSec) {
       surumSec.addEventListener('change', function () { surumGoster(true); });
@@ -675,6 +679,115 @@
     });
   }
 
+  function garajBasligi() {
+    var sahne = document.querySelector('[data-arac-sahne]');
+    if (!sahne) return;
+    var iz = sahne.querySelector('.sahne-iz');
+    function iziSigdir() {
+      if (!iz) return;
+      var kutu = iz.querySelector('text').getBBox();
+      if (kutu.width) iz.setAttribute('viewBox', [kutu.x - 3, kutu.y - 3, kutu.width + 6, kutu.height + 6].join(' '));
+    }
+    iziSigdir();
+    if (document.fonts) document.fonts.ready.then(iziSigdir);
+
+    var resim = sahne.querySelector('[data-arac-gorsel]');
+    var ad = sahne.querySelector('.arac-model').textContent.trim();
+    function guncelle() {
+      motosikletPaleti(sahne, resim, ad, sahne.dataset.boya, sahne.dataset.surumBoyasi);
+    }
+    guncelle();
+    if (resim) resim.addEventListener('load', guncelle);
+  }
+
+  function motosikletPaleti(alan, resim, model, boya, surumBoyasi) {
+    function parlaklik(renk) {
+      var kanallar = renk.map(function (n) {
+        var v = n / 255;
+        return v <= 0.04045 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4);
+      });
+      return kanallar[0] * 0.2126 + kanallar[1] * 0.7152 + kanallar[2] * 0.0722;
+    }
+    function tonuAyarla(renk, acikTema) {
+      var hedef = acikTema ? 0 : 255;
+      var zemin = acikTema ? 0.84 : 0.0052;
+      var ton = renk.slice();
+      while ((Math.max(parlaklik(ton), zemin) + 0.05) / (Math.min(parlaklik(ton), zemin) + 0.05) < 4.5) {
+        ton = ton.map(function (n) { return n + (hedef - n) * 0.08; });
+      }
+      return 'rgb(' + ton.map(Math.round).join(',') + ')';
+    }
+    function paletiYaz(ana, yardimci) {
+      alan.style.setProperty('--boya-acik', tonuAyarla(ana, true));
+      alan.style.setProperty('--boya-koyu', tonuAyarla(ana, false));
+      alan.style.setProperty('--ikinci-acik', tonuAyarla(yardimci, true));
+      alan.style.setProperty('--ikinci-koyu', tonuAyarla(yardimci, false));
+    }
+
+    // Fotoğrafı olmayan model de her açılışta aynı kimliği taşır.
+    var boyalar = { 'sarı': [247,204,16], 'turuncu': [239,90,22], 'kırmızı': [213,46,48], 'mavi': [44,98,199], 'yeşil': [67,155,70], 'beyaz': [220,222,218], 'siyah': [45,48,50], 'gri': [133,140,144], 'mor': [141,81,172] };
+    var kayit = (surumBoyasi || boya || '').toLocaleLowerCase('tr');
+    var ceviri = { yellow: 'sarı', orange: 'turuncu', red: 'kırmızı', blue: 'mavi', green: 'yeşil', white: 'beyaz', black: 'siyah', grey: 'gri', gray: 'gri', purple: 'mor' };
+    kayit = kayit.replace(/yellow|orange|red|blue|green|white|black|grey|gray|purple/g, function (ad) { return ceviri[ad]; });
+    var eslesen = Object.keys(boyalar).find(function (ad) { return kayit.includes(ad); });
+    var kimlik = 0;
+    for (var i = 0; i < model.length; i++) kimlik = (Math.imul(kimlik, 31) + model.charCodeAt(i)) >>> 0;
+    var tonlar = [[184,89,65], [59,128,163], [148,110,177], [78,146,109], [176,136,60], [66,139,143]];
+    var temel = boyalar[eslesen] || tonlar[kimlik % tonlar.length];
+    var ikinci = [121, 129, 134];
+    if (resim && resim.complete && resim.naturalWidth) {
+      var tuval = document.createElement('canvas');
+      tuval.width = 64;
+      tuval.height = 32;
+      var ctx = tuval.getContext('2d');
+      if (!ctx) { paletiYaz(temel, ikinci); return; }
+      ctx.drawImage(resim, 0, 0, 64, 32);
+      var veri = ctx.getImageData(10, 9, 45, 14).data;
+      var gruplar = new Map();
+      var opak = 0;
+      for (var i = 0; i < veri.length; i += 4) {
+        if (veri[i + 3] < 212) continue;
+        opak++;
+        var rgb = [veri[i], veri[i + 1], veri[i + 2]];
+        var fark = Math.max.apply(null, rgb) - Math.min.apply(null, rgb);
+        // Aynı boyanın gölgeli ve aydınlık piksellerini tek tonda topla.
+        var aci = Math.atan2(Math.sqrt(3) * (rgb[1] - rgb[2]), 2 * rgb[0] - rgb[1] - rgb[2]);
+        var renkli = fark >= 36;
+        var anahtar = renkli ? (Math.round(aci * 9 / Math.PI) + 18) % 18 : 'gri-' + (rgb[0] >> 5);
+        var grup = gruplar.get(anahtar) || { sayi: 0, agirlik: 0, renkli: renkli, toplam: [0, 0, 0] };
+        grup.sayi++;
+        grup.agirlik += fark + 1;
+        rgb.forEach(function (n, kanal) { grup.toplam[kanal] += n; });
+        gruplar.set(anahtar, grup);
+      }
+      var adaylar = Array.from(gruplar.values()).filter(function (g) { return g.sayi >= Math.max(3, opak * 0.01); });
+      adaylar.sort(function (a, b) { return b.agirlik - a.agirlik; });
+      function ortalama(grup) { return grup.toplam.map(function (n) { return n / grup.sayi; }); }
+      if (adaylar.length) {
+        var baskin = adaylar.find(function (g) { return g.renkli; }) || adaylar[0];
+        if (eslesen && surumBoyasi) {
+          var boyaRengi = boyalar[eslesen];
+          function uzaklik(g) {
+            var rgb = ortalama(g);
+            return Math.hypot(rgb[0] - boyaRengi[0], rgb[1] - boyaRengi[1], rgb[2] - boyaRengi[2]);
+          }
+          var yakin = adaylar.slice().sort(function (a, b) { return uzaklik(a) - uzaklik(b); })[0];
+          temel = uzaklik(yakin) < 115 ? ortalama(yakin) : boyaRengi;
+        } else {
+          temel = ortalama(baskin);
+        }
+        var farkli = adaylar.slice().sort(function (a, b) { return b.sayi - a.sayi; }).find(function (g) {
+          var rgb = ortalama(g);
+          return Math.hypot(rgb[0] - temel[0], rgb[1] - temel[1], rgb[2] - temel[2]) > 95;
+        });
+        if (farkli) ikinci = ortalama(farkli);
+        var vurgu = ortalama(baskin);
+        if (baskin.renkli && Math.hypot(vurgu[0] - temel[0], vurgu[1] - temel[1], vurgu[2] - temel[2]) > 95) ikinci = vurgu;
+      }
+    }
+    paletiYaz(temel, ikinci);
+  }
+
   function baslat() {
     tema();
     acilirMenuler();
@@ -688,6 +801,7 @@
     fotoYukleme();
     katalogSecimi();
     aracGorseli();
+    garajBasligi();
   }
 
   if (document.readyState === 'loading') {
