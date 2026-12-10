@@ -421,7 +421,13 @@ Kullanıcı eski Blender görselini ve "Atölye N-890" gibi kurgusal adları kal
 | Konsol hatası (bütün sayfalar) | 0 |
 | `kaynaklar.php` | 70 satır, 70 görselin hepsi yüklendi |
 
+### Apache/XAMPP testi
+Kullanıcı Apache'yi başlattıktan sonra (`xampp startapache`) proje `araclar/xampp-senkron.sh --veri` ile kopyalandı.
+- `php testler/http-test.php http://localhost/rodaj/`: 105/105. Apache, PHP 8.0.28 ile çalışıyor.
+- `curl` ile: katalog WebP dosyaları `Content-Type: image/webp` ve 30 günlük önbellekle sunuluyor. `lib/motosiklet-katalogu.json`, `lib/katalog.php`, `araclar/katalog/*.php`, `assets/images/motorcycles/KAYNAKLAR.md`, görsel klasörlerinin dizin listesi ve `data/kullanicilar.json` 403 döndürüyor. `kaynaklar.php` 200 döndürüyor.
+- Playwright ile Apache üzerinde giriş yapıldı, garajda BMW → R 1250 GS seçildi. Önizleme ve kaydedilmiş sahne doğru fotoğrafı gösterdi; konsol hatası ve 4xx/5xx yanıt olmadı.
+- Test sonrasında XAMPP demo verisi `--veri` ile geri yüklendi.
+
 ### Yapılmayanlar
-- Apache/XAMPP testi: Apache kapalıydı; başlatmak yönetici parolası gerektirdiği için yapılmadı.
 - Lighthouse yeniden ölçülmedi; README'deki Lighthouse satırları önceki sürüme aittir.
 - 55 modelde fotoğraf yok: Husqvarna, CFMoto, Indian, Bajaj, Vespa ve GasGas modellerinin hepsi, diğer markaların bazı modelleri. Bu modellerde garaj, "Fotoğraf ekle" yönlendirmesiyle boş durumu gösterir.

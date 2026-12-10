@@ -206,12 +206,13 @@ Son ölçülen sonuçlar (10 Aralık 2026; Lighthouse ve performans satırları 
 |---|---|
 | Birim testleri, PHP 8.5.6 ve PHP 8.0.28 | 103/103 |
 | HTTP testleri, PHP 8.5.6 ve PHP 8.0.28 yerleşik sunucu | 105/105 |
+| HTTP testleri, Apache/XAMPP (macOS, PHP 8.0.28) | 105/105 |
 | Lighthouse (mobil): giriş, merkez, geçmiş, plan, takvim, masraflar, garaj, ekle | Erişilebilirlik 100, En iyi uygulamalar 100, SEO 100 |
 | Performans izi, kontrol merkezi (4× CPU, Slow 4G, yerel sunucu) | LCP 2.171 ms, CLS 0,00 |
 | Konsol hatası (bütün sayfalar, 320 ve 1440 px) | 0 |
 | 320 px'te yatay taşma | Yok |
 
-Apache/XAMPP üzerindeki yeni sürüm testi henüz çalıştırılmadı (ayrıntı: [GELISTIRME_GUNLUGU.md](GELISTIRME_GUNLUGU.md)).
+Ayrıntılar: [GELISTIRME_GUNLUGU.md](GELISTIRME_GUNLUGU.md).
 
 ## Bilinen eksikler
 
