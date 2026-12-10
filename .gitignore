@@ -26,3 +26,8 @@ yerel-ayarlar.php
 Thumbs.db
 .vscode/
 .idea/
+
+# Blender exploded view test dosyaları (yalnızca yerel; .blend, GIF ve raporlar depoya girmez)
+arsiv/3d-prototip/blender/testler/
+# Ham GLB, .blend dosyasından yeniden üretilebilir
+arsiv/3d-prototip/blender/cikti/*-ham.glb

@@ -94,7 +94,229 @@ HTTP testlerinin kapsadığı konular: 25 yasak yol (JSON, `lib`, `.git`, `.md`,
 - Yanıt başlıkları: `X-Powered-By: PHP/8.0.28`, çerez `path=/rodaj/; HttpOnly; SameSite=Lax`, CSP ve `X-Frame-Options: DENY` mevcut.
 
 ### Bekleyen
-- Commit: kullanıcı onayı ve git kimliği (`user.name`, `user.email`) bekleniyor.
+- ~~Commit: kullanıcı onayı ve git kimliği bekleniyor.~~ Kullanıcı Aşama 2'yi onayladı ve git kimliğini yalnızca bu depo için (yerel ayar) tanımladı. Çekirdek altyapı `42f4fc8` ile yerel olarak commit edildi. Push yapılmadı.
 
 ### Kullanılan araçlar
 Bash (PHP CLI 8.5 / XAMPP PHP 8.0 lint ve testleri, curl, rsync), Playwright MCP (tarayıcı testleri ve ekran görüntüleri). Bu aşamada Blender, Adobe, Figma ve Context7 kullanılmadı, çünkü bu aşama için gerekli değildi.
+
+---
+
+## Aşama 3 — Marka kimliği ve arayüz tasarım sistemi (2–3 Aralık 2026)
+
+Durum: **tamamlandı, kullanıcı onayladı.** Yerel commit `0baa15b`. Push yapılmadı.
+
+### Yapılanlar
+| İş | Sonuç |
+|---|---|
+| Özgün logo (yatay, yalnızca işaret, favicon, 180 px dokunma simgesi) | ✅ Betikle üretilen SVG (`tasarim/logo/logo-uret.mjs`) |
+| Yerel yazı tipi: Archivo değişken (genişlik 62–125, ağırlık 100–900) | ✅ latin + latin-ext `woff2`, OFL lisans metni `assets/fonts/OFL-Archivo.txt` |
+| Tasarım sistemi (`assets/css/rodaj.css` baştan yazıldı) | ✅ Belirteçler, tip ölçeği, durum dili, duyarlı yerleşim, azaltılmış hareket |
+| Panel yeniden düzenlendi (`index.php`) | ✅ km plakası, "Önce bakılacak" özeti, sayaçlar, bakım şeridi satırları |
+| Giriş, ekleme, düzenleme, silme ve hata sayfaları | ✅ Büyük harfli üst etiketler kaldırıldı, giriş sayfası iki sütunlu yerleşim |
+| Marka belgesi | ✅ `tasarim/MARKA.md` |
+| Bağımlılıklar sabitlendi | ✅ `package.json` + `package-lock.json` (aşağıda) |
+
+### Marka ve tasarım kararları
+- **Kavram:** "servis kılavuzu". Panel bir gösterge ekranı ve servis defteri gibi okunur.
+- **Logo:** "O" harfinin yerine gösterge işareti var. 300° açık bir halka, turuncu bir bakım bandı ve banda yaklaşan bir ibreden oluşuyor. İbre güncel kilometreyi, bant yaklaşan bakım aralığını anlatır. Harfler yazı tipinden dönüştürülmedi, elle kurulmuş vektör yollardır. Gösterge, harflerle optik olarak dengelemek için yaklaşık 2 birim taşırıldı ve halka kalınlığı 22 birime çıkarıldı. ® işareti kullanılmadı.
+- **Renk:** karbon `#101010`, grafit, kırık beyaz `#EDECE7`, tek vurgu rengi turuncu `#FF5500`. Durum renkleri: gecikti `#FF4D61`, yaklaşıyor `#F5B700`, kayıt yok `#8B8C8F`. Durum hiçbir zaman yalnızca renkle anlatılmaz; her durumda biçim ve metin de var (elmas, üçgen, içi boş daire, kesikli kare).
+- **Bakım şeridi:** durum kartlarının yerine her tür için bir satır geldi. Satırdaki şerit, aralığın %0–120'sini gösterir. Üzerinde kullanılan kısım, "yaklaşıyor" eşiği, bakım noktası ve aşım bölgesi işaretli. Kayıt olmayan türde ilerleme uydurulmaz; kesikli boş şerit ve "Kayıt ekle" bağlantısı gösterilir. CSP satır içi stile izin vermediği için şeritler SVG öznitelikleriyle çizildi. Hesap `lib/bakim.php → serit_olculeri()` içinde.
+- **km plakası:** sayfanın en güçlü öğesi. Kırık beyaz, yarış numarası plakasına benzeyen bir blok. Rakam, kapsayıcı genişliğine göre ölçeklenir (`container-type` + `cqi`).
+- Arayüz metni cümle biçiminde. Nokta ile ayrılmış meta dizileri, tek aralıklı yazı ve buton metnine eklenen "+" kaldırıldı.
+
+### Değişen ve eklenen dosyalar
+```
+lib/gorunum.php        logo_svg() (sabit yoldan satır içi SVG), lcfirst_tr(), favicon + font preload, yeni üst bar
+lib/bakim.php          serit_olculeri(): bakım şeridi için SVG ölçüleri (kayıt yoksa null)
+index.php giris.php ekle.php duzenle.php sil.php   yeni yerleşim ve metinler
+assets/css/rodaj.css   tasarım sistemi
+assets/fonts/          Archivo woff2 (2 dosya) + OFL lisansı
+assets/img/            favicon.svg, apple-touch-icon.png, logo/*.svg (5 sürüm)
+tasarim/logo/          logo-uret.mjs, rodaj-logo-kaynak.svg (ilk çizim), rodaj-yatay-zeminli.svg, yollar.json
+tasarim/MARKA.md       marka ve tasarım sistemi kuralları
+testler/http-test.php  özet testleri yeni metinlere ve data-ozet işaretlerine uyarlandı
+package.json, package-lock.json
+```
+
+### Bağımlılıklar ve lisanslar
+| Paket | Sürüm | Lisans | Kullanım |
+|---|---|---|---|
+| three | 0.187.0 | MIT | 3D katman (henüz kullanılmadı) |
+| gsap | 3.15.1 | GreenSock Standard "no charge" | Animasyon (henüz kullanılmadı) |
+| @fontsource-variable/archivo | 5.3.0 | SIL OFL 1.1 | Yazı tipi dosyaları |
+| @gltf-transform/cli | 4.5.1 (geliştirme) | MIT | GLB optimizasyonu |
+| esbuild | 0.28.2 (geliştirme) | MIT | three.js paketleme (henüz kullanılmadı) |
+
+- **GSAP lisansı okundu** (gsap.com/standard-license, son değişiklik 30 Mayıs 2025). Ücretsiz; eğitim ve ticari web sitelerinde kullanım serbest. Telif başlıkları değiştirilmemeli. Dosyaların public bir depoda ayrıca dağıtılması metinde açıkça ele alınmıyor. Kendi sitesinde kendi sunucusundan sunmak kapsamda görünüyor. Depo public yapılmadan önce bu nokta ayrıca değerlendirilmeli.
+- **`npm audit`:** 4 orta düzey uyarı var. Kaynak, yalnızca geliştirmede kullanılan `@gltf-transform/cli` içindeki `minimatch` bağımlılığı. Tarayıcıya giden dosyalarda bu paket yok. Önerilen `npm audit fix --force`, CLI'ı 3.x'e düşüren kırıcı bir değişiklik olduğu için uygulanmadı.
+- **esbuild kurulum betiği** onaylanmadı (`npm install-scripts`). Platform ikilisi isteğe bağlı bağımlılıktan geldiği için `npx esbuild --version` çalışıyor (0.28.2).
+
+### Testler (gerçek çıktılar)
+| Test | Sonuç |
+|---|---|
+| `php -l` (değişen PHP dosyaları) | ✅ hatasız |
+| `php testler/calistir.php` (PHP 8.5.6) | ✅ 57/57 |
+| `bash testler/http-calistir.sh` (PHP 8.5.6, yerleşik sunucu) | ✅ 58/58 |
+| PHP 8.0.28 ve Apache/XAMPP ile tekrar | ⏳ **Bu aşamada çalıştırılmadı.** Değişiklikler görünüm katmanında ama sonraki regresyon turunda yapılmalı. |
+
+**Playwright MCP (yerel yerleşik sunucu, 127.0.0.1:8000):**
+- ✅ Giriş sayfası 1440 px: `asama3-giris-masaustu.png`
+- ✅ Panel 1440 px, tam sayfa: `asama3-panel-masaustu.png`
+- ✅ Panel 390 px: `asama3-panel-mobil*.png`. Yatay taşma yok (ölçüm: `scrollWidth` 390 = `clientWidth` 390).
+- ✅ Ekleme formu 1280 px, hatalı gönderim (boş tür, −5 km, "abc" ücret). Üç Türkçe mesaj çıktı ve ilk hatalı alana odaklandı: `asama3-ekle-hata.png`
+- Ekran görüntüleri `testler/cikti/` altında (git dışı).
+
+### Görsel değerlendirmede bulunan ve düzeltilen sorunlar
+1. **Giriş sloganı taşıyordu:** "kilometresinde." sütuna sığmıyor, kırpılıyordu. Ayrıca slogan sütunu logodan bağımsız hizalanıyordu. Yazı boyutu küçültüldü ve içerik ızgarasına hizalandı. ⚠️ Düzeltmeden sonra yeni ekran görüntüsü **alınmadı**.
+2. **km plakasında "km" birimi kutudan taşıyordu** (1440 px). Rakam kapsayıcı genişliğine göre ölçekleniyor. 390 px görüntüsünde düzgün. ⚠️ 1440 px'te düzeltme sonrası görüntü **alınmadı**.
+3. **"Önce bakılacak" metni tekrar ediyordu** ("Gecikti. 300 km gecikti."). Gecikti ve kayıt yok durumlarında yalnızca mesaj, diğerlerinde "Yaklaşıyor, 250 km kaldı." biçimi kullanılıyor.
+4. **Alan hatası simgesi bozuk görünüyordu:** küçük kutudaki "!" düzgün çizilmiyordu. Durum diliyle tutarlı bir elmas işaretle değiştirildi. ⚠️ Görsel olarak tekrar **kontrol edilmedi**.
+
+### MCP ve araç kullanımı
+- **Illustrator MCP:** `ListDocuments` yine "A modal dialog is open in Illustrator" hatası verdi (Aşama 1'deki engel sürüyor). Logo bu yüzden Illustrator'da açılıp kontrol **edilemedi**. Betikle SVG olarak üretildi ve ön izlemeler macOS Quick Look (`qlmanage`) ile alındı.
+- **Figma MCP:** kullanılmadı. Tasarım sistemi doğrudan HTML/CSS prototipi olarak kuruldu ve Playwright ekran görüntüleriyle değerlendirildi. Figma dosyası oluşturulmadı.
+- **Web Fetch:** GSAP lisans sayfası okundu.
+- **Skill:** frontend-design (tasarım planı ve öz eleştiri).
+
+---
+
+## Aşama 4 (deneme) — Özgün Blender motosiklet modeli (3 Aralık 2026)
+
+Durum: **kullanıcının talimatıyla durduruldu.** Dosyalar silinmedi; alternatif olarak saklanıyor. Web'e entegre edilmedi ve commit edilmedi. Kullanıcı, KTM 1390 Super Duke R tabanlı bir modeli harici bir 3D üretim aracıyla hazırlayıp GLB veya FBX olarak verecek. O model gelince marka işaretlerinin kaldırılması, mekanik parçaların ayrılması, malzemeler ve web optimizasyonu birlikte değerlendirilecek.
+
+### Yapılanlar
+- **Blender MCP:** `get_addon_status` → Blender 5.3.0, eklenti güncel. 3D üretim sağlayıcıları (Tripo, Hunyuan3D, Hyper3D, Meshy) ve Sketchfab kapalı; yalnızca Poly Haven açık. Hiçbir dış varlık veya üretim aracı kullanılmadı.
+- Model tamamen kodla üretildi: `tasarim/blender/motosiklet_uret.py` (bpy + bmesh). Betik sahneyi her çalıştırmada sıfırdan ve aynı biçimde kurar.
+- **Ölçüler:** dingil mesafesi 1,42 m, 17" jant, çatal açısı 24°.
+- **Parçalar:**
+  - Lastik ve jantlar (Y biçimli 5 kol, turuncu kenar şeridi), dalgalı yüzer fren diskleri (taşıyıcı ve pimlerle), radyal kaliperler.
+  - İkiz kiriş şasi, alt şasi boruları, salıncak (köprü ve zincir gergileri), monoşok (turuncu yay), ters olmayan çatal ve maşalar.
+  - Sıralı 4 silindir motor: karter, kanatçıklı blok, kafa, eksantrik kapağı, 4 buji bobini, yan kapaklar, yağ doldurma kapağı, yağ filtresi, hava kutusu.
+  - 4'ü 1 egzoz ve susturucu; 42/15 dişli ile 107 baklalı zincir.
+  - Depo, sele, kuyruk, LED far, gösterge, gidon, levyeler, aynalar, çamurluklar, radyatör, basamaklar.
+- **Gruplar:** düğümler bakım türleriyle eşleşiyor: `motor`, `zincir`, `fren_on`, `fren_arka`, `teker_on`, `teker_arka`, `depo`, `govde`. Her grubun `patlama` özelliği, three.js uzayında parçalanma ofsetini tutuyor.
+- **Bakım noktaları:** 7 boş nesne (`nokta_yag`, `nokta_yag_filtresi`, `nokta_hava_filtresi`, `nokta_buji`, `nokta_zincir`, `nokta_lastik`, `nokta_balata`). Her biri `bakim_turu` ve `etiket` özellikleri taşıyor.
+- **Malzemeler:** 15 PBR malzeme (vernikli karbon boya, alüminyum, çelik, kauçuk, turuncu, ışık yayan far ve stop camları vb.). Doku kullanılmadı.
+- **Stüdyo sahnesi:** zemin, üç alan ışığı, kamera, AgX. Ayrı bir koleksiyonda; GLB'ye girmiyor.
+
+### Ölçülen sonuçlar
+| Ölçüm | Değer |
+|---|---|
+| Kaynak sahne | 115 mesh, 87.180 üçgen |
+| Birleştirilmiş GLB (her grupta malzemeye göre birleştirme) | 39 mesh (≈ 39 çizim çağrısı) |
+| Ham GLB | 2,16 MB |
+| Optimize GLB (meshopt + quantization, `gltf-transform` 4.5.1) | **514 KB** (hedef: 5–10 MB altı) |
+| `.blend` (sıkıştırılmış) | 830 KB |
+| Poster renderları (EEVEE, 96 örnek) | `poster-ucceyrek.png` 1920×1080, `poster-yan.png` 1600×1000 |
+| Betik çalışma süresi | 0,07–0,12 s |
+
+### Görsel değerlendirme (renderlar ve `look` görüntüleri) ve düzeltmeler
+1. **Fren diski dolu plaka gibi görünüyordu:** taşıyıcının dış yarıçapı diskin sürtünme bandını örtüyordu. Taşıyıcı göbek halkası ve 6 kol olarak yeniden yapıldı.
+2. **Profil eksenleri terslenmişti:** şasi kirişleri ince boru gibi, çamurluklar yüzgeç gibi görünüyordu. Süpürme profillerinin genişlik ve yükseklik eksenleri düzeltildi.
+3. **Radyatör düz siyah kutuydu:** 16 yatay lamel eklendi. Lastikler fazla griydi, malzeme koyulaştırıldı. Ön çamurluğun açısı kısaltıldı.
+4. **Parçalanma önizlemesinde motor zeminin içine giriyordu:** motor ofseti aşağı yerine sağa doğru verildi.
+5. **GLB'de bakım noktaları kayboluyordu:** `gltf-transform optimize` içindeki budama adımı içi boş yaprak düğümleri siliyordu. `--prune false` ile yeniden üretildi; 7 noktanın ve `patlama` verisinin korunduğu dosya içinden doğrulandı.
+6. **İlk betik çalıştırması 180 s zaman aşımına uğradı.** İşlem Blender'da tamamlanmıştı; sonraki çalıştırmalar 0,1 s altında sürdü. Gecikme betikten değil Blender tarafından kaynaklandı; kesin neden belirlenemedi.
+
+### Değerlendirme
+Model orantılı ve mekanik olarak tutarlı. Parçalar okunuyor ve "oyuncak" görünmüyor. Ancak prosedürel bir modelde detay seviyesi sınırlı: lastik dişi, kaynak izleri, kablolar ve hortumlar yok, yüzeyler basit. Bu deneme yalnızca alternatif ve yedek olarak tutuluyor.
+
+### Saklanan dosyalar (commit edilmedi)
+```
+tasarim/blender/motosiklet_uret.py          üretici betik
+tasarim/blender/rodaj-motosiklet.blend      Blender kaynak dosyası (.blend1 yedeği .gitignore kapsamında)
+tasarim/blender/cikti/rodaj-motosiklet-ham.glb, poster-ucceyrek.png, poster-yan.png
+assets/models/rodaj-motosiklet.glb          optimize GLB (hiçbir sayfada kullanılmıyor)
+```
+
+### Diğer araçlar
+- **Photoshop MCP:** `photoshop_status` başarılı (Photoshop 2027, 28.0.0). Posteri web için dışa aktarmak üzere `open_document` çağrıldı; kullanıcı bu sırada çalışmayı durdurdu. Belgenin açılıp açılmadığı doğrulanmadı. Hiçbir dosyada değişiklik yapılmadı ve dışa aktarma yapılmadı.
+- Yerel PHP sunucusu (127.0.0.1:8000) kullanıcının izniyle açık bırakıldı.
+
+### Sıradaki
+Kullanıcıdan GLB veya FBX modeli bekleniyor. Model gelince lisans ve marka işareti kontrolü, parça ayrımı, malzemeler ve optimizasyon değerlendirilecek. O zamana kadar başka işlem yapılmayacak.
+
+---
+
+## Aşama 4 (deneme, devam) — Exploded view animasyon altyapısı (3 Aralık 2026)
+
+Durum: **prototip olarak kabul edildi.** Mevcut motosikletin geometrisi ve animasyonu üzerinde daha fazla çalışma yapılmayacak. Nihai hedef, gerçekçi KTM 1390 Super Duke R geometrisine sahip yüksek kaliteli bir model. Model temin edilince `build_v2.py` altyapısı o modele uyarlanacak. Parça çakışmaları, mekanik hareket yönleri ve bakım noktaları yeni model üzerinden değerlendirilecek. Web entegrasyonu başlamadı. Orijinal dosyalar (`rodaj-motosiklet.blend`, `motosiklet_uret.py`, `cikti/`) değiştirilmedi; bütün denemeler kopyalar üzerinde yapıldı.
+
+### Yapılanlar
+| İş | Sonuç |
+|---|---|
+| Google Flow ile video üretme yaklaşımı | Kullanıcı kararıyla bırakıldı; çalışma Blender'da sürüyor. |
+| Referans video incelemesi ("Exploded View 3D Objects Animation in Blender", YouTube) | ✅ Transkript okundu. Videodaki hazırlık adımları (Apply Rotation, Separate, Convert to Mesh, Origin to Geometry) mesh verisini kalıcı değiştirdiği için kullanılmadı. |
+| Exploded Assembly Studio kaynak kodu ve lisans incelemesi | ✅ Sürüm 1.14.0, GPL-2.0-or-later, tek geliştirici, 22 commit. Ağa, dosyalara veya alt süreçlere erişmiyor. Mesh, materyal, modifier ve origin'e yazmıyor. Eklenti Blender'a kurulmadı. |
+| Blender 5.3.0 uyumluluğu | ✅ Eklentinin kendi test paketi 335/335 geçti. Testler Claude'un izole bulut ortamında, resmi `bpy` 5.3.0 modülüyle (Linux, arayüzsüz) çalıştırıldı. Mac'teki arayüz panelleri test edilmedi. |
+| v1: eklentinin Radial Technical preset'i (kopya üzerinde) | ✅ 108 parça (6 kaliper kapağı kendi kaliperiyle birlikte). Kareler 1→60 ayrılma, 60–120 bekleme, 120→180 birleşme. Sequence, Rotation ve Camera kapalı. 21/21 kontrol geçti. |
+| v2: gerçekçi bileşen yönleri (`build_v2.py`, kopya üzerinde) | ✅ 99 parça kendi söküm ekseninde ayrılıyor. Şasi kirişleri, alt şasi (4), direksiyon kafası, alt tabla ve karter sabit referans. Kareler 1→60 ayrılma, 60–121 bekleme, 121→180 birleşme; kare f ile kare 181−f birebir aynı. 23/23 kontrol geçti, 180 karenin her biri tarandı. |
+| v2: bakım noktaları | ✅ 7 `nokta_*` işareti ilgili parçasıyla aynı yer değiştirmeyi alıyor: balata → sağ ön kaliper, buji → bobinler, hava filtresi → hava kutusu, yağ → doldurma kapağı, yağ filtresi, zincir → zincir baklaları, lastik → arka lastik. Eşleşmeler parça yüzeyine olan mesafeyle kontrol edildi. |
+| v2: kamera | ✅ Dönüş ve 50 mm lens korunarak kendi bakış ekseninde geri çekildi: (2,20, −3,30, 1,15) → (3,14, −4,40, 1,53). Kamera animasyonu yok. |
+| KTM 1390 Super Duke R model araştırması | ✅ Satın alma yapılmadı, kredi harcanmadı (ayrıntılar aşağıda). |
+
+### Ölçülen sonuçlar
+| Kontrol | v1 (Radial) | v2 |
+|---|---|---|
+| 115 mesh ve 16 materyal bit bit aynı | ✅ | ✅ |
+| Ebeveyn, materyal yuvası, modifier, görünürlük aynı | ✅ | ✅ |
+| Kare 1 ve 180 orijinal pozla aynı | Fark 0,0005 mm (32 bit yuvarlama) | Fark 0 |
+| Ayrılma / birleşme süresi | 59 / 60 kare | 59 / 59 kare |
+| Bekleme sırasında kıpırdama | 0 | 0 (her kare) |
+| Bütün parçalar aynı karede başlıyor | ✅ | ✅ |
+| Düz çizgi hareket, dönme ve ölçek sabit | ✅ | ✅ |
+| Zemin altına inen parça | 46 parça (en fazla 43 cm) | Yok |
+| Sahne kamerası kadrajı dışına çıkan parça | 34 parça | Yok; en dar kenar payı %5 |
+| İşaretler ilgili parçayı takip ediyor | Hayır, sabit kalıyordu | ✅ (sapma 0,0002 mm) |
+
+Doğrulamalar eklentiyi yüklemeyen ayrı bir betikle, orijinal dosyanın kopyasıyla karşılaştırılarak yapıldı.
+
+### Tespit edilen ve düzeltilen sorunlar
+1. **v1'de zemin, kadraj, zamanlama ve işaretler:** Radyal dağılım merkezin altındaki parçaları zeminin içine itiyordu, yakın çekim kamera geniş dağılımı kesiyordu, birleşme ayrılmadan 1 kare uzundu ve işaretler yerinde kalıyordu. v2'de dördü de giderildi.
+2. **Eklentinin sınırı:** Preset'ler (Radial, Axis, Axis Split) grup başına çapraz yönleri eşzamanlı kuramıyor; panel rolü (Enclosure) parçaları sırayla açıyor. Bu yüzden v2'nin keyframe'leri eklentiyle değil `build_v2.py` ile yazıldı. Yapı aynı: yalnızca konum anahtarları. v2 dosyasında eklentiyle yeniden Build yapılırsa v2 keyframe'leri silinir.
+3. **Bezier zamanlaması eksen başına farklıydı (0,26 mm sapma):** Blender otomatik tutamakları her eksende değer büyüklüğüne göre hesaplıyor. Sine ease-in-out'a geçildi.
+4. **Ayrılmış pozda iki temas:** radyatör çerçevesi direksiyon kafası ve alt tablaya, üst tabla eksantrik kapağına değiyordu. Yönleri düzeltildi; sınır kutusu taramasında yeni temas kalmadı.
+5. **Doğrulama betiğinde sayısal hata:** düz çizgi kontrolü √(v² − t²) formülüyle 32 bit sayılarda yapay 0,3 mm sapma gösteriyordu. Çapraz çarpım formülüne geçildi; gerçek sapma 0,00008 mm.
+6. **Kontrol edilmeyen:** hareket sırasındaki geçişler. Örneğin salıncak pimi sola çıkarken zincir hizasından geçiyor. Yeni modelde değerlendirilecek.
+
+### KTM 1390 Super Duke R model araştırması
+Sketchfab, CGTrader, TurboSquid, Superhive, 3dmodels.org (eski Hum3D) ve GitHub tarandı. Kaplamalı, parçaları ayrı ve web'de yeniden dağıtıma izin veren hazır bir 1390 Super Duke R modeli bulunamadı.
+
+| Model | Fiyat | Teknik | Lisans notu |
+|---|---|---|---|
+| REYSTUDIO "Base model KTM 1390 Super Duke 2024" (tek gerçek 1390 R) | CGTrader $37,80 (indirimli, normal $54), Superhive $49, TurboSquid $59 | 122.278 poligon; Blender 4.2, FBX, OBJ, Maya; materyal, doku ve UV yok; parçaların ayrı nesne olup olmadığı belirtilmemiş | CGTrader ve Superhive Royalty Free; TurboSquid'de yalnızca editoryal |
+| 3dmodels.org KTM 1290 Super Duke R 2020 (önceki nesil) | Görülemedi (site robot doğrulaması istiyor) | Ana parçalar ayrı nesne; FBX, OBJ, 3DS, C4D | Sayfada görülemedi |
+| Hum3D KTM 1290 Super Duke R 2014 (daha eski nesil) | Görülemedi | 367.000 poligon, kaplamalı, UV'li, ana parçalar ayrı | Web kısıtı belirtilmemiş |
+| Sketchfab "Ktm-1290-super-duke-low-poly-and-stylized" | Ücretsiz | 14.664 yüz, stilize; aynı model başka hesaplarca da yüklenmiş, asıl sahibi belirsiz | CC Attribution |
+
+Web görüntüleyici (three.js/glTF) model dosyasını tarayıcıya gönderdiği için pazar yerlerinin standart lisansları yeterli değil; satıcıdan ek lisans gerekecek. KTM markası ayrıca izin gerektirebilir. Bu bir hukuki değerlendirme değildir.
+
+### Saklanan dosyalar (`tasarim/blender/testler/`, `.gitignore` kapsamında, commit edilmedi)
+```
+testler/v1/  rodaj-motosiklet_EAS_radial_test.blend   v1 (eklenti, Radial Technical)
+             rodaj_EAS_radial_onizleme.gif            v1 önizleme (geçici geniş kamera)
+             rodaj_EAS_dogrulama_raporu.json          v1 doğrulama (21/21)
+             eklenti_testleri_blender53.log           eklentinin kendi testleri, Blender 5.3.0 (335/335)
+             build_radial.py, verify_test.py, render_wide.py, framing_stats.py,
+             inspect_scene.py, api_probe.py, negative_scale_check.py
+             SHA256SUMS.txt
+testler/v2/  rodaj-motosiklet_EAS_v2_test.blend       v2 (gerçekçi yönler, Blender 5.3)
+             rodaj_v2_onizleme_sahne_kamerasi.gif     v2 önizleme (sahne kamerası)
+             rodaj_v2_dogrulama_raporu.json           v2 doğrulama (23/23)
+             v2_patlama_tasarimi.csv                  99 parça + 7 işaret için yer değiştirme (m) ve gerekçe
+             build_v2.py                              v2'yi orijinal dosyanın kopyasından yeniden üreten betik
+             verify_v2.py, render_preview.py, marker_check.py, parts_table.py
+             SHA256SUMS.txt
+```
+- **Bütünlük:** 22 dosya kopyalandı ve SHA-256 ile doğrulandı. `.blend`, `.json`, `.csv`, `.log` ve `.py` dosyaları kaynakla bayt bayt aynı.
+- **GIF'ler:** İki GIF'in değeri farklı çıktı. Aktarım sırasında platform her GIF'e 5.796 baytlık bir C2PA içerik kimlik bilgisi (köken) bloğu ekledi. Bu blok dışında dosyalar bayt bayt aynı; 61 karenin pikselleri birebir aynı. Köken bloğu silinmedi. `SHA256SUMS.txt` dosyaları klasördeki gerçek dosyalara göre üretildi; `sha256sum -c` (Mac'te `shasum -a 256 -c SHA256SUMS.txt`) ile tüm dosyalar geçiyor. Kaynaktaki GIF değerleri: v1 `f498efd254f957cf52905d4d6f07ba1c0e38d6c8a7b84685885625c2566b19c0`, v2 `527d578b20803c6787c328904ed6bffb6a748dff93e24e9d75fb572a812b9bc9`.
+- **`.gitignore`:** `tasarim/blender/testler/` satırı eklendi; `git check-ignore` ile doğrulandı. Klasörden depoya girecek dosya yok.
+- **`CLAUDE.md`:** 5. bölümün sonuna "Durum notu (3 Aralık 2026)" eklendi: animasyon altyapısı onaylandı, nihai model henüz temin edilmedi.
+
+### Diğer araçlar
+- **Blender:** Yalnızca görüntülendi (sürüm 5.3.0 ve dosya yolu okundu); sahnede değişiklik yapılmadı.
+- **Claude tarayıcısı:** YouTube transkripti ve pazar yeri sayfaları okundu; satın alma veya giriş yapılmadı.
+- **Claude Docs:** Bu oturumda yanlışlıkla ayrı bir "Rodaj Exploded View — Geliştirme Günlüğü" belgesi açıldı. İçeriği bu bölüme taşındı. Kullanıcı kararıyla belge silinmedi, arşiv olarak duruyor. Bundan sonra yalnızca bu dosya (`GELISTIRME_GUNLUGU.md`) güncellenir.
+
+### Sıradaki
+Profesyonel KTM 1390 Super Duke R modeli temin edilecek. Satın almadan önce REYSTUDIO'ya parçaların ayrı nesne olup olmadığı ve web görüntüleyici için genişletilmiş lisans sorulabilir (mesaj kullanıcı onayıyla gönderilir). Model gelince `build_v2.py` yeni modelin parça adlarına ve gruplarına uyarlanacak; çakışmalar, mekanik yönler ve bakım noktaları yeni model üzerinden değerlendirilecek. O zamana kadar web entegrasyonu yapılmayacak.

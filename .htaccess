@@ -8,7 +8,7 @@ DirectoryIndex index.php
 <IfModule mod_rewrite.c>
     RewriteEngine On
     RewriteRule (^|/)\. - [F,L]
-    RewriteRule ^(data|lib|testler|tasarim|araclar|node_modules)(/|$) - [F,L]
+    RewriteRule ^(data|lib|testler|tasarim|araclar|arsiv|node_modules)(/|$) - [F,L]
 </IfModule>
 
 # Doküman, yapılandırma ve kaynak dosyaları yasak (mod_rewrite olmasa da çalışır)

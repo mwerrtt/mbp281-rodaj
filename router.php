@@ -32,7 +32,7 @@ if (preg_match('/[\x00-\x1F\x7F]/', $yol)) {
 
 $yasakKaliplar = [
     '#(^|/)\.#',                                                     // .git, .htaccess, .env ...
-    '#^/(data|lib|testler|tasarim|araclar|node_modules)(/|$)#i',     // gizli klasörler
+    '#^/(data|lib|testler|tasarim|araclar|arsiv|node_modules)(/|$)#i',     // gizli klasörler
     '#\.(md|json|lock|log|ya?ml|sh|blend\d*|ai|psd|dist|bak|tmp)$#i', // doküman ve kaynak dosyaları
     '#^/router\.php$#i',
 ];
