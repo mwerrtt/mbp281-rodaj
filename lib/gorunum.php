@@ -251,7 +251,7 @@ function sayfa_sonu(): void
 <footer class="alt-bilgi">
   <div class="alt-ic">
     <p><?= logo_svg('alt-logo', true) ?><span>Rodaj, motosiklet bakım takibi.</span></p>
-    <p class="soluk"><?= e(ARALIK_UYARI_METNI) ?></p>
+    <p class="soluk"><?= e(ARALIK_UYARI_METNI) ?> <a href="kaynaklar.php">Görsel kaynakları ve lisanslar</a></p>
   </div>
 </footer>
 </body>

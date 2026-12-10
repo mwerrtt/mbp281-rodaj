@@ -104,64 +104,117 @@ $aracDeger = static function (string $alan) use ($arac, $aracGirdisi): string {
 };
 $gecmis = array_reverse($b['km_gecmisi']);
 $ilkKayit = $b['kayitlar'] !== [] ? $b['kayitlar'][count($b['kayitlar']) - 1] : null;
+$gorsel = arac_gorseli($arac, $b['foto_var']);
+$katalogModel = katalog_bul($arac['katalog_id']);
+$kategori = katalog_kategori_adi($katalogModel['kategori'] ?? null);
+$seciliKatalog = $aracDeger('katalog_id');
+$gruplar = katalog_markaya_gore();
+$seciliModel = katalog_bul($seciliKatalog);
+$seciliAtif = $seciliModel !== null && katalog_gorseli_var_mi($seciliModel) ? katalog_atfi($seciliModel) : null;
+$markaAdi = $arac['marka'] !== '' ? $arac['marka'] : null;
+$modelAdi = $arac['model'] !== '' ? $arac['model'] : ($markaAdi === null ? 'Motosikletim' : '');
 
 sayfa_basi('Garaj', 'garaj', true, $b);
 ?>
-<div class="garaj-ust">
-  <section class="garaj-foto" aria-labelledby="foto-baslik">
-    <h2 id="foto-baslik" class="gorsel-gizli">Araç fotoğrafı</h2>
-    <?php if ($b['foto_var']): ?>
-    <div class="arac-foto"><img src="foto.php?v=<?= e(substr((string) $arac['foto'], 17, 8)) ?>" alt="<?= e(arac_adi($arac)) ?> fotoğrafı" width="1600" height="900" data-foto-onizleme></div>
-    <?php else: ?>
-    <div class="arac-foto bos" data-foto-bos><?= ikon('foto') ?><span class="gorsel-gizli">Henüz fotoğraf yok</span></div>
+<section class="arac-sahne gorsel-<?= e($gorsel['tur']) ?>" aria-labelledby="arac-adi" data-arac-sahne>
+  <div class="arac-sahne-gorsel">
+    <?php if ($gorsel['src'] !== null): ?>
+    <img src="<?= e($gorsel['src']) ?>"<?= $gorsel['srcset'] !== null ? ' srcset="' . e($gorsel['srcset']) . '" sizes="(max-width: 960px) 100vw, 64vw"' : '' ?> alt="<?= e($gorsel['alt']) ?>" width="<?= $gorsel['en'] ?>" height="<?= $gorsel['boy'] ?>" fetchpriority="high" decoding="async" data-arac-gorsel>
     <?php endif; ?>
-    <form method="post" action="garaj.php" enctype="multipart/form-data" class="foto-formu" data-foto-formu>
-      <input type="hidden" name="csrf" value="<?= e(csrf_jetonu()) ?>">
-      <input type="hidden" name="islem" value="foto">
-      <div class="alan">
-        <label for="foto"><?= $b['foto_var'] ? 'Fotoğrafı değiştir' : 'Fotoğraf ekle' ?></label>
-        <input id="foto" name="foto" type="file" accept="image/jpeg,image/png,image/webp" required<?= $fotoHatasi !== null ? ' aria-invalid="true" aria-describedby="hata-foto"' : '' ?>>
-        <?php if ($fotoHatasi !== null): ?><p class="alan-hatasi" id="hata-foto" role="alert"><?= e($fotoHatasi) ?></p><?php endif; ?>
-        <p class="alan-ipucu">JPEG, PNG veya WebP, en fazla <?= (int) (FOTO_UST_BAYT / 1024 / 1024) ?> MB. Konum ve kamera bilgileri (EXIF/GPS) kaydedilmeden silinir.</p>
-      </div>
-      <button type="submit" class="dugme" data-gonder><?= ikon('foto') ?>Yükle</button>
-    </form>
-    <?php if ($b['foto_var']): ?>
-    <form method="post" action="garaj.php">
-      <input type="hidden" name="csrf" value="<?= e(csrf_jetonu()) ?>">
-      <input type="hidden" name="islem" value="foto_sil">
-      <button type="submit" class="metin-dugme">Fotoğrafı kaldır</button>
-    </form>
-    <?php endif; ?>
-  </section>
-
-  <section class="arac-baslik" aria-labelledby="arac-adi">
-    <h1 id="arac-adi" class="arac-ad"><?= str_replace('-', "\u{2011}", e(arac_adi($arac))) ?></h1>
-    <?php if ($arac['plaka'] !== ''): ?><p><span class="plaka-rozet"><?= e($arac['plaka']) ?></span></p><?php endif; ?>
-    <dl class="bilgi-listesi">
-      <div><dt>Güncel kilometre</dt><dd><?= e(km_bicimle($b['guncel_km'])) ?></dd></div>
+    <div class="arac-sahne-bos">
+      <span class="bos-iz" aria-hidden="true"><?= e(mb_strtoupper($markaAdi ?? 'Rodaj', 'UTF-8')) ?></span>
+      <p><?= $gorsel['tur'] === 'yok' ? ($katalogModel !== null ? 'Bu model için katalogda fotoğraf yok.' : 'Henüz fotoğraf yok.') : 'Fotoğraf yüklenemedi.' ?> <a href="#foto">Kendi fotoğrafınızı ekleyin</a>.</p>
+    </div>
+  </div>
+  <div class="arac-sahne-metin">
+    <?php if ($markaAdi !== null): ?><p class="arac-marka"><?= e($markaAdi) ?></p><?php endif; ?>
+    <h1 id="arac-adi" class="arac-model"><?php if ($markaAdi !== null): ?><span class="gorsel-gizli"><?= e($markaAdi) ?> </span><?php endif; ?><?= str_replace('-', "\u{2011}", e($modelAdi)) ?></h1>
+    <?php if ($arac['plaka'] !== ''): ?><p class="arac-plaka"><span class="plaka-rozet"><?= e($arac['plaka']) ?></span></p><?php endif; ?>
+  </div>
+  <div class="arac-sahne-alt">
+    <dl class="arac-olcumler">
+      <div><dt>Kilometre</dt><dd><?= e(number_format($b['guncel_km'], 0, ',', '.')) ?><small> km</small></dd></div>
       <div><dt>Model yılı</dt><dd><?= $arac['yil'] !== null ? $arac['yil'] : '—' ?></dd></div>
-      <div><dt>Motor hacmi</dt><dd><?= $arac['motor_cc'] !== null ? $arac['motor_cc'] . ' cc' : '—' ?></dd></div>
-      <div><dt>Renk</dt><dd><?= $arac['renk'] !== '' ? e($arac['renk']) : '—' ?></dd></div>
-      <div><dt>Bakım kaydı</dt><dd><?= count($b['kayitlar']) ?><?= $ilkKayit !== null ? ', ilki ' . e(tarih_bicimle($ilkKayit['tarih'])) : '' ?></dd></div>
-      <div><dt>Günlük ortalama</dt><dd><?= $b['gunluk_km'] !== null ? e(number_format($b['gunluk_km'], 0, ',', '.')) . ' km' : 'Veri yetersiz' ?></dd></div>
+      <div><dt>Motor</dt><dd><?= $arac['motor_cc'] !== null ? e(number_format($arac['motor_cc'], 0, ',', '.')) . '<small> cc</small>' : '—' ?></dd></div>
+      <div><dt>Sınıf</dt><dd><?= $kategori !== null ? e($kategori) : '—' ?></dd></div>
     </dl>
-  </section>
-</div>
+    <div class="arac-eylemleri">
+      <a class="dugme dugme-birincil" href="#arac-duzenle"><?= ikon('duzenle') ?>Motosikleti düzenle</a>
+      <a class="dugme" href="#foto"><?= ikon('foto') ?><?= $gorsel['tur'] === 'kisisel' ? 'Fotoğrafı değiştir' : 'Fotoğraf ekle' ?></a>
+    </div>
+  </div>
+  <?php if ($gorsel['tur'] === 'katalog' && $gorsel['atif'] !== null): $a = $gorsel['atif']; ?>
+  <p class="gorsel-atif">Katalog fotoğrafı: <a href="<?= e($a['kaynak']) ?>" rel="noopener" target="_blank"><?= e($a['yazar']) ?></a>, <?= $a['lisans_url'] !== null ? '<a href="' . e($a['lisans_url']) . '" rel="noopener license" target="_blank">' . e($a['lisans']) . '</a>' : e($a['lisans']) ?>, Wikimedia Commons. Temsilî görseldir; sizin motosikletiniz değildir.</p>
+  <?php elseif ($gorsel['tur'] === 'kisisel'): ?>
+  <p class="gorsel-atif">Kendi fotoğrafınız. Yalnızca siz görebilirsiniz.</p>
+  <?php endif; ?>
+</section>
+
+<dl class="arac-ek">
+  <div><dt>Renk</dt><dd><?= $arac['renk'] !== '' ? e($arac['renk']) : '—' ?></dd></div>
+  <div><dt>Bakım kaydı</dt><dd><?= count($b['kayitlar']) ?><?= $ilkKayit !== null ? ', ilki ' . e(tarih_bicimle($ilkKayit['tarih'])) : '' ?></dd></div>
+  <div><dt>Günlük ortalama</dt><dd><?= $b['gunluk_km'] !== null ? e(number_format($b['gunluk_km'], 0, ',', '.')) . ' km' : 'Veri yetersiz' ?></dd></div>
+  <?php if ($katalogModel !== null && katalog_yil_araligi($katalogModel) !== null): ?><div><dt>Üretim</dt><dd><?= e(katalog_yil_araligi($katalogModel)) ?></dd></div><?php endif; ?>
+</dl>
 
 <div class="garaj-izgara bolum">
-  <section aria-labelledby="bilgi-baslik">
-    <?= bolum_basligi('bilgi-baslik', 'Araç bilgileri', 'Bütün alanlar isteğe bağlıdır; raporda ve kontrol merkezinde görünür.') ?>
-    <form method="post" action="garaj.php" class="arac-formu" data-dogrula novalidate>
+  <section id="arac-duzenle" aria-labelledby="bilgi-baslik">
+    <?= bolum_basligi('bilgi-baslik', 'Motosiklet', 'Kataloğdan marka ve modelinizi seçin. Listede yoksa elle tanımlayın. Plaka dışındaki bütün alanlar raporda görünür.') ?>
+    <form method="post" action="garaj.php#arac-duzenle" class="arac-formu" data-dogrula data-katalog-formu novalidate>
       <input type="hidden" name="csrf" value="<?= e(csrf_jetonu()) ?>">
       <input type="hidden" name="islem" value="arac">
-      <?php if ($aracHatalari !== []): ?><div class="form-izgara-tam"><?= hata_ozeti($aracHatalari, 'Araç bilgileri kaydedilmedi.') ?></div><?php endif; ?>
+      <?php if ($aracHatalari !== []): ?><div class="form-izgara-tam"><?= hata_ozeti($aracHatalari, 'Motosiklet bilgileri kaydedilmedi.') ?></div><?php endif; ?>
+      <div class="alan js-gerekli">
+        <label for="marka_sec">Marka</label>
+        <select id="marka_sec" data-marka-sec>
+          <option value="">Marka seçin</option>
+          <?php foreach ($gruplar as $g): ?>
+          <option value="<?= e($g['ad']) ?>"<?= $seciliModel !== null && $seciliModel['marka'] === $g['ad'] ? ' selected' : '' ?>><?= e($g['ad']) ?><?= $g['modeller'] === [] ? ' (katalogda model yok)' : '' ?></option>
+          <?php endforeach; ?>
+          <option value="__diger">Başka bir marka</option>
+        </select>
+      </div>
+      <div class="alan">
+        <label for="katalog_id">Model</label>
+        <select id="katalog_id" name="katalog_id" data-model-sec<?= aria_hata($aracHatalari, 'katalog_id') ?>>
+          <option value="">Katalogda yok, elle gireceğim</option>
+          <?php foreach ($gruplar as $g): if ($g['modeller'] === []) { continue; } ?>
+          <optgroup label="<?= e($g['ad']) ?>">
+            <?php foreach ($g['modeller'] as $m): $atif = katalog_gorseli_var_mi($m) ? katalog_atfi($m) : null; ?>
+            <option value="<?= e($m['id']) ?>" data-marka="<?= e($m['marka']) ?>" data-model="<?= e($m['model']) ?>"<?php
+              if ($atif !== null) { echo ' data-gorsel="' . e($m['gorsel_kucuk'] ?? $m['gorsel']) . '" data-atif="' . e($atif['yazar'] . ', ' . $atif['lisans']) . '"'; }
+              if (is_int($m['motor_cc'] ?? null)) { echo ' data-cc="' . $m['motor_cc'] . '"'; }
+              if (is_int($m['yil_baslangic'] ?? null)) { echo ' data-yil-bas="' . $m['yil_baslangic'] . '"'; }
+              if (is_int($m['yil_bitis'] ?? null)) { echo ' data-yil-bit="' . $m['yil_bitis'] . '"'; }
+            ?><?= $seciliKatalog === $m['id'] ? ' selected' : '' ?>><?= e($m['model']) ?><?= katalog_yil_araligi($m) !== null ? ' (' . e(katalog_yil_araligi($m)) . ')' : '' ?></option>
+            <?php endforeach; ?>
+          </optgroup>
+          <?php endforeach; ?>
+        </select>
+        <?= alan_hatasi($aracHatalari, 'katalog_id') ?>
+        <p class="alan-ipucu" data-yil-ipucu><?= $seciliModel !== null && katalog_yil_araligi($seciliModel) !== null ? 'Üretim: ' . e(katalog_yil_araligi($seciliModel)) . '.' : 'Katalogdaki model seçildiğinde marka, model ve motor hacmi otomatik doldurulur.' ?></p>
+      </div>
+      <figure class="katalog-onizleme<?= $seciliAtif === null ? ' bos' : '' ?>" data-katalog-onizleme aria-live="polite">
+        <img src="<?= $seciliAtif !== null ? e($seciliModel['gorsel_kucuk'] ?? $seciliModel['gorsel']) : '' ?>" alt="" width="800" height="500" loading="lazy" decoding="async"<?= $seciliAtif === null ? ' hidden' : '' ?>>
+        <figcaption><?= $seciliAtif !== null ? 'Fotoğraf: ' . e($seciliAtif['yazar'] . ', ' . $seciliAtif['lisans']) : ($seciliModel !== null ? 'Bu model için katalog fotoğrafı yok; kendi fotoğrafınızı ekleyebilirsiniz.' : 'Model seçildiğinde katalog fotoğrafı burada görünür.') ?></figcaption>
+      </figure>
+      <fieldset class="elle-giris form-izgara-tam" data-elle-giris>
+        <legend>Katalogda yoksa elle tanımlayın</legend>
+        <div class="alan">
+          <label for="marka">Marka</label>
+          <input id="marka" name="marka" type="text" maxlength="40" autocomplete="off" value="<?= e($aracDeger('marka')) ?>"<?= aria_hata($aracHatalari, 'marka') ?>>
+          <?= alan_hatasi($aracHatalari, 'marka') ?>
+        </div>
+        <div class="alan">
+          <label for="model">Model</label>
+          <input id="model" name="model" type="text" maxlength="60" autocomplete="off" value="<?= e($aracDeger('model')) ?>"<?= aria_hata($aracHatalari, 'model') ?>>
+          <?= alan_hatasi($aracHatalari, 'model') ?>
+        </div>
+      </fieldset>
       <?php foreach ([
-          'marka' => ['Marka', 'text', 'maxlength="40" autocomplete="off"'],
-          'model' => ['Model', 'text', 'maxlength="60" autocomplete="off"'],
           'yil' => ['Model yılı', 'number', 'inputmode="numeric" min="1950" max="' . ((int) date('Y') + 1) . '"'],
-          'plaka' => ['Plaka', 'text', 'maxlength="15" autocomplete="off" autocapitalize="characters"'],
           'motor_cc' => ['Motor hacmi (cc)', 'number', 'inputmode="numeric" min="50" max="3000"'],
+          'plaka' => ['Plaka', 'text', 'maxlength="15" autocomplete="off" autocapitalize="characters"'],
           'renk' => ['Renk', 'text', 'maxlength="30" autocomplete="off"'],
       ] as $alan => [$etiket, $tip, $ek]): ?>
       <div class="alan">
@@ -171,9 +224,35 @@ sayfa_basi('Garaj', 'garaj', true, $b);
       </div>
       <?php endforeach; ?>
       <div class="form-eylemleri">
-        <button type="submit" class="dugme dugme-birincil" data-gonder><?= ikon('onay') ?>Bilgileri kaydet</button>
+        <button type="submit" class="dugme dugme-birincil" data-gonder><?= ikon('onay') ?>Motosikleti kaydet</button>
       </div>
     </form>
+  </section>
+
+  <div class="garaj-yan">
+  <section id="foto" aria-labelledby="foto-baslik">
+    <?= bolum_basligi('foto-baslik', 'Fotoğraf', 'Kendi fotoğrafınız katalog fotoğrafının yerine gösterilir ve yalnızca size sunulur.') ?>
+    <?php if ($b['foto_var']): ?>
+    <div class="arac-foto kucuk"><img src="foto.php?v=<?= e(substr((string) $arac['foto'], 17, 8)) ?>" alt="Yüklediğiniz fotoğraf" width="1600" height="1000" loading="lazy" decoding="async" data-foto-onizleme></div>
+    <?php endif; ?>
+    <form method="post" action="garaj.php#foto" enctype="multipart/form-data" class="foto-formu" data-foto-formu>
+      <input type="hidden" name="csrf" value="<?= e(csrf_jetonu()) ?>">
+      <input type="hidden" name="islem" value="foto">
+      <div class="alan">
+        <label for="foto"><?= $b['foto_var'] ? 'Fotoğrafı değiştir' : 'Kendi fotoğrafınızı ekleyin' ?></label>
+        <input id="foto" name="foto" type="file" accept="image/jpeg,image/png,image/webp" required<?= $fotoHatasi !== null ? ' aria-invalid="true" aria-describedby="hata-foto"' : '' ?>>
+        <?php if ($fotoHatasi !== null): ?><p class="alan-hatasi" id="hata-foto" role="alert"><?= e($fotoHatasi) ?></p><?php endif; ?>
+        <p class="alan-ipucu">JPEG, PNG veya WebP, en fazla <?= (int) (FOTO_UST_BAYT / 1024 / 1024) ?> MB. Konum ve kamera bilgileri (EXIF/GPS) kaydedilmeden silinir.</p>
+      </div>
+      <button type="submit" class="dugme" data-gonder><?= ikon('foto') ?>Yükle</button>
+    </form>
+    <?php if ($b['foto_var']): ?>
+    <form method="post" action="garaj.php#foto">
+      <input type="hidden" name="csrf" value="<?= e(csrf_jetonu()) ?>">
+      <input type="hidden" name="islem" value="foto_sil">
+      <button type="submit" class="metin-dugme">Fotoğrafı kaldır<?= $katalogModel !== null ? ', katalog fotoğrafına dön' : '' ?></button>
+    </form>
+    <?php endif; ?>
   </section>
 
   <section id="km" aria-labelledby="km-baslik">
@@ -205,6 +284,7 @@ sayfa_basi('Garaj', 'garaj', true, $b);
     </table>
     <?php endif; ?>
   </section>
+  </div>
 </div>
 <?php
 sayfa_sonu();

@@ -24,7 +24,8 @@ Rodaj, motosiklet sahiplerinin bakım kayıtlarını tek yerde tutmasını sağl
 | `plan.php` | Her tür için durum şeridi; kullanıcının düzenleyebildiği km ve süre aralıkları, örnek değerlere dönme |
 | `takvim.php` | Aylık takvim: yapılan bakımlar ve tahmini bakım günleri, yaklaşan bakım ajandası |
 | `masraflar.php` | Toplam, yıllık, kayıt başına ve km başına maliyet; aylık, yıllık ve kategori grafikleri |
-| `garaj.php` | Araç bilgileri, kullanıcının yüklediği araç fotoğrafı, güncel km ve km geçmişi |
+| `garaj.php` | Dijital garaj: katalogdan marka ve model seçimi (ya da elle tanımlama), model fotoğrafı, kişisel fotoğraf, güncel km ve km geçmişi |
+| `kaynaklar.php` | Katalog fotoğraflarının kaynak, yazar ve lisans listesi (herkese açık) |
 | `bildirimler.php` | Geciken ve yaklaşan bakımlardan üretilen bildirimler; okundu / okunmadı işaretleme |
 | `rapor.php` | Yazdırılabilir bakım raporu |
 | `disa-aktar.php` | Filtreye uygun kayıtların CSV dışa aktarımı |
@@ -68,6 +69,8 @@ rodaj/
 │   ├── dogrulama.php       Sunucu tarafı doğrulama
 │   ├── bakim.php           Durum, filtre, arama, masraf, takvim ve bildirim hesapları
 │   ├── arac.php            Araç bilgisi, aralıklar, km geçmişi, fotoğraf kaydetme
+│   ├── katalog.php         Motosiklet kataloğu okuma, görsel önceliği, atıf
+│   ├── motosiklet-katalogu.json  Marka/model kataloğu (salt okunur, web'e kapalı)
 │   ├── baglam.php          Sayfaların ortak verisi (durumlar, güncel km, bildirimler)
 │   ├── gorunum.php         HTML escape, ortak sayfa iskeleti, form ve bileşenler
 │   └── baslat.php          Ortak başlatıcı ve hata yakalayıcı
@@ -77,14 +80,16 @@ rodaj/
 │   ├── css/rodaj.css       Arayüz stilleri ve tasarım belirteçleri
 │   ├── css/yazdir.css      Yazdırma stilleri
 │   ├── fonts/              Archivo woff2 ve lisansı
-│   └── img/                Logo, favicon, ikon sprite'ı, giriş görseli
-├── araclar/                Demo veri üretici, demo fotoğraf, XAMPP kopyalama betiği (web'e kapalı)
+│   ├── img/                Logo, favicon, ikon sprite'ı
+│   └── images/motorcycles/<marka>/<model>.webp   Katalog fotoğrafları (1600×1000 ve 800×500)
+├── araclar/                Demo veri üretici, katalog araştırma/üretim betikleri, XAMPP kopyalama betiği (web'e kapalı)
 ├── testler/                Birim ve HTTP testleri (web'e kapalı)
 ├── tasarim/                Logo ve tasarım kaynakları (web'e kapalı)
 ├── arsiv/                  İptal edilen 3D çalışmaları (web'e kapalı, uygulamada kullanılmaz)
 ├── index.php, gecmis.php, plan.php, takvim.php, masraflar.php, garaj.php,
 ├── bildirimler.php, rapor.php, ekle.php, duzenle.php, sil.php, giris.php
 ├── foto.php                Araç fotoğrafını yalnızca sahibine sunar
+├── kaynaklar.php           Görsel kaynakları ve lisansları
 ├── disa-aktar.php          CSV dışa aktarma
 ├── router.php              PHP yerleşik sunucusu için erişim kuralları
 ├── .htaccess               Apache erişim, sıkıştırma ve önbellek kuralları
@@ -109,7 +114,7 @@ macOS'ta Apache `daemon` kullanıcısıyla çalışır; Masaüstü gibi kişisel
    ```bash
    sudo mkdir /Applications/XAMPP/htdocs/rodaj && sudo chown "$(whoami)":admin /Applications/XAMPP/htdocs/rodaj
    ```
-3. Proje klasöründe kopyalama betiğini çalıştırın. Betik, Apache'nin yazabilmesi için `data/` ve `data/fotograflar/` iznini de ayarlar (`--veri` demo verisini ve demo fotoğrafını da kopyalar):
+3. Proje klasöründe kopyalama betiğini çalıştırın. Betik, Apache'nin yazabilmesi için `data/` ve `data/fotograflar/` iznini de ayarlar (`--veri` demo verisini de kopyalar):
    ```bash
    bash araclar/xampp-senkron.sh --veri
    ```
@@ -137,7 +142,21 @@ php araclar/demo-veri-olustur.php --zorla
 
 ## Araç fotoğrafı
 
-Garaj sayfasından JPEG, PNG veya WebP fotoğraf yüklenebilir (en fazla 8 MB, en az 200 × 150 piksel). Sunucu dosya türünü uzantıdan değil içerikten denetler, görüntüyü GD ile en fazla 1600 piksele küçültüp yeniden kodlar (EXIF ve GPS bilgileri silinir), dosya adını kendisi üretir ve dosyayı web'e kapalı `data/fotograflar/` altında saklar. Fotoğraf `foto.php` üzerinden yalnızca oturum açmış sahibine sunulur. Demo fotoğrafı, projenin arşivindeki özgün Blender renderından üretilmiştir.
+Garaj sayfasından JPEG, PNG veya WebP fotoğraf yüklenebilir (en fazla 8 MB, en az 200 × 150 piksel). Sunucu dosya türünü uzantıdan değil içerikten denetler, görüntüyü GD ile en fazla 1600 piksele küçültüp yeniden kodlar (EXIF ve GPS bilgileri silinir), dosya adını kendisi üretir ve dosyayı web'e kapalı `data/fotograflar/` altında saklar. Fotoğraf `foto.php` üzerinden yalnızca oturum açmış sahibine sunulur. Kişisel fotoğraflar `.gitignore` ile depodan dışlanır.
+
+Görsel önceliği: kişisel fotoğraf → seçilen modelin katalog fotoğrafı → tasarlanmış boş durum. Katalog fotoğrafı yüklenemezse sayfa aynı boş duruma geçer.
+
+## Motosiklet kataloğu ve görseller
+
+Garajda önce marka, sonra o markanın modelleri seçilir; seçilen modelin fotoğrafı, motor hacmi ve üretim yılları otomatik gelir. Katalogda olmayan bir motosiklet "Katalogda yok, elle gireceğim" seçeneğiyle tanımlanır.
+
+- **Kapsam:** 25 marka, 125 model (Türkiye'de yaygın 125 cc scooter ve motosikletler öncelikli). RKS ve Mondial marka olarak listelenir; doğrulanabilir model ve fotoğraf bulunamadığı için modelleri elle girilir.
+- **Veri:** `lib/motosiklet-katalogu.json` salt okunurdur ve web'den açılamaz. Her kayıtta kimlik, marka, model, üretim yılları, motor hacmi, kategori, teknik bilgi kaynağı (Wikipedia sayfası) ve görsel bilgileri bulunur. Doğrulanamayan alanlar boş bırakılmıştır (125 modelin 70'inde üretim yılı, 53'ünde motor hacmi var).
+- **Fotoğraflar:** 70 modelin fotoğrafı Wikimedia Commons'tan alınmıştır. Hepsinin lisansı yeniden kullanıma izin verir (CC BY, CC BY-SA, CC0 veya kamu malı). Her fotoğrafın kaynak sayfası, yazarı ve lisansı katalogda kayıtlıdır ve uygulamada `kaynaklar.php` sayfasında listelenir. Yapay zekâ ile üretilmiş görsel kullanılmamıştır. Filigranlı, okunabilir plakalı, yanlış model veya nesle ait görünen adaylar elenmiştir.
+- **İşleme:** Fotoğraflar yalnızca kırpılır ve orantılı ölçeklenir (16:10). Motosikletin geometrisi değiştirilmez. Her biri 1600×1000 ve 800×500 WebP olarak `assets/images/motorcycles/<marka>/<model>.webp` altında yerel olarak saklanır; meta veriler silinir.
+- **Uyarı:** Katalog fotoğrafı temsilîdir. Teknik bilgiler model ailesinin genel değerleridir; motosikletinizin ruhsat ve kılavuz bilgilerinin yerine geçmez.
+
+Katalog araçları (`araclar/katalog/`, web'e kapalı): `arastir.php` Wikipedia ve Commons'tan aday toplar, `kontak.php` ve `inceleme.php` gözle kontrol sayfaları üretir, `secimler.php` elle doğrulanmış seçimleri tutar, `olustur.php` görselleri indirip işler ve kataloğu yazar.
 
 ## Bakım aralıkları ve uyarı eşiği
 
@@ -179,14 +198,14 @@ bash testler/http-calistir.sh                  # HTTP güvenlik ve işlev testle
 bash testler/http-calistir.sh /Applications/XAMPP/bin/php   # aynı testler, XAMPP'ın PHP 8.0 sunucusuyla
 ```
 
-`http-calistir.sh` projenin geçici bir kopyasını oluşturur ve gerçek `data/` klasörüne dokunmaz. Çalışan bir XAMPP kopyasına karşı `php testler/http-test.php http://localhost/rodaj/` de kullanılabilir; bu test demo fotoğrafını değiştirir, sonra `bash araclar/xampp-senkron.sh --veri` ile demo verisi geri yüklenir.
+`http-calistir.sh` projenin geçici bir kopyasını oluşturur ve gerçek `data/` klasörüne dokunmaz. Çalışan bir XAMPP kopyasına karşı `php testler/http-test.php http://localhost/rodaj/` de kullanılabilir; bu test demo aracını ve fotoğrafını değiştirir, sonra `bash araclar/xampp-senkron.sh --veri` ile demo verisi geri yüklenir.
 
-Son ölçülen sonuçlar (10 Aralık 2026):
+Son ölçülen sonuçlar (10 Aralık 2026; Lighthouse ve performans satırları katalog güncellemesinden önceki ölçümdür):
 
 | Kontrol | Sonuç |
 |---|---|
-| Birim testleri, PHP 8.5.6 ve PHP 8.0.28 | 94/94 |
-| HTTP testleri, PHP 8.5.6 ve PHP 8.0.28 yerleşik sunucu | 94/94 |
+| Birim testleri, PHP 8.5.6 ve PHP 8.0.28 | 103/103 |
+| HTTP testleri, PHP 8.5.6 ve PHP 8.0.28 yerleşik sunucu | 105/105 |
 | Lighthouse (mobil): giriş, merkez, geçmiş, plan, takvim, masraflar, garaj, ekle | Erişilebilirlik 100, En iyi uygulamalar 100, SEO 100 |
 | Performans izi, kontrol merkezi (4× CPU, Slow 4G, yerel sunucu) | LCP 2.171 ms, CLS 0,00 |
 | Konsol hatası (bütün sayfalar, 320 ve 1440 px) | 0 |
@@ -203,4 +222,4 @@ Apache/XAMPP üzerindeki yeni sürüm testi henüz çalıştırılmadı (ayrınt
 
 ## Lisans ve not
 
-Bu proje eğitim amaçlı hazırlanmıştır. Logo, ikonlar ve demo görselleri proje için özgün olarak üretilmiştir. Archivo yazı tipi SIL Open Font License 1.1 ile dağıtılır. Geliştirmede Claude Code (yapay zekâ kodlama aracı) ve Playwright, Chrome DevTools gibi test araçları kullanılmıştır; kullanılan araçlar ve gerçek test çıktıları [GELISTIRME_GUNLUGU.md](GELISTIRME_GUNLUGU.md) dosyasında kayıtlıdır. Kodu anlamak ve doğrulamak öğrencinin sorumluluğundadır.
+Bu proje eğitim amaçlı hazırlanmıştır. Logo ve ikonlar proje için özgün olarak üretilmiştir. Motosiklet fotoğrafları Wikimedia Commons yazarlarına aittir; yazar ve lisans bilgileri `kaynaklar.php` sayfasında ve `assets/images/motorcycles/KAYNAKLAR.md` dosyasında yer alır. CC BY-SA lisanslı fotoğrafların kırpılmış hâlleri aynı lisansla paylaşılır. Archivo yazı tipi SIL Open Font License 1.1 ile dağıtılır. Geliştirmede Claude Code (yapay zekâ kodlama aracı) ve Playwright, Chrome DevTools gibi test araçları kullanılmıştır; kullanılan araçlar ve gerçek test çıktıları [GELISTIRME_GUNLUGU.md](GELISTIRME_GUNLUGU.md) dosyasında kayıtlıdır. Kodu anlamak ve doğrulamak öğrencinin sorumluluğundadır.

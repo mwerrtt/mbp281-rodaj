@@ -13,6 +13,7 @@ declare(strict_types=1);
 require_once __DIR__ . '/ayarlar.php';
 require_once __DIR__ . '/veri.php';
 require_once __DIR__ . '/dogrulama.php';
+require_once __DIR__ . '/katalog.php';
 
 /** Fotoğraf yükleme hatası. Mesajı kullanıcıya gösterilebilir. */
 final class FotoHatasi extends RuntimeException
@@ -23,11 +24,12 @@ final class FotoHatasi extends RuntimeException
 // Araç bilgileri
 // -----------------------------------------------------------------------------
 
-/** @return array{marka: string, model: string, yil: ?int, plaka: string, renk: string, motor_cc: ?int, foto: ?string} */
+/** @return array{katalog_id: ?string, marka: string, model: string, yil: ?int, plaka: string, renk: string, motor_cc: ?int, foto: ?string} */
 function arac_bilgisi(array $kullanici): array
 {
     $arac = is_array($kullanici['arac'] ?? null) ? $kullanici['arac'] : [];
     return [
+        'katalog_id' => is_string($arac['katalog_id'] ?? null) && katalog_kimligi_gecerli_mi($arac['katalog_id']) ? $arac['katalog_id'] : null,
         'marka'    => is_string($arac['marka'] ?? null) ? $arac['marka'] : '',
         'model'    => is_string($arac['model'] ?? null) ? $arac['model'] : '',
         'yil'      => is_int($arac['yil'] ?? null) ? $arac['yil'] : null,
@@ -47,6 +49,10 @@ function arac_adi(array $arac): string
 
 /**
  * Araç bilgisi formunu doğrular. Bütün alanlar isteğe bağlıdır.
+ *
+ * katalog_id doluysa marka ve model katalogdan alınır (formdaki marka/model
+ * yok sayılır); motor hacmi boş bırakılmışsa katalogdaki değer kullanılır.
+ * katalog_id boşsa kullanıcı motosikletini marka ve model yazarak tanımlar.
  *
  * @return array{0: ?array, 1: array<string, string>}
  */
@@ -91,6 +97,25 @@ function arac_formunu_dogrula(array $girdi): array
             $hatalar[$alan] = $etiket . ' ' . $alt . ' ile ' . $ust . ' arasında bir tam sayı olmalıdır.';
         } else {
             $temiz[$alan] = (int) $deger;
+        }
+    }
+
+    $katalogId = alan_metni($girdi, 'katalog_id');
+    $temiz['katalog_id'] = null;
+    if ($katalogId === null) {
+        $hatalar['katalog_id'] = 'Model için geçersiz veri tipi gönderildi.';
+    } elseif ($katalogId !== '') {
+        $m = katalog_kimligi_gecerli_mi($katalogId) ? katalog_bul($katalogId) : null;
+        if ($m === null) {
+            $hatalar['katalog_id'] = 'Seçilen model katalogda bulunamadı. Listeden bir model seçin ya da "Katalogda yok" seçeneğiyle elle girin.';
+        } else {
+            $temiz['katalog_id'] = $m['id'];
+            $temiz['marka'] = $m['marka'];
+            $temiz['model'] = $m['model'];
+            unset($hatalar['marka'], $hatalar['model']);
+            if (!isset($hatalar['motor_cc']) && ($temiz['motor_cc'] ?? null) === null && is_int($m['motor_cc'] ?? null)) {
+                $temiz['motor_cc'] = $m['motor_cc'];
+            }
         }
     }
 

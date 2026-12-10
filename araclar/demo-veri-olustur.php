@@ -96,20 +96,14 @@ foreach ([['2026-09-15', 24050], ['2026-10-20', 24280], ['2026-11-22', 24350]] a
     $kmGecmisi = km_gecmisine_ekle($kmGecmisi, $tarih, $km);
 }
 
-// Demo fotoğrafı: projenin kendi (özgün) Blender renderı. Eski demo fotoğrafları silinir.
-$fotoAdi = null;
-$demoFoto = __DIR__ . '/demo/arac-demo.jpg';
-if (is_file($demoFoto)) {
-    if (!is_dir(foto_dizini())) {
-        mkdir(foto_dizini(), 0775, true);
-    }
-    foreach (glob(foto_dizini() . '/*.jpg') ?: [] as $eski) {
-        unlink($eski);
-    }
-    $fotoAdi = $kullaniciId . '-' . yeni_kimlik() . '.jpg';
-    copy($demoFoto, foto_dizini() . DIRECTORY_SEPARATOR . $fotoAdi);
-    @chmod(foto_dizini() . DIRECTORY_SEPARATOR . $fotoAdi, 0664);
+// Demo hesabında kişisel fotoğraf yoktur; garaj katalogdaki lisanslı fotoğrafı gösterir.
+// Önceki demo verisinden kalan fotoğraflar silinir.
+foreach (glob(foto_dizini() . '/*.jpg') ?: [] as $eski) {
+    unlink($eski);
 }
+
+const DEMO_KATALOG_ID = 'yamaha-mt-07';
+$demoModel = katalog_bul(DEMO_KATALOG_ID);
 
 $kullanicilar = [
     'kullanicilar' => [[
@@ -118,8 +112,8 @@ $kullanicilar = [
         'ad'          => 'Demo Sürücü',
         'parola_hash' => password_hash('Rodaj2026!', PASSWORD_DEFAULT, PAROLA_SECENEKLERI),
         'guncel_km'   => 24350,
-        // Uydurma araç; gerçek bir marka veya modeli temsil etmez.
-        'arac'        => ['marka' => 'Atölye', 'model' => 'N-890 Naked', 'yil' => 2024, 'plaka' => '35 RDJ 281', 'renk' => 'Mat karbon', 'motor_cc' => 890, 'foto' => $fotoAdi],
+        // Katalogdaki gerçek bir model; plaka, renk ve bakım kayıtları uydurmadır.
+        'arac'        => ['katalog_id' => DEMO_KATALOG_ID, 'marka' => $demoModel['marka'] ?? 'Yamaha', 'model' => $demoModel['model'] ?? 'MT-07', 'yil' => 2021, 'plaka' => '35 RDJ 281', 'renk' => 'Gri', 'motor_cc' => $demoModel['motor_cc'] ?? 689, 'foto' => null],
         'araliklar'   => [],
         'km_gecmisi'  => $kmGecmisi,
         'okunan_bildirimler' => [],

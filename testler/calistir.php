@@ -23,6 +23,7 @@ require_once __DIR__ . '/../lib/veri.php';
 require_once __DIR__ . '/../lib/dogrulama.php';
 require_once __DIR__ . '/../lib/bakim.php';
 require_once __DIR__ . '/../lib/arac.php';
+require_once __DIR__ . '/../lib/katalog.php';
 
 $sonuclar = ['gecti' => 0, 'kaldi' => 0];
 
@@ -433,11 +434,12 @@ test('aralık formu: negatif, boş, sınır dışı ve dizi değerler reddedilir
 echo "\nAraç bilgileri ve km geçmişi\n";
 // =============================================================================
 test('araç formu: geçerli değerler, plaka büyük harfe çevrilir', function () {
-    [$t, $h] = arac_formunu_dogrula(['marka' => 'Atölye', 'model' => 'N-890', 'yil' => '2024', 'plaka' => '35  rdj 281', 'renk' => 'Gri', 'motor_cc' => '890']);
+    [$t, $h] = arac_formunu_dogrula(['marka' => 'Honda', 'model' => 'CB650R', 'yil' => '2024', 'plaka' => '35  rdj 281', 'renk' => 'Gri', 'motor_cc' => '649']);
     esit([], $h);
     esit('35 RDJ 281', $t['plaka']);
     esit(2024, $t['yil']);
-    esit(890, $t['motor_cc']);
+    esit(649, $t['motor_cc']);
+    esit(null, $t['katalog_id']);
 });
 test('araç formu: boş alanlar kabul edilir', function () {
     [$t, $h] = arac_formunu_dogrula(['marka' => '', 'model' => '', 'yil' => '', 'plaka' => '', 'renk' => '', 'motor_cc' => '']);
@@ -646,6 +648,134 @@ test('fotoğraf adı yol içeremez', function () {
 test('kullanıcı kaydında yanlış tipte araç alanı veri hatası sayılır', function () {
     istisna_bekle(VeriHatasi::class, fn() => veri_yapisini_dogrula('kullanicilar', ['kullanicilar' => [['id' => 'a', 'eposta' => 'b', 'parola_hash' => 'c', 'ad' => 'd', 'arac' => 'metin']]]));
     veri_yapisini_dogrula('kullanicilar', ['kullanicilar' => [['id' => 'a', 'eposta' => 'b', 'parola_hash' => 'c', 'ad' => 'd']]]);
+});
+
+// =============================================================================
+echo "\nMotosiklet kataloğu\n";
+// =============================================================================
+$katalogKok = dirname(__DIR__);
+$katalogLisanslari = '/^(CC0( 1\.0)?|Public domain|CC BY \d\.\d|CC BY-SA \d\.\d)$/';
+test('katalog okunur; istenen 25 markanın hepsi listede', function () {
+    $k = katalog();
+    $adlar = array_column($k['markalar'], 'ad');
+    foreach (['KTM', 'Yamaha', 'Honda', 'BMW', 'Ducati', 'Kawasaki', 'Suzuki', 'Triumph', 'Aprilia', 'Husqvarna', 'CFMoto', 'Benelli', 'Royal Enfield',
+        'Harley-Davidson', 'Indian', 'Bajaj', 'TVS', 'Moto Guzzi', 'MV Agusta', 'GasGas', 'Kymco', 'SYM', 'Vespa', 'RKS', 'Mondial'] as $marka) {
+        dogru(in_array($marka, $adlar, true), "$marka eksik");
+    }
+    dogru(count($k['modeller']) >= 50, 'katalogda en az 50 model olmalı: ' . count($k['modeller']));
+});
+test('her model kaydı: geçerli ve benzersiz kimlik, bilinen marka, makul yıl/hacim/kategori', function () {
+    $markalar = array_column(katalog()['markalar'], 'ad');
+    $ham = json_decode((string) file_get_contents(KATALOG_DOSYASI), true);
+    esit(count($ham['modeller']), count(katalog()['modeller']), 'yinelenen kimlik var');
+    foreach (katalog()['modeller'] as $id => $m) {
+        dogru(katalog_kimligi_gecerli_mi($id), "kimlik: $id");
+        dogru(in_array($m['marka'], $markalar, true), "$id marka listede yok");
+        dogru(trim($m['model']) !== '', "$id model boş");
+        foreach (['yil_baslangic', 'yil_bitis'] as $alan) {
+            dogru($m[$alan] === null || (is_int($m[$alan]) && $m[$alan] >= 1950 && $m[$alan] <= (int) date('Y') + 1), "$id $alan");
+        }
+        dogru($m['yil_bitis'] === null || $m['yil_baslangic'] === null || $m['yil_baslangic'] <= $m['yil_bitis'], "$id yıl sırası");
+        dogru($m['motor_cc'] === null || (is_int($m['motor_cc']) && $m['motor_cc'] >= 49 && $m['motor_cc'] <= 2500), "$id motor_cc");
+        dogru($m['kategori'] === null || isset(KATALOG_KATEGORILERI[$m['kategori']]), "$id kategori");
+        dogru($m['bilgi_kaynagi'] === null || str_starts_with($m['bilgi_kaynagi'], 'https://'), "$id bilgi kaynağı");
+        dogru(($m['motor_cc'] === null && $m['yil_baslangic'] === null) || $m['bilgi_kaynagi'] !== null, "$id teknik bilgi var ama kaynak yok");
+    }
+});
+test('katalog görselleri: dosya var, gerçek WebP, 1600×1000 ve 800×500, doğru klasörde', function () use ($katalogKok) {
+    $sayi = 0;
+    foreach (katalog()['modeller'] as $id => $m) {
+        if ($m['gorsel'] === null) {
+            esit(null, $m['gorsel_kaynak'], "$id görseli yok ama kaynağı var");
+            continue;
+        }
+        $sayi++;
+        dogru(katalog_gorseli_var_mi($m), "$id görsel dosyası yok: {$m['gorsel']}");
+        foreach ([[$m['gorsel'], 1600, 1000], [$m['gorsel_kucuk'], 800, 500]] as [$yol, $en, $boy]) {
+            $bas = (string) file_get_contents("$katalogKok/$yol", false, null, 0, 12);
+            dogru(substr($bas, 0, 4) === 'RIFF' && substr($bas, 8, 4) === 'WEBP', "$yol WebP değil");
+            $olcu = getimagesize("$katalogKok/$yol");
+            dogru($olcu !== false && $olcu[0] === $en && $olcu[1] === $boy, "$yol boyutu");
+        }
+        // Görsel, kaydın kendi kimliğinden türeyen yolda: marka/model eşleşmesi kaymaz.
+        $klasor = basename(dirname($m['gorsel']));
+        dogru(str_starts_with($id, $klasor . '-') && basename($m['gorsel'], '.webp') === substr($id, strlen($klasor) + 1), "$id yol eşleşmiyor: {$m['gorsel']}");
+    }
+    dogru($sayi > 0, 'hiç görsel yok');
+});
+test('katalog görsellerinin kaynağı, yazarı ve kabul edilen lisansı kayıtlı', function () use ($katalogLisanslari) {
+    foreach (katalog()['modeller'] as $id => $m) {
+        if ($m['gorsel'] === null) {
+            continue;
+        }
+        dogru(str_starts_with((string) $m['gorsel_kaynak'], 'https://commons.wikimedia.org/wiki/File:'), "$id kaynak");
+        dogru(preg_match($katalogLisanslari, (string) $m['gorsel_lisans']) === 1, "$id lisans: {$m['gorsel_lisans']}");
+        dogru(is_string($m['gorsel_yazar']) && trim($m['gorsel_yazar']) !== '', "$id yazar");
+        dogru(str_starts_with((string) $m['gorsel_dosya'], 'File:'), "$id dosya adı");
+    }
+});
+test('motosiklet görsel klasöründe katalogda olmayan (sahipsiz) görsel yok', function () use ($katalogKok) {
+    $kullanilan = [];
+    foreach (katalog()['modeller'] as $m) {
+        if ($m['gorsel'] !== null) {
+            $kullanilan[$m['gorsel']] = true;
+            $kullanilan[$m['gorsel_kucuk']] = true;
+        }
+    }
+    foreach (glob("$katalogKok/assets/images/motorcycles/*/*") ?: [] as $dosya) {
+        $goreli = substr($dosya, strlen($katalogKok) + 1);
+        dogru(isset($kullanilan[$goreli]), "sahipsiz dosya: $goreli");
+    }
+});
+test('araç formu: katalog modeli seçilince marka/model katalogdan, hacim boşsa katalogdan', function () {
+    $m = null;
+    foreach (katalog()['modeller'] as $aday) {
+        if (is_int($aday['motor_cc'])) {
+            $m = $aday;
+            break;
+        }
+    }
+    dogru($m !== null, 'hacmi bilinen model yok');
+    [$t, $h] = arac_formunu_dogrula(['katalog_id' => $m['id'], 'marka' => 'Sahte', 'model' => '<b>x</b>', 'yil' => '', 'plaka' => '', 'renk' => '', 'motor_cc' => '']);
+    esit([], $h);
+    esit($m['id'], $t['katalog_id']);
+    esit($m['marka'], $t['marka']);
+    esit($m['model'], $t['model']);
+    esit($m['motor_cc'], $t['motor_cc']);
+    [$t] = arac_formunu_dogrula(['katalog_id' => $m['id'], 'motor_cc' => '150']);
+    esit(150, $t['motor_cc'], 'kullanıcının girdiği hacim korunmalı');
+});
+test('araç formu: bilinmeyen veya bozuk katalog kimliği reddedilir', function () {
+    foreach (['yok-boyle-bir-model', '../lib/veri', 'YAMAHA-MT-07'] as $id) {
+        [$t, $h] = arac_formunu_dogrula(['katalog_id' => $id, 'marka' => 'Honda', 'model' => 'X']);
+        esit(null, $t, $id);
+        dogru(isset($h['katalog_id']) && strpos($h['katalog_id'], 'katalogda bulunamadı') !== false, $id);
+    }
+    [$t, $h] = arac_formunu_dogrula(['katalog_id' => ['dizi']]);
+    dogru(isset($h['katalog_id']), 'dizi kabul edildi');
+});
+test('görsel önceliği: kişisel fotoğraf > katalog fotoğrafı > yok', function () {
+    $m = null;
+    foreach (katalog()['modeller'] as $aday) {
+        if (katalog_gorseli_var_mi($aday)) {
+            $m = $aday;
+            break;
+        }
+    }
+    $arac = arac_bilgisi(['arac' => ['katalog_id' => $m['id'], 'marka' => $m['marka'], 'model' => $m['model'], 'foto' => 'aaaaaaaaaaaaaaaa-bbbbbbbbbbbbbbbb.jpg']]);
+    esit('kisisel', arac_gorseli($arac, true)['tur']);
+    $g = arac_gorseli($arac, false);
+    esit('katalog', $g['tur']);
+    esit($m['gorsel'], $g['src']);
+    esit($m['gorsel_lisans'], $g['atif']['lisans']);
+    esit('yok', arac_gorseli(arac_bilgisi(['arac' => ['katalog_id' => 'olmayan-model']]), false)['tur']);
+    esit('yok', arac_gorseli(arac_bilgisi(['arac' => ['marka' => 'Honda', 'model' => 'Elle']]), false)['tur']);
+    esit(null, arac_bilgisi(['arac' => ['katalog_id' => '../../etc']])['katalog_id'], 'bozuk kimlik okunmamalı');
+});
+test('üretim yılı metni', function () {
+    esit('2014 ve sonrası', katalog_yil_araligi(['yil_baslangic' => 2014, 'yil_bitis' => null]));
+    esit('2014–2020', katalog_yil_araligi(['yil_baslangic' => 2014, 'yil_bitis' => 2020]));
+    esit(null, katalog_yil_araligi(['yil_baslangic' => null, 'yil_bitis' => 2020]));
 });
 
 // =============================================================================

@@ -40,6 +40,13 @@ function dogru(bool $kosul, string $mesaj): void
     }
 }
 
+function esit(mixed $beklenen, mixed $gercek, string $mesaj = ''): void
+{
+    if ($beklenen !== $gercek) {
+        throw new RuntimeException(trim($mesaj . ': beklenen ' . var_export($beklenen, true) . ', gelen ' . var_export($gercek, true)));
+    }
+}
+
 /** Basit HTTP istemcisi: her örnek kendi çerezlerini tutar. */
 final class Istemci
 {
@@ -137,6 +144,7 @@ $yasakYollar = [
     'tasarim/', '.gitignore', '.htaccess', '.git/HEAD', '.git/config',
     'README.md', 'CLAUDE.md', 'GELISTIRME_PLANI.md', 'router.php', 'assets/', 'assets/css/',
     'data/fotograflar/', 'data/fotograflar/0123456789abcdef-0123456789abcdef.jpg', 'arsiv/', 'package.json',
+    'lib/motosiklet-katalogu.json', 'lib/katalog.php', 'araclar/katalog/secimler.php', 'assets/images/motorcycles/', 'assets/images/motorcycles/KAYNAKLAR.md',
     'DATA/bakim.json', 'data%2Fbakim.json', 'data/bakim.json%00.php', 'assets/../data/bakim.json',
 ];
 foreach ($yasakYollar as $yol) {
@@ -442,17 +450,89 @@ test('bildirim okundu / okunmadı / tümü işaretlenir; bilinmeyen anahtar 404'
     }
     dogru($sayi() === (int) $s[2], 'okunmamış durum geri yüklenmedi');
 });
+// Katalog yerel dosyadan okunur (test aynı depodan çalışır); demo hesabı DEMO_MODELI'ni kullanır.
+$katalogJson = json_decode((string) file_get_contents(__DIR__ . '/../lib/motosiklet-katalogu.json'), true);
+$katalogModelleri = array_column($katalogJson['modeller'], null, 'id');
+const DEMO_MODELI = 'yamaha-mt-07';
 test('araç bilgisi doğrulanır (geçersiz yıl 422) ve kaydedilir', function () use ($oturum) {
-    $temel = ['islem' => 'arac', 'marka' => 'Atölye', 'model' => 'N-890 Naked', 'plaka' => '35 RDJ 281', 'motor_cc' => '890'];
-    $y = $oturum->istek('garaj.php', 'POST', $temel + ['csrf' => $oturum->csrf('garaj.php'), 'yil' => '1800', 'renk' => 'Mat karbon']);
+    $temel = ['islem' => 'arac', 'katalog_id' => DEMO_MODELI, 'marka' => '', 'model' => '', 'plaka' => '35 RDJ 281', 'motor_cc' => '689'];
+    $y = $oturum->istek('garaj.php', 'POST', $temel + ['csrf' => $oturum->csrf('garaj.php'), 'yil' => '1800', 'renk' => 'Gri']);
     dogru($y['kod'] === 422 && strpos($y['govde'], 'Model yılı 1950 ile') !== false, "HTTP {$y['kod']}");
-    $y = $oturum->istek('garaj.php', 'POST', $temel + ['csrf' => $oturum->csrf('garaj.php'), 'yil' => '2024', 'renk' => 'Test <b>grisi</b>']);
+    $y = $oturum->istek('garaj.php', 'POST', $temel + ['csrf' => $oturum->csrf('garaj.php'), 'yil' => '2021', 'renk' => 'Test <b>grisi</b>']);
     dogru($y['kod'] === 422 && strpos($y['govde'], 'geçersiz karakterler') !== false, "HTML içeren renk HTTP {$y['kod']}");
     dogru(strpos($y['govde'], '<b>grisi</b>') === false, 'geri gösterilen değer escape edilmemiş');
-    $y = $oturum->istek('garaj.php', 'POST', $temel + ['csrf' => $oturum->csrf('garaj.php'), 'yil' => '2024', 'renk' => 'Test grisi']);
+    $y = $oturum->istek('garaj.php', 'POST', $temel + ['csrf' => $oturum->csrf('garaj.php'), 'yil' => '2021', 'renk' => 'Test grisi']);
     dogru(in_array($y['kod'], [302, 303], true), "HTTP {$y['kod']}");
     dogru(strpos($oturum->istek('garaj.php')['govde'], 'Test grisi') !== false, 'renk kaydedilmedi');
-    $oturum->istek('garaj.php', 'POST', $temel + ['csrf' => $oturum->csrf('garaj.php'), 'yil' => '2024', 'renk' => 'Mat karbon']);
+    $oturum->istek('garaj.php', 'POST', $temel + ['csrf' => $oturum->csrf('garaj.php'), 'yil' => '2021', 'renk' => 'Gri']);
+});
+test('garaj katalog fotoğrafını doğru modelle, atfıyla gösterir; görsel adresi WebP döner', function () use ($oturum, $katalogModelleri) {
+    $m = $katalogModelleri[DEMO_MODELI];
+    $g = $oturum->istek('garaj.php')['govde'];
+    preg_match('#<section class="arac-sahne[^"]*"[\s\S]*?</section>#', $g, $sahne);
+    dogru(isset($sahne[0]), 'sahne bölümü yok');
+    dogru(strpos($sahne[0], 'src="' . $m['gorsel'] . '"') !== false, 'sahnede demo modelin görseli yok');
+    dogru(strpos($sahne[0], htmlspecialchars($m['gorsel_lisans'])) !== false && strpos($sahne[0], 'Wikimedia Commons') !== false, 'atıf yok');
+    dogru(strpos($sahne[0], htmlspecialchars($m['gorsel_kaynak'], ENT_QUOTES)) !== false, 'kaynak bağlantısı yok');
+    dogru(strpos($sahne[0], htmlspecialchars($m['model'])) !== false, 'model adı yok');
+    $anonim = new Istemci($GLOBALS['taban']);
+    $r = $anonim->istek($m['gorsel']);
+    dogru($r['kod'] === 200 && ($r['basliklar']['content-type'][0] ?? '') === 'image/webp', "görsel HTTP {$r['kod']}");
+    dogru(substr($r['govde'], 0, 4) === 'RIFF' && substr($r['govde'], 8, 4) === 'WEBP', 'WebP değil');
+});
+test('model listesindeki her seçeneğin görseli kendi katalog kaydıyla eşleşir ve sunulur', function () use ($oturum, $katalogModelleri) {
+    $g = $oturum->istek('garaj.php')['govde'];
+    preg_match_all('#<option value="([a-z0-9-]+)" data-marka="([^"]*)" data-model="([^"]*)"([^>]*)>#', $g, $eslesmeler, PREG_SET_ORDER);
+    $gorselli = array_filter($katalogModelleri, fn ($m) => $m['gorsel'] !== null);
+    esit(count($katalogModelleri), count($eslesmeler), 'seçenek sayısı katalogla aynı değil');
+    $anonim = new Istemci($GLOBALS['taban']);
+    $denetlenen = 0;
+    foreach ($eslesmeler as [$_, $id, $marka, $model, $ek]) {
+        $m = $katalogModelleri[$id] ?? null;
+        dogru($m !== null, "katalogda olmayan seçenek: $id");
+        esit(htmlspecialchars($m['marka'], ENT_QUOTES), $marka, "$id marka");
+        esit(htmlspecialchars($m['model'], ENT_QUOTES), $model, "$id model");
+        $var = preg_match('#data-gorsel="([^"]+)"#', $ek, $gm) === 1;
+        esit($m['gorsel'] !== null, $var, "$id görsel varlığı");
+        if ($var) {
+            esit($m['gorsel_kucuk'], $gm[1], "$id yanlış görsel");
+            $r = $anonim->istek($gm[1]);
+            dogru($r['kod'] === 200 && substr($r['govde'], 8, 4) === 'WEBP', "$id görseli sunulmuyor (HTTP {$r['kod']})");
+            $denetlenen++;
+        }
+    }
+    esit(count($gorselli), $denetlenen);
+});
+test('bilinmeyen katalog kimliği 422; formdaki marka/model katalog seçimini geçersiz kılamaz', function () use ($oturum) {
+    $y = $oturum->istek('garaj.php', 'POST', ['csrf' => $oturum->csrf('garaj.php'), 'islem' => 'arac', 'katalog_id' => 'yamaha-yok-boyle', 'marka' => '', 'model' => '']);
+    dogru($y['kod'] === 422 && strpos($y['govde'], 'katalogda bulunamadı') !== false, "HTTP {$y['kod']}");
+    $y = $oturum->istek('garaj.php', 'POST', ['csrf' => $oturum->csrf('garaj.php'), 'islem' => 'arac', 'katalog_id' => DEMO_MODELI, 'marka' => 'Sahtemarka', 'model' => 'Uydurma', 'yil' => '2021', 'plaka' => '35 RDJ 281', 'renk' => 'Gri', 'motor_cc' => '689']);
+    dogru(in_array($y['kod'], [302, 303], true), "HTTP {$y['kod']}");
+    $g = $oturum->istek('garaj.php')['govde'];
+    dogru(strpos($g, 'Sahtemarka') === false && strpos($g, 'Uydurma') === false, 'form değeri katalog yerine kaydedildi');
+});
+test('katalogda olmayan motosiklet elle tanımlanır; fotoğraf yoksa boş durum gösterilir', function () use ($oturum) {
+    $y = $oturum->istek('garaj.php', 'POST', ['csrf' => $oturum->csrf('garaj.php'), 'islem' => 'arac', 'katalog_id' => '', 'marka' => 'Elle Marka', 'model' => 'Özel 250', 'yil' => '2019', 'plaka' => '35 RDJ 281', 'renk' => 'Gri', 'motor_cc' => '250']);
+    dogru(in_array($y['kod'], [302, 303], true), "HTTP {$y['kod']}");
+    $g = $oturum->istek('garaj.php')['govde'];
+    dogru(strpos($g, 'Özel 250') !== false && strpos($g, 'Elle Marka') !== false, 'elle girilen model yok');
+    dogru(strpos($g, 'arac-sahne gorsel-yok') !== false && strpos($g, 'Henüz fotoğraf yok') !== false, 'boş durum yok');
+    dogru(strpos($g, 'assets/images/motorcycles/yamaha') === false || strpos($g, 'src="assets/images/motorcycles/yamaha') === false, 'elle modelde katalog görseli gösterildi');
+    $oturum->istek('garaj.php', 'POST', ['csrf' => $oturum->csrf('garaj.php'), 'islem' => 'arac', 'katalog_id' => DEMO_MODELI, 'yil' => '2021', 'plaka' => '35 RDJ 281', 'renk' => 'Gri', 'motor_cc' => '689']);
+});
+test('görsel kaynakları sayfası herkese açık ve her katalog görselini listeler', function () use ($katalogModelleri) {
+    $y = (new Istemci($GLOBALS['taban']))->istek('kaynaklar.php');
+    dogru($y['kod'] === 200, "HTTP {$y['kod']}");
+    $gorselli = array_filter($katalogModelleri, fn ($m) => $m['gorsel'] !== null);
+    esit(count($gorselli), substr_count($y['govde'], 'Commons sayfası'));
+    foreach ($gorselli as $m) {
+        dogru(strpos($y['govde'], htmlspecialchars($m['gorsel_kaynak'], ENT_QUOTES)) !== false, $m['id'] . ' kaynağı yok');
+    }
+});
+test('giriş ekranı Blender renderı değil, atıflı katalog fotoğrafı kullanır', function () use ($katalogModelleri) {
+    $g = (new Istemci($GLOBALS['taban']))->istek('giris.php')['govde'];
+    dogru(strpos($g, 'giris-sahne') !== false && strpos($g, 'assets/img/giris-sahne') === false, 'eski görsel hâlâ kullanılıyor');
+    dogru(strpos($g, $katalogModelleri[DEMO_MODELI]['gorsel']) !== false && strpos($g, 'Wikimedia Commons') !== false, 'katalog fotoğrafı veya atıf yok');
 });
 test('garajda km güncellenir ve km geçmişine eklenir; küçük değer 422', function () use ($oturum) {
     $y = $oturum->istek('garaj.php', 'POST', ['csrf' => $oturum->csrf('garaj.php'), 'islem' => 'km', 'guncel_km' => '100']);
@@ -491,6 +571,8 @@ test('fotoğraf yüklenir, yeniden kodlanır ve yalnızca oturumla sunulur', fun
     dogru(in_array($y['kod'], [302, 303], true), "HTTP {$y['kod']}");
     $g = $oturum->istek('garaj.php')['govde'];
     dogru(preg_match('/foto\.php\?v=([a-f0-9]+)/', $g) === 1, 'garajda fotoğraf bağlantısı yok');
+    preg_match('#<section class="arac-sahne[^"]*"[\s\S]*?</section>#', $g, $sahne);
+    dogru(strpos($sahne[0] ?? '', 'src="foto.php?v=') !== false && strpos($sahne[0], 'assets/images/motorcycles/') === false, 'kişisel fotoğraf katalog fotoğrafından öncelikli değil');
     dogru(strpos($g, 'kotu.php') === false, 'kullanıcı dosya adı sayfaya yazıldı');
     $f = $oturum->istek('foto.php');
     dogru($f['kod'] === 200 && ($f['basliklar']['content-type'][0] ?? '') === 'image/jpeg', "HTTP {$f['kod']}");
@@ -505,6 +587,8 @@ test('fotoğraf kaldırılır; sonra foto.php 404 döner', function () use ($otu
     $y = $oturum->istek('garaj.php', 'POST', ['csrf' => $oturum->csrf('garaj.php'), 'islem' => 'foto_sil']);
     dogru(in_array($y['kod'], [302, 303], true), "HTTP {$y['kod']}");
     dogru($oturum->istek('foto.php')['kod'] === 404, 'fotoğraf hâlâ sunuluyor');
+    $g = $oturum->istek('garaj.php')['govde'];
+    dogru(strpos($g, 'class="arac-sahne gorsel-katalog"') !== false, 'kaldırınca katalog fotoğrafına dönülmedi');
 });
 array_map('unlink', glob($gecici . '/*'));
 rmdir($gecici);

@@ -1,19 +1,20 @@
 {
     "kullanicilar": [
         {
-            "id": "90c88b8367e6518f",
+            "id": "dc111ba36d84c6d2",
             "eposta": "demo@rodaj.test",
             "ad": "Demo Sürücü",
-            "parola_hash": "$2y$12$9UrCIC8bVb1Z62AuGE3Exeay7eilI6dSxSLunV81WnUxeTLpIct0C",
+            "parola_hash": "$2y$12$dCFhWm8KpnKIB5oxacjbzeYVbPCJ1qx/zvZf7A7wzZPBHQ2QXOPjS",
             "guncel_km": 24350,
             "arac": {
-                "marka": "Atölye",
-                "model": "N-890 Naked",
-                "yil": 2024,
+                "katalog_id": "yamaha-mt-07",
+                "marka": "Yamaha",
+                "model": "MT-07",
+                "yil": 2021,
                 "plaka": "35 RDJ 281",
-                "renk": "Mat karbon",
-                "motor_cc": 890,
-                "foto": "90c88b8367e6518f-464d84e2def9a840.jpg"
+                "renk": "Gri",
+                "motor_cc": 689,
+                "foto": null
             },
             "araliklar": [],
             "km_gecmisi": [

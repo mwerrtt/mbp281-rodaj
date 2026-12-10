@@ -11,6 +11,9 @@ declare(strict_types=1);
 
 require __DIR__ . '/lib/baslat.php';
 
+/** Giriş ekranındaki katalog fotoğrafı (lisanslı Commons görseli). */
+const GIRIS_KATALOG_ID = 'yamaha-mt-07';
+
 $hata = null;
 $eposta = '';
 
@@ -45,16 +48,18 @@ sayfa_basi('Giriş', 'giris', false);
 ?>
 <section class="giris-alani" aria-label="Rodaj'a giriş">
   <div class="giris-sahne">
-    <picture>
-      <source type="image/webp" srcset="assets/img/giris-sahne-960.webp 960w, assets/img/giris-sahne-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 60vw">
-      <img src="assets/img/giris-sahne-1600.jpg" srcset="assets/img/giris-sahne-960.jpg 960w, assets/img/giris-sahne-1600.jpg 1600w" sizes="(max-width: 960px) 100vw, 60vw" alt="" width="1600" height="900" fetchpriority="high" decoding="async">
-    </picture>
+    <?php $girisGorseli = katalog_bul(GIRIS_KATALOG_ID); if ($girisGorseli !== null && katalog_gorseli_var_mi($girisGorseli)): $girisAtfi = katalog_atfi($girisGorseli); ?>
+    <img class="giris-gorsel" src="<?= e($girisGorseli['gorsel']) ?>" srcset="<?= e($girisGorseli['gorsel_kucuk']) ?> 800w, <?= e($girisGorseli['gorsel']) ?> 1600w" sizes="(max-width: 960px) 100vw, 60vw" alt="" width="1600" height="1000" fetchpriority="high" decoding="async">
+    <?php endif; ?>
     <p class="giris-slogan">Bakım,<br>kilometresinde<span>.</span></p>
     <ul class="giris-ozellikler">
       <li><?= ikon('merkez') ?><strong>Ne zaman, ne kadar kaldı</strong>Her bakımın kalan kilometresi ve süresi tek bakışta.</li>
       <li><?= ikon('gecmis') ?><strong>Eksiksiz servis defteri</strong>Tarih, kilometre, ücret ve notlarla kronolojik geçmiş.</li>
       <li><?= ikon('masraf') ?><strong>Masraf ne yöne gidiyor</strong>Aylık, yıllık ve kategoriye göre harcama.</li>
     </ul>
+    <?php if (isset($girisAtfi) && $girisAtfi !== null): ?>
+    <p class="giris-atif">Fotoğraf: <?= e($girisGorseli['marka'] . ' ' . $girisGorseli['model']) ?>, <a href="<?= e($girisAtfi['kaynak']) ?>" rel="noopener" target="_blank"><?= e($girisAtfi['yazar']) ?></a>, <?= e($girisAtfi['lisans']) ?>, Wikimedia Commons</p>
+    <?php endif; ?>
   </div>
   <div class="giris-kutu">
     <div class="giris-kutu-ic">

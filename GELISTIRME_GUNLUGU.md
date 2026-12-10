@@ -376,3 +376,52 @@ Yeni HTTP testleri: yeni sayfaların oturumsuz erişimi ve POST reddi, `data/fot
 ### Sıradaki
 - XAMPP Apache başlatılıp `php testler/http-test.php http://localhost/rodaj/` çalıştırılacak, ardından `bash araclar/xampp-senkron.sh --veri` ile demo verisi geri yüklenecek.
 - Bildirimler ve rapor sayfaları için Lighthouse; Apache üzerinde performans ölçümü.
+
+## Aşama 6 — Gerçek motosiklet kataloğu ve dijital garaj (10 Aralık 2026)
+
+Kullanıcı eski Blender görselini ve "Atölye N-890" gibi kurgusal adları kaldırmak, yerine gerçek marka ve modellerden oluşan bir katalog ile lisansı doğrulanmış gerçek fotoğraflar kullanmak istedi.
+
+### Yapılanlar
+- Blender türevi giriş görselleri (`assets/img/giris-sahne-*`) ve demo fotoğrafı (`araclar/demo/arac-demo.jpg`) depodan kaldırıldı. Kaynakları `arsiv/` ve Git geçmişinde duruyor; uygulamada kullanılmıyor.
+- `lib/motosiklet-katalogu.json`: 25 marka, 125 model. Model listesi Türkiye'de yaygın modeller öncelikli hazırlandı. Kaynak olarak arabam.com'un 2024 marka satış sıralaması ([bağlantı](https://www.arabam.com/blog/genel/2024-yilinin-en-cok-satan-motor-markalari/)) ve araclo.com'un en çok satan modeller yazısı ([bağlantı](https://www.araclo.com/blog/turkiyenin-en-cok-satilan-motosikletleri-2026-guncel-siralama-fiyatlar-ve-yorumlar)) kullanıldı. ODMD'nin model bazlı resmî listesine ulaşılamadı; sıralama yalnızca marka düzeyinde doğrulandı.
+- Teknik bilgi (üretim yılları, motor hacmi) yalnızca modelin Wikipedia sayfasındaki bilgi kutusundan alındı. Sayfa yanlış modele ya da eski nesle çıktığında alanlar boş bırakıldı. Örnekler: Bonneville T120 ve Moto Guzzi V7 sayfaları 1959 ve 1971 klasiklerine, Kawasaki Z650 sayfası 1977 modeline, Street Glide araması Super Glide'a çıktı. Sonuç: 125 modelin 70'inde üretim yılı, 53'ünde motor hacmi var.
+- Fotoğraflar: 70 model için Wikimedia Commons fotoğrafı.
+  - Lisans dağılımı: CC BY-SA 4.0: 37, CC BY-SA 3.0: 9, CC BY 4.0: 5, CC0: 5, kamu malı: 3, CC BY 2.0: 4, CC BY 3.0: 2, CC BY 2.5: 2, CC BY-SA 2.0: 2, CC BY-SA 2.5: 1.
+  - ND ve NC lisanslar kabul edilmedi.
+  - Her aday önce temas sayfasında, seçilen sonra işlenmiş hâliyle büyük boyutta gözle incelendi.
+  - Reddedilenler: 500px filigranlı Panigale V4; zaman damgalı CB125F; okunabilir plakalı veya yanlış varyant şüpheli görseller (CB650R, CBR650R ilk seçim, Fireblade); Forza 350 diye gelen ADV350/X-ADV fotoğrafları; yalnızca detay ya da kesik kırpım veren KTM 125 Duke fotoğrafları; klasik Vespa Sprint ve Address V125 fotoğrafları.
+  - Üretici basın görseli izlenimi veren, lisansı şüpheli stüdyo PNG'leri kullanılmadı. KTM 1290 Super Duke R fotoğrafı KTM AG'nin kendisinin CC BY-SA 4.0 ile Commons'a yüklediği görseldir.
+  - SYM Maxsym TL 500 için yalnızca Maxsym 400 fotoğrafı bulunduğundan kayıt Maxsym 400 olarak değiştirildi.
+- İşleme: Fotoğraflar 16:10 kırpılıp orantılı ölçeklendi, `cwebp` ile 1600×1000 (kalite 80) ve 800×500 (kalite 78) WebP üretildi, meta veriler silindi. Toplam boyut 19 MB, model başına ortalama yaklaşık 270 KB. Photoshop MCP bu iş için kullanılmadı; kırpma ve ölçekleme GD ile, kodlama `cwebp` ile yapıldı. Şeffaf arka planlı görsel yalnızca Benelli TRK 502 için bulundu (Commons'taki "noBG" türevi); diğerleri doğal arka planlı.
+- Dijital garaj (`garaj.php`):
+  - Seçilen marka model listesini filtreler; model seçilince fotoğraf, motor hacmi ve yıl ipucu otomatik gelir. Kullanıcı modeli değiştirirse motor hacmi yeni modelin değerine güncellenir.
+  - "Katalogda yok" seçeneğiyle elle tanımlama yapılabilir.
+  - Sunucu, gelen `katalog_id`'yi doğrular; geçerli bir id gelirse marka ve model katalogdan alınır, istemciden gelen marka/model yok sayılır.
+  - Görsel önceliği: kişisel fotoğraf → katalog fotoğrafı → tasarlanmış boş durum. Fotoğraf yüklenemezse sayfa JavaScript ile aynı boş duruma geçer ve atıf satırı gizlenir.
+  - Garajın yeni sahne düzeni: büyük model tipografisi, plaka rozeti; km, model yılı, motor hacmi ve sınıf göstergeleri; "Motosikleti düzenle" ve "Fotoğraf ekle/değiştir" düğmeleri; Commons atfı. Giriş animasyonu yalnızca `prefers-reduced-motion: no-preference` altında çalışır.
+- `kaynaklar.php`: her katalog fotoğrafının küçük görseli, Commons sayfası, yazarı, lisansı ve teknik bilgi kaynağı. Herkese açık; sayfa altbilgisinden bağlantı verildi.
+- Giriş sayfası ve kontrol merkezi araç kartı katalog fotoğrafını (Yamaha MT-07, Na-Thur, CC BY-SA 3.0) atfıyla kullanıyor.
+- `.htaccess`: `AddType image/webp .webp` eklendi.
+
+### Karşılaşılan sorunlar
+- Wikimedia API ve upload.wikimedia.org paralel isteklerde HTTP 429 döndürdü. Çözüm: istekler sıraya alındı, sunucu başına bekleme eklendi, `Retry-After` dikkate alındı. Araştırma kaldığı yerden sürdürülebilir hâle getirildi. Bu yüzden 127 modelin taranması son çalıştırmada yaklaşık 1 saat sürdü. Üretim betiği indirilemeyen görseli atlayıp uyarı veriyor; yeniden çalıştırıldığında tamamlıyor.
+- Commons'ın `imageinfo` adreslerindeki `?utm_…` parametresi küçültme adresini bozuyordu; ilk görseller büyük özgün dosyalardan indirildi. Parametre temizlendi.
+- Wikipedia aramasının yanlış sayfaya çıktığı durumlar (Forza 350 → NSS250, Z650 → 1977 Z650 vb.) elle elendi.
+
+### Ölçülen sonuçlar
+| Kontrol | Sonuç |
+|---|---|
+| Birim testleri, PHP 8.5.6 ve PHP 8.0.28 | 103/103 (9 yeni katalog testi) |
+| HTTP testleri, PHP 8.5.6 ve PHP 8.0.28 yerleşik sunucu | 105/105 (yeni: seçenek–görsel eşleşmesi, bilinmeyen katalog id'si 422, istemcinin marka/model ezememesi, elle tanım, kaynaklar sayfası, giriş görseli) |
+| Playwright: marka → model filtresi | KTM seçilince yalnız KTM modelleri |
+| Playwright: elle giriş | Kuba Blueberry 50 kaydedildi, sahne `gorsel-yok` |
+| Playwright: kişisel fotoğraf yükleme → model değişimi → kaldırma | Kişisel fotoğraf öncelikli kaldı; kaldırınca katalog fotoğrafına döndü |
+| Playwright: katalog görsel isteği engellendi | Sahne boş duruma geçti, atıf gizlendi |
+| Playwright: 320 px açık tema, 390 px, 1440 px açık/koyu | Yatay taşma yok; azaltılmış harekette animasyon kapalı |
+| Konsol hatası (bütün sayfalar) | 0 |
+| `kaynaklar.php` | 70 satır, 70 görselin hepsi yüklendi |
+
+### Yapılmayanlar
+- Apache/XAMPP testi: Apache kapalıydı; başlatmak yönetici parolası gerektirdiği için yapılmadı.
+- Lighthouse yeniden ölçülmedi; README'deki Lighthouse satırları önceki sürüme aittir.
+- 55 modelde fotoğraf yok: Husqvarna, CFMoto, Indian, Bajaj, Vespa ve GasGas modellerinin hepsi, diğer markaların bazı modelleri. Bu modellerde garaj, "Fotoğraf ekle" yönlendirmesiyle boş durumu gösterir.
