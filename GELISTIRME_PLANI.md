@@ -1,4 +1,105 @@
-# Rodaj — Geliştirme Planı (Aşama 1: Keşif çıktısı)
+# Rodaj — Geliştirme Planı
+
+> **10 Aralık 2026 — Proje yönü değişti.** 3D motosiklet, Blender exploded view ve harici yapay zekâ ile model üretimi iptal edildi; dosyalar `arsiv/` altında saklanıyor. Yeni hedef: günlük hayatta kullanılabilecek, premium tasarım kalitesinde bir motosiklet bakım yönetim platformu. Bu bölüm geçerli plandır. Aşağıdaki "Aşama 1: Keşif çıktısı" bölümü tarihsel kayıt olarak korunur; oradaki 3D planı (bölüm 5) artık uygulanmaz.
+
+## A. Mevcut arayüz denetimi (10 Aralık 2026, gerçek ekran görüntüleri)
+
+Görüntüler: `testler/cikti/denetim-giris-masaustu.png`, `denetim-panel-masaustu.jpg`, `denetim-panel-mobil.jpg` (Playwright, 1440 ve 390 px).
+
+| # | Sorun | Kanıt | Etki |
+|---|---|---|---|
+| 1 | Mobilde panel tek, çok uzun bir sayfa | 390 px'te sayfa yüksekliği 11.331 px | Kayıtlara ulaşmak için 13 ekran kaydırmak gerekiyor |
+| 2 | Menü üstte, tek elle ulaşılmıyor; "Bakım ekle" ikinci sırada küçük bir bağlantı | Ekran görüntüsü | En sık işlem en zor erişilen yerde |
+| 3 | Dokunma hedefleri küçük | "Geçmişi göster" 91×14 px, "Sil" 19×41 px (hedef ≥ 44×44) | Yanlış dokunma, erişilebilirlik |
+| 4 | "Tanıtım" bağlantısı olmayan `anasayfa.php` dosyasına gidiyor | 404 | Kırık bağlantı |
+| 5 | Bakım aralıkları yalnızca `lib/ayarlar.php` içinden değişiyor; sayfada dosya yolu yazıyor | Dipnot | Son kullanıcı aralığını ayarlayamıyor; geliştirici bilgisi arayüze sızıyor |
+| 6 | Bakım şeridindeki üç dikey çizginin (eşik, bakım noktası, ibre) anlamı açıklanmıyor | Ekran görüntüsü | Gösterge okunmuyor |
+| 7 | Kaydedilen filtre, girişten sonra panel listesini sessizce daraltıyor | Giriş sonrası `index.php?tur=yag_filtresi`, 29 kayıttan 2'si | Kullanıcı kayıtlarının "kaybolduğunu" sanabilir |
+| 8 | Araç kimliği yok: hangi motosiklet, fotoğraf, plaka | — | Ürün "kişisel garaj" hissi vermiyor |
+| 9 | Masraf yalnızca iki toplam olarak görünüyor; zaman içinde dağılım yok | — | Bütçe kararı verilemiyor |
+| 10 | Silme onayı tarayıcının `confirm()` penceresi | — | Marka dışı, mobilde kaba |
+| 11 | Yalnızca koyu tema | — | Gün ışığında okunabilirlik, sistem tercihi yok |
+| 12 | Giriş sloganı sütun çizgisini aşıyor; sol yarı boş, ürün anlatılmıyor | 1440 px görüntü | İlk izlenim zayıf |
+| 13 | Bildirimler sayfa üstünde düz şerit; kaybolmuyor, yerleşimi itiyor | — | Geri bildirim dili eksik |
+
+## B. Bilgi mimarisi
+
+Tek motosiklet kapsamı korunur (birden fazla araç kapsam dışı).
+
+| Sayfa | Dosya | Amaç | Menü |
+|---|---|---|---|
+| Karşılama ve giriş | `giris.php` | Ürünü kısaca anlatan karşılama + giriş formu + deneme hesabı | — |
+| Kontrol merkezi | `index.php` | Güncel km, önümüzdeki bakımlar (km cetveli), sayaçlar, hızlı ekleme, bu yılın masrafı, son kayıtlar, araç özeti | Merkez |
+| Bakım geçmişi | `gecmis.php` | Kronolojik zaman çizelgesi, tür/tarih/metin filtreleri, sıralama, tüm ve filtrelenmiş özetler, CSV ve rapor bağlantıları | Geçmiş |
+| Bakım planı | `plan.php` | Her türün durumu (km ve süre), düzenlenebilir aralıklar | Plan |
+| Bakım takvimi | `takvim.php` | Aylık takvim: yapılan bakımlar ve tahmini bakım günleri | Plan altında sekme |
+| Masraflar | `masraflar.php` | Aylık (12 ay), yıllık ve kategori grafikleri, yıl seçimi | Masraf |
+| Garaj | `garaj.php` | Araç bilgileri, fotoğraf yükleme, km güncelleme ve km geçmişi | Garaj |
+| Bildirim merkezi | `bildirimler.php` | Geciken ve yaklaşan bakım uyarıları, okundu işaretleme | Üst çubukta zil |
+| Rapor | `rapor.php` | Yazdırılabilir bakım raporu | Geçmiş ve Masraf içinden |
+| CSV | `disa-aktar.php` | Filtreye uygun kayıtları CSV olarak indirir | Geçmiş içinden |
+| Fotoğraf | `foto.php` | Oturum sahibinin araç fotoğrafını sunar (veri klasörü web'e kapalı kalır) | — |
+| Ekle / düzenle / sil | `ekle.php`, `duzenle.php`, `sil.php` | Değişmedi; yeni yerleşim | Her yerde "Bakım ekle" |
+
+**Gezinme:** Masaüstünde üst çubuk (Merkez, Geçmiş, Plan, Masraf, Garaj + zil + tema + çıkış). Mobilde alt sekme çubuğu: Merkez, Geçmiş, ortada büyük "Ekle", Plan, Masraf. Garaj ve çıkış mobilde üst çubuktaki menüde. Bütün hedefler ≥ 44 px.
+
+## C. Veri modeli (yalnızca iki JSON dosyası korunur)
+
+`data/bakim.json` değişmez. `data/kullanicilar.json` içindeki kullanıcı kaydına isteğe bağlı alanlar eklenir; eksik alanlar varsayılanla okunur, böylece eski dosyalar bozulmaz:
+
+```json
+{
+  "arac": {"marka": "", "model": "", "yil": 2024, "plaka": "", "renk": "", "motor_cc": 1350, "foto": "b0c4…-3f9a….jpg"},
+  "araliklar": {"yag": {"km": 6000, "ay": 12}, "zincir": {"km": 1000, "ay": null}},
+  "km_gecmisi": [{"tarih": "2026-12-10", "km": 24350}],
+  "okunan_bildirimler": ["yag_filtresi:24050:geciken"]
+}
+```
+
+- Fotoğraf: `data/fotograflar/` (web'e kapalı). En fazla 5 MB; yalnızca JPEG/PNG/WebP. Dosya türü uzantıdan değil içerikten (`finfo` + `getimagesize`) denetlenir. GD ile yeniden kodlanır (en uzun kenar 1600 px, JPEG %82); bu işlem EXIF/GPS bilgisini de siler. Dosya adı sunucuda rastgele üretilir; kullanıcıdan yol alınmaz.
+- Süre aralığı (ay) isteğe bağlıdır. Durum, km ve süre kurallarından hangisi daha acilse odur. Eşikler tek yerde: `YAKLASAN_ESIK_KM = 500`, `YAKLASAN_ESIK_GUN = 30`.
+- Tahmini bakım tarihi: kayıt ve km geçmişinden günlük ortalama km hesaplanır (en az 30 günlük veri). Veri yetersizse tarih uydurulmaz, "tahmin için veri yetersiz" yazılır.
+- Bildirimler veriden türetilir (geciken / yaklaşan). Yalnızca "okundu" anahtarları saklanır; durum değişince yeni bildirim oluşur.
+- Tema tercihi `localStorage` içinde (`rodaj.tema`): açık, koyu, sistem. Kimlik veya yetki bilgisi değildir.
+
+## D. Tasarım sistemi (mevcut marka korunur, geliştirilir)
+
+- **Kavram:** "servis defteri + gösterge". Endüstriyel, sportif, sakin. Tek vurgu rengi turuncu.
+- **İmza öğesi:** kontrol merkezindeki **km cetveli**. Güncel km'den başlayan yatay bir yol cetveli; her bakım türü, yapılacağı kilometrede bir işaretle durur. Geciken bakımlar cetvelin solunda, sıfırın gerisinde kalır. Gösterge aynı zamanda bağlantıdır.
+- **Renk:** koyu tema mevcut palet. Açık tema: zemin kırık beyaz `#EDECE7`, yüzey `#F7F6F2`, metin `#141414`; turuncu metin için `#B83E00` (AA). Durum renkleri açık temada koyulaştırılır (gecikti `#C8102E`, yaklaşıyor `#8A6200`).
+- **Yazı:** Archivo (değişken genişlik). Gösteri rakamları geniş kesim, gövde normal. Tablo rakamları.
+- **Biçim:** 2 px köşe, çizgi ayırıcılar, gölge yok (yalnızca açılır pencerelerde tek, belirgin gölge). Kart ızgarası yerine satırlar ve şeritler.
+- **İkonlar:** yerel SVG sembol dosyası (`assets/img/ikonlar.svg`), 1,75 px çizgi; emoji yok.
+- **Grafikler:** sunucuda PHP ile SVG olarak çizilir (kütüphane yok, JavaScript kapalıyken de görünür). Her grafiğin yanında aynı verinin erişilebilir tablosu bulunur.
+
+## E. Hareket
+
+| Hareket | Yöntem | Not |
+|---|---|---|
+| Sayfa geçişleri | CSS View Transitions (`@view-transition`) | Desteklemeyen tarayıcıda normal geçiş |
+| İstatistik sayaçları | JS, `requestAnimationFrame`, 600 ms | Gerçek değer HTML'de; JS yalnızca sayar |
+| Şerit ve ilerleme göstergeleri | CSS `transform: scaleX` | İlk görünüşte bir kez |
+| Grafik girişleri | CSS, `IntersectionObserver` | Çubuklar sırayla, 40 ms aralık |
+| Toast bildirimleri | JS + CSS | Hata bildirimi kendiliğinden kapanmaz |
+| Tema geçişi | View Transition, renk değişkenleri | Kısa (200 ms) |
+| Menü ve açılır pencereler | `<dialog>`, CSS | Odak tuzağı tarayıcının |
+| Scroll reveal | `IntersectionObserver` | Yalnızca bölüm başlarında, bir kez |
+
+`prefers-reduced-motion: reduce` altında bütün hareketler kapanır; içerik hemen son hâlinde görünür. GSAP gerekmediği için eklenmez (bağımlılık ve lisans yükü yok). Three.js ve GSAP paketleri `package.json` dosyasından çıkarılır.
+
+## F. Uygulama sırası
+
+1. Arşiv ve plan (tamam).
+2. Veri katmanı: araç, aralıklar, km geçmişi, fotoğraf, bildirim, masraf ve takvim hesapları; birim testleri.
+3. Ortak yerleşim: tema, gezinme, ikonlar, toast, diyalog.
+4. Sayfalar: kontrol merkezi, geçmiş, plan, takvim, masraf, garaj, bildirim, rapor, CSV.
+5. Hareket, erişilebilirlik, 320 px – geniş ekran.
+6. Test: birim + HTTP (mevcut 57 + 58 korunur, yeni testler eklenir), Playwright senaryoları, Lighthouse, PHP 8.0.28 ve Apache/XAMPP.
+7. README ve günlük; yerel commit (push yok).
+
+---
+
+# Ek: Aşama 1 keşif çıktısı (2 Aralık 2026, tarihsel kayıt)
 
 Tarih: 2 Aralık 2026 · Durum: **Plan onaylandı. Aşama 2 (çekirdek) tamamlandı ve Apache altında doğrulandı.** İlerleme ve test sonuçları: [GELISTIRME_GUNLUGU.md](GELISTIRME_GUNLUGU.md)
 Kaynaklar: `README(1).md` (proje README'si), `CLAUDE.md` (geliştirme talimatları). Hocanın özgün değerlendirme yönergesi klasörde **yok**.
