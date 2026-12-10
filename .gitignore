@@ -1,25 +1,42 @@
 # Geliştirme bağımlılıkları
 node_modules/
 
-# Araç çıktıları (Playwright MCP, test ve ekran görüntüleri)
+# Araç çıktıları (Playwright MCP, test, Lighthouse ve ekran görüntüleri)
 .playwright-mcp/
 testler/cikti/
+playwright-report/
+test-results/
+lighthouse*.html
+lighthouse*.json
 
-# Çalışma anı dosyaları
+# Çalışma anı ve geçici dosyalar
 data/.kilit
 data/*.tmp
 data/.rodaj-*
+data/*.bak
 *.log
+*.tmp
+*.bak
+*.swp
+*~
+.cache/
 
 # Blender yedekleri
 *.blend1
 *.blend2
 
-# Yerel yapılandırma ve gizli bilgiler
+# Yerel yapılandırma ve gizli bilgiler (API anahtarları, sertifikalar)
 .env
 .env.*
 yerel-ayarlar.php
 .claude/settings.local.json
+*.key
+*.pem
+*.p12
+*.pfx
+gizli*.json
+secrets*.json
+credentials*.json
 
 # İşletim sistemi / editör
 .DS_Store
@@ -27,12 +44,16 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Blender exploded view test dosyaları (yalnızca yerel; .blend, GIF ve raporlar depoya girmez)
+# İptal edilen 3D çalışmaları (10 Aralık 2026): yalnızca betik ve README depoda kalır.
+# Blender kaynağı, GLB modeller, poster renderları ve exploded view testleri yalnızca yereldedir.
 arsiv/3d-prototip/blender/testler/
-# Ham GLB, .blend dosyasından yeniden üretilebilir
-arsiv/3d-prototip/blender/cikti/*-ham.glb
+arsiv/3d-prototip/blender/cikti/
+arsiv/3d-prototip/web/
+*.blend
+*.glb
+*.gltf
 
-# Kullanıcının yüklediği araç fotoğrafları (demo fotoğrafı araclar/demo içinde)
+# Kullanıcının yüklediği kişisel araç fotoğrafları (web'e kapalı data/ altında, yalnızca yerel)
 data/fotograflar/
 
 # Üretici görselleri: ham önbellek ve işlenmiş WebP'ler yalnızca yerelde tutulur, depoya girmez.

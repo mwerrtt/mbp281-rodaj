@@ -22,9 +22,11 @@ Rodaj, motosiklet sahiplerinin bakım kayıtlarını tek yerde tutmasını sağl
 | `index.php` | Kontrol merkezi: güncel km, önce bakılacak tür, km cetveli, sıradaki bakımlar, son kayıtlar, araç kartı, 12 aylık masraf özeti, hızlı ekleme |
 | `gecmis.php` | Kronolojik bakım geçmişi (yıl ve ay gruplu), gelişmiş filtre, arama, sıralama, CSV bağlantısı |
 | `plan.php` | Her tür için durum şeridi; kullanıcının düzenleyebildiği km ve süre aralıkları, örnek değerlere dönme |
-| `takvim.php` | Aylık takvim: yapılan bakımlar ve tahmini bakım günleri, yaklaşan bakım ajandası |
+| `takvim.php` | Aylık takvim: yapılan, planlanan ve tahmini bakım günleri; seçilen güne "Bakım planla" formu; yaklaşan bakım ajandası |
 | `masraflar.php` | Toplam, yıllık, kayıt başına ve km başına maliyet; aylık, yıllık ve kategori grafikleri |
-| `garaj.php` | Dijital garaj: katalogdan marka ve model seçimi (ya da elle tanımlama), model fotoğrafı, kişisel fotoğraf, güncel km ve km geçmişi |
+| `garaj.php` | Dijital garaj: katalogdan marka, model, model yılı ve renk sürümü seçimi (ya da elle tanımlama), model fotoğrafı, kişisel fotoğraf, güncel km ve km geçmişi |
+| `garaj-sil.php` | Onay sayfasıyla yalnızca motosiklet bilgisini ya da bütün garaj verisini (fotoğraf, km geçmişi, bakım kayıtları) silme |
+| `katalog-surum.php` | Seçilen modelin üretici sürümlerini (yıl ve renk) JSON olarak verir; yalnızca oturum açmış kullanıcıya |
 | `kaynaklar.php` | Katalog fotoğraflarının kaynak, yazar ve lisans listesi (herkese açık) |
 | `bildirimler.php` | Geciken ve yaklaşan bakımlardan üretilen bildirimler; okundu / okunmadı işaretleme |
 | `rapor.php` | Yazdırılabilir bakım raporu |
@@ -33,7 +35,7 @@ Rodaj, motosiklet sahiplerinin bakım kayıtlarını tek yerde tutmasını sağl
 - **Tema:** Açık, koyu ve sistem teması; tercih localStorage'da saklanır.
 - **Mobil kullanım:** 960 px altında alt gezinme çubuğu ve ortada büyük "Ekle" düğmesi; dokunma hedefleri en az 44 px.
 - **Durum arayüzleri:** Boş, başarılı (toast), hatalı (alan altı mesaj ve form üstü hata özeti) ve yükleniyor (gönderim sırasında `aria-busy`) durumları.
-- **Hareket:** Sayfa geçişleri (View Transitions), sayaç ve grafik girişleri. `prefers-reduced-motion: reduce` altında hepsi kapanır.
+- **Hareket:** Sayfa geçişleri (View Transitions), sayaç ve grafik girişleri, zeminde fareyi izleyen soluk nokta ağı (`assets/js/yildizlar.js`; veri alanlarının arkasında kalır). `prefers-reduced-motion: reduce` altında hepsi kapanır.
 - **Grafikler:** Sunucuda SVG olarak çizilir; her grafiğin altında aynı verinin erişilebilir tablosu bulunur.
 
 ### JavaScript kapalıyken
@@ -48,7 +50,7 @@ Bütün işlevler sunucu tarafında çalışır: giriş, ekleme, düzenleme, sil
 | Tarayıcı işlemleri | JavaScript (framework yok) |
 | Kalıcı veri | JSON dosyaları (`data/`) |
 | Tercih saklama | localStorage |
-| Yazı tipi | Archivo (SIL Open Font License, `assets/fonts/OFL-Archivo.txt`), yerel olarak sunulur |
+| Yazı tipi | Archivo ve Barlow Condensed Bold (ikisi de SIL Open Font License 1.1; `assets/fonts/OFL-*.txt`), yerel olarak sunulur |
 | Yerel çalıştırma | XAMPP veya PHP yerleşik sunucusu |
 | Sürüm kontrolü | Git |
 
@@ -71,23 +73,27 @@ rodaj/
 │   ├── arac.php            Araç bilgisi, aralıklar, km geçmişi, fotoğraf kaydetme
 │   ├── katalog.php         Motosiklet kataloğu okuma, görsel önceliği, atıf
 │   ├── motosiklet-katalogu.json  Marka/model kataloğu (salt okunur, web'e kapalı)
+│   ├── uretici-katalogu.json     Üretici model ve sürüm listesi (görsel dosyası içermez)
 │   ├── baglam.php          Sayfaların ortak verisi (durumlar, güncel km, bildirimler)
 │   ├── gorunum.php         HTML escape, ortak sayfa iskeleti, form ve bileşenler
 │   └── baslat.php          Ortak başlatıcı ve hata yakalayıcı
 ├── assets/
 │   ├── app.js              Doğrulama, filtre tercihi, tema, silme penceresi, hareketler
 │   ├── js/tema.js          Tema tercihini sayfa çizilmeden uygular
+│   ├── js/yildizlar.js     Zemindeki dekoratif nokta ağı ve imleç halkası
 │   ├── css/rodaj.css       Arayüz stilleri ve tasarım belirteçleri
 │   ├── css/yazdir.css      Yazdırma stilleri
-│   ├── fonts/              Archivo woff2 ve lisansı
-│   ├── img/                Logo, favicon, ikon sprite'ı
-│   └── images/motorcycles/<marka>/<model>.webp   Katalog fotoğrafları (1600×1000 ve 800×500)
+│   ├── fonts/              Archivo, Barlow Condensed ve lisansları
+│   ├── img/                Logo (R işareti SVG/PNG), favicon, ikon sprite'ı
+│   ├── images/motorcycles/<marka>/<model>.webp   Commons katalog fotoğrafları (1600×1000 ve 800×500)
+│   └── images/uretici/     Üretici fotoğrafları (yalnızca yerel, depoda yok)
 ├── araclar/                Demo veri üretici, katalog araştırma/üretim betikleri, XAMPP kopyalama betiği (web'e kapalı)
 ├── testler/                Birim ve HTTP testleri (web'e kapalı)
-├── tasarim/                Logo ve tasarım kaynakları (web'e kapalı)
-├── arsiv/                  İptal edilen 3D çalışmaları (web'e kapalı, uygulamada kullanılmaz)
+├── tasarim/                Logo kaynağı (Illustrator .ai/.svg), marka notları (web'e kapalı)
+├── arsiv/                  İptal edilen 3D çalışmasının betiği ve notu (web'e kapalı, uygulamada kullanılmaz)
 ├── index.php, gecmis.php, plan.php, takvim.php, masraflar.php, garaj.php,
-├── bildirimler.php, rapor.php, ekle.php, duzenle.php, sil.php, giris.php
+├── bildirimler.php, rapor.php, ekle.php, duzenle.php, sil.php, giris.php, garaj-sil.php
+├── katalog-surum.php       Garaj formu için üretici sürüm listesi (JSON)
 ├── foto.php                Araç fotoğrafını yalnızca sahibine sunar
 ├── kaynaklar.php           Görsel kaynakları ve lisansları
 ├── disa-aktar.php          CSV dışa aktarma
@@ -135,6 +141,8 @@ GitHub Pages üzerinde PHP çalışmaz. Uygulamayı mutlaka `localhost` üzerind
 
 Bu dosyalar okunamazsa ya da JSON bozuksa uygulama mevcut veriyi boş listeyle **ezmez** ve anlaşılır bir hata gösterir. Yazma işlemleri kilit altında, önce aynı klasördeki geçici bir dosyaya yapılır ve sonra atomik olarak yer değiştirilir.
 
+Depodaki `data/*.json` dosyaları yalnızca sentetik demo verisidir (deneme hesabı, uydurma bakım kayıtları ve Yamaha MT-07 demo aracı). Uygulamayı kendi kayıtlarınızla kullanıyorsanız bu iki dosyadaki değişiklikleri commit etmeyin.
+
 Demo verisini yeniden üretmek için (mevcut kayıtlar ve fotoğraflar silinir):
 ```bash
 php araclar/demo-veri-olustur.php --zorla
@@ -172,6 +180,22 @@ php araclar/katalog/uretici-katalog.php
 ```
 
 Ham dosyalar hazırsa ilk iki komut atlanabilir. Yalnızca incelenmiş zemin düzeltmelerini uygulamak için `php araclar/katalog/uretici-isle.php --duzeltmeler` çalıştırılır. Maskeler özgün dosyanın SHA-256 özetiyle eşleştirilir. Bir üretici aynı adresteki fotoğrafı değiştirirse yeniden görsel inceleme gerekir.
+
+## Depoya girmeyen dosyalar
+
+`.gitignore` şu dosyaları GitHub'a göndermez; hepsi yerelde kalır:
+
+| Dosyalar | Neden |
+|---|---|
+| `assets/images/uretici/`, `araclar/katalog/onbellek/` | Üretici sitelerinden indirilen fotoğrafların dağıtım izni yok; yalnızca kişisel ve yerel kullanım |
+| `data/fotograflar/` | Kullanıcının yüklediği kişisel araç fotoğrafları |
+| `.env`, `yerel-ayarlar.php`, `*.key`, `*.pem`, `credentials*.json` vb. | Gizli anahtar ve yerel yapılandırma |
+| `data/.kilit`, `*.tmp`, `*.bak`, `*.log` | Çalışma anı ve geçici dosyalar |
+| `testler/cikti/`, `.playwright-mcp/`, `test-results/`, `lighthouse*` | Test çıktıları ve ekran görüntüleri |
+| `arsiv/3d-prototip/` altındaki `.blend`, `.glb` ve poster renderları | İptal edilen 3D çalışmasının ikili dosyaları |
+| `node_modules/` | `npm ci` ile yeniden kurulur |
+
+Klonlanan bir kopyada uygulama Commons fotoğrafları ve demo verisiyle eksiksiz çalışır; üretici fotoğrafları yalnızca yukarıdaki komutlarla yerelde oluşturulursa görünür.
 
 ## Bakım aralıkları ve uyarı eşiği
 
@@ -238,4 +262,4 @@ Ayrıntılar: [GELISTIRME_GUNLUGU.md](GELISTIRME_GUNLUGU.md).
 
 ## Lisans ve not
 
-Bu proje eğitim amaçlı hazırlanmıştır. Logo ve ikonlar proje için özgün olarak üretilmiştir. Motosiklet fotoğrafları Wikimedia Commons yazarlarına aittir; yazar ve lisans bilgileri `kaynaklar.php` sayfasında ve `assets/images/motorcycles/KAYNAKLAR.md` dosyasında yer alır. CC BY-SA lisanslı fotoğrafların kırpılmış hâlleri aynı lisansla paylaşılır. Archivo yazı tipi SIL Open Font License 1.1 ile dağıtılır. Geliştirmede Claude Code (yapay zekâ kodlama aracı) ve Playwright, Chrome DevTools gibi test araçları kullanılmıştır; kullanılan araçlar ve gerçek test çıktıları [GELISTIRME_GUNLUGU.md](GELISTIRME_GUNLUGU.md) dosyasında kayıtlıdır. Kodu anlamak ve doğrulamak öğrencinin sorumluluğundadır.
+Bu proje eğitim amaçlı hazırlanmıştır. R işaretinin biçimi yapay zekâ görüntü aracıyla (ImageGen) üretilmiş, ardından Illustrator'da Image Trace ile vektöre dönüştürülmüştür; kaynak `tasarim/logo/rodaj-apeks.ai`, ayrıntılar `tasarim/MARKA.md` dosyasındadır. Arayüz ikonları ve önceki RODAJ logotipi betikle özgün olarak üretilmiştir. Motosiklet fotoğrafları Wikimedia Commons yazarlarına aittir; yazar ve lisans bilgileri `kaynaklar.php` sayfasında ve `assets/images/motorcycles/KAYNAKLAR.md` dosyasında yer alır. CC BY-SA lisanslı fotoğrafların kırpılmış hâlleri aynı lisansla paylaşılır. Archivo ve Barlow Condensed yazı tipleri SIL Open Font License 1.1 ile dağıtılır. Üretici fotoğrafları depoda yer almaz. Geliştirmede Claude Code (yapay zekâ kodlama aracı), Illustrator MCP (logo vektörü) ve Playwright, Chrome DevTools gibi test araçları kullanılmıştır; kullanılan araçlar ve gerçek test çıktıları [GELISTIRME_GUNLUGU.md](GELISTIRME_GUNLUGU.md) dosyasında kayıtlıdır. Kodu anlamak ve doğrulamak öğrencinin sorumluluğundadır.
