@@ -28,7 +28,7 @@ function e(?string $metin): string
 /** Ortak işaret ve tema rengini izleyen Rodaj logotipi. */
 function rodaj_logo(string $sinif, bool $yalnizIsaret = false): string
 {
-    $isaret = '<img src="' . e(varlik('assets/img/logo/rodaj-apeks.png')) . '" alt="" width="40" height="24">';
+    $isaret = '<img src="' . e(varlik('assets/img/logo/rodaj-apeks.svg')) . '" alt="" width="40" height="24">';
     return '<span class="rodaj-logo ' . e($sinif) . '">' . $isaret . ($yalnizIsaret ? '' : '<b>RODAJ</b>') . '</span>';
 }
 
@@ -146,7 +146,7 @@ function sayfa_basi(string $baslik, string $aktif = '', bool $menu = true, ?arra
 <script src="<?= e(varlik('assets/js/tema.js')) ?>"></script>
 <link rel="icon" href="assets/img/logo/rodaj-ikon.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/img/logo/rodaj-ikon.png">
-<link rel="preload" href="<?= e(varlik('assets/img/logo/rodaj-apeks.png')) ?>" as="image">
+<link rel="preload" href="<?= e(varlik('assets/img/logo/rodaj-apeks.svg')) ?>" as="image" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="<?= e(varlik('assets/css/rodaj.css')) ?>">
 <link rel="stylesheet" href="<?= e(varlik('assets/css/yazdir.css')) ?>" media="print">

@@ -452,3 +452,9 @@ Kullanıcı Apache'yi başlattıktan sonra (`xampp startapache`) proje `araclar/
 - Otomatik seçimde yıl boşken renk eşleşmesinin daha eski bir yılı öne geçirmesi düzeltildi. İşlenmiş fotoğraf adresindeki sürüm bilgisi tarayıcının güncel WebP’yi almasını sağlıyor.
 - Chrome’da 320 px açık tema ve azaltılmış hareket, 1440 px koyu tema ile KTM 390 Duke sürümleri arasında geçiş, kaydetme, yeniden açma ve kontrol merkezinde aynı görselin gösterilmesi denendi. Mobilde üretici önizlemesinin açıklaması görselin altına alındı. İki genişlikte de sayfa yatay taşmadı.
 - PHP 8.5.6 ve XAMPP PHP 8.0.28 ile birim testleri 107/107. Her iki yerleşik sunucuda ve ayrı bir geçici XAMPP Apache kurulumunda HTTP testleri 108/108. Üretici görselsiz temiz kopyada HTTP betiği 108/108 tamamlandı. Bu kopyada sürüm kaydetme senaryosu yerel görsel gerektirdiği için atlanıyor. Testler sentetik verilerle çalıştı. Önceki Lighthouse ölçümleri bu sürüm için yenilenmedi.
+
+## 11 Aralık 2026 · R işaretinin Illustrator kaynağı
+
+- ImageGen'den gelen R işareti Illustrator MCP ile Illustrator 31.0'da Image Trace ile vektöre dönüştürüldü. Kaynak: `tasarim/logo/rodaj-apeks.ai`; izlemenin girdisi olan özgün PNG `tasarim/logo/rodaj-apeks-imagegen.png` olarak saklandı. Ayrıntılı adımlar `tasarim/MARKA.md` içinde.
+- Başlık, rapor ve altbilgi artık `assets/img/logo/rodaj-apeks.svg` kullanıyor. `rodaj-apeks.png` ve `rodaj-ikon.png` aynı kaynaktan Illustrator dışa aktarımıyla yenilendi. Giriş ekranındaki vitrin SVG'sinin yolu Illustrator yoluyla değiştirildi.
+- İşaret elle sıfırdan çizilmedi; izlenmiş vektördür. Birim testleri 107/107, HTTP testleri 108/108 (PHP 8.5.6 yerleşik sunucu). Giriş ve kontrol merkezi 320 ve 1440 px'te, açık ve koyu temada Playwright ile görüntülendi; konsol temiz.

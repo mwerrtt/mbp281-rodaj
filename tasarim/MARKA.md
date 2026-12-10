@@ -4,7 +4,7 @@ Kavram: **servis kılavuzu**. Bakım paneli bir motosiklet gösterge ekranı ve 
 
 ## Güncel kimlik · 11 Aralık 2026
 
-Ortak başlık, rapor ve altbilgideki kırmızı R işareti virajın apeksinden esinlenir. Renkli işaret `assets/img/logo/rodaj-apeks.png`, sekme simgesi `assets/img/logo/rodaj-ikon.png` dosyasındadır. Kontrol merkezindeki kilometre göstergesi her iki temada grafittir. Etkin gezinme öğesi ve gösterge üzerindeki kısa çizgi yarış kırmızısını kullanır.
+Ortak başlık, rapor ve altbilgideki kırmızı R işareti virajın apeksinden esinlenir. Başlıktaki işaret `assets/img/logo/rodaj-apeks.svg`, sekme ve dokunma simgesi `assets/img/logo/rodaj-ikon.png` dosyasındadır. Kontrol merkezindeki kilometre göstergesi her iki temada grafittir. Etkin gezinme öğesi ve gösterge üzerindeki kısa çizgi yarış kırmızısını kullanır.
 
 Yerleşik ImageGen aracına verilen istem:
 
@@ -12,19 +12,30 @@ Yerleşik ImageGen aracına verilen istem:
 
 ### Kaynak ve üretim yöntemi (dürüst not)
 
-CLAUDE.md, logonun **Illustrator'da özgün vektör** olarak hazırlanmasını ister. Güncel R işareti bu koşulu henüz karşılamıyor:
+İşaretin biçimi yapay zekâ görüntü aracıyla (ImageGen) üretilmiş bir raster PNG'den gelir. 11 Aralık 2026'da bu PNG, Illustrator MCP ile Illustrator 31.0'da vektöre dönüştürüldü; artık kaynak dosya Illustrator belgesidir. İşaret elle sıfırdan çizilmedi; izlenmiş (Image Trace) bir vektördür.
 
 | Dosya | Nasıl üretildi | Biçim |
 |---|---|---|
-| `assets/img/logo/rodaj-apeks.png` (başlık, rapor, altbilgi) | Yukarıdaki istemle yapay zekâ görüntü aracı (ImageGen) | Raster PNG, 256 × 151 |
-| `assets/img/logo/rodaj-ikon.png` (sekme ve dokunma simgesi) | Aynı işaretten türetildi | Raster PNG, 180 × 180 |
-| `assets/img/logo/rodaj-apeks-vitrin.svg` (giriş ekranı) | Yol verisi doğrudan kodla yazılmış SVG (dosyada çizim programı izi yok); gradyan ve düz ofset gölge katmanları | Vektör SVG |
+| `tasarim/logo/rodaj-apeks-imagegen.png` | ImageGen çıktısı; izlemenin kaynağı, yalnızca iz kaydı olarak saklanır | Raster PNG, 256 × 151 |
+| `tasarim/logo/rodaj-apeks.ai` | **Kaynak.** Illustrator'da izlendi, sadeleştirildi, renklendirildi; iki çalışma yüzeyi: `apeks` (256 pt genişlik) ve `ikon-180` | Illustrator belgesi |
+| `tasarim/logo/rodaj-apeks.svg` | Kaynağın `apeks` çalışma yüzeyinden Illustrator SVG dışa aktarımı (adlandırılmış yollarla) | Vektör SVG |
+| `assets/img/logo/rodaj-apeks.svg` (başlık, rapor, altbilgi) | Yukarıdaki SVG'nin iki yolu tek `path` olarak birleştirildi; geometri değişmedi | Vektör SVG |
+| `assets/img/logo/rodaj-apeks.png` | `apeks` çalışma yüzeyinden Illustrator PNG dışa aktarımı (72 ppi, şeffaf) | Raster PNG, 256 × 152 |
+| `assets/img/logo/rodaj-ikon.png` (sekme ve dokunma simgesi) | `ikon-180` çalışma yüzeyinden Illustrator PNG dışa aktarımı; işaret 140 pt genişlikte ortalı | Raster PNG, 180 × 180 |
+| `assets/img/logo/rodaj-apeks-vitrin.svg` (giriş ekranı) | Illustrator yolu + elle yazılmış gradyan ve iki düz ofset gölge katmanı, −7° eğim | Vektör SVG |
 
-- Hiçbiri Illustrator'da çizilmedi veya Illustrator'da kontrol edilmedi. Illustrator MCP bağlantısı önceki oturumlarda açık modal pencere, 11 Aralık 2026'da ise ECONNREFUSED nedeniyle kurulamadı.
-- Vitrin SVG'si PNG'nin otomatik vektörleştirmesi değildir; aynı fikri (apeks boşluğu, öne eğim) yeniden kuran yaklaşık bir yoldur. Bu yüzden iki dosya arasında küçük biçim farkları olabilir.
-- Giriş ekranındaki büyük işarette ilk sürümdeki taramalı (çizgili) gölge, büyük boyutta görüntü hatası gibi göründüğü için 11 Aralık 2026'da düz koyu kırmızı ofset gölgeyle değiştirildi.
-- Yapılacak: Illustrator bağlantısı kurulduğunda işaret Illustrator'da kaynak vektör olarak yeniden çizilmeli, `tasarim/logo/` altına kaynak dosyası konmalı ve PNG'ler bu kaynaktan dışa aktarılmalı. Bu yapılana kadar logo "Illustrator'da hazırlandı" diye sunulmamalı.
-- Arayüzün vurgu rengi artık yarış kırmızısıdır (`--vurgu: #f54754`). Aşağıdaki renk tablosundaki turuncu satırı önceki kimliğe aittir.
+İzleme adımları (hepsi Illustrator MCP araç çıktılarıyla doğrulandı):
+
+1. ImageGen PNG'si tarayıcı canvas'ında 8× büyütüldü, 5 px bulanıklaştırıldı ve alfa %50'de eşiklendi (`#E9303C` düz renk). Doğrudan 4× büyütülmüş PNG'nin izi kenarlarda tırtık bıraktığı için bu ön işlem gerekti.
+2. Illustrator'da Image Trace, `threeColors` hazır ayarı, izle ve genişlet. Çıktı: iki gövde yolu ve bir zemin parçası; zemin ve kaynak raster silindi.
+3. Basitleştir (eğri hassasiyeti 85, açı eşiği 20°): alt gövde 87 → 30, üst gövde 128 → 38 bağlantı noktası. Sınır kutusu sapması 2.128 pt genişlikte 0,15 pt'nin altında.
+4. Dolgu `#E9303C`, kontur yok; grup `rodaj-apeks`, yollar `apeks-alt-govde` ve `apeks-ust-govde` olarak adlandırıldı. Grup 256 pt genişliğe ölçeklendi.
+5. 1200 px'te tarayıcıda çizdirilip kenarlar gözle denetlendi; eski PNG ile açık ve koyu zeminde yan yana karşılaştırıldı.
+
+Notlar:
+- Giriş ekranındaki büyük işarette ilk sürümdeki taramalı (çizgili) gölge, büyük boyutta görüntü hatası gibi göründüğü için 11 Aralık 2026'da düz koyu kırmızı ofset gölgeyle değiştirildi. Vitrin dosyasındaki yol artık Illustrator kaynağıyla aynıdır.
+- `.ai` dosyasında yalnızca Illustrator sürüm ve tarih meta verisi var; kişisel ad veya yerel dosya yolu yok.
+- Arayüzün vurgu rengi artık yarış kırmızısıdır (`--vurgu: #f54754`). İşaretin kendi rengi `#E9303C`'tür. Aşağıdaki renk tablosundaki turuncu satırı önceki kimliğe aittir.
 
 ## Önceki kimlik · Logo
 - Kaynak: `tasarim/logo/logo-uret.mjs` (geometri hesapları) → `rodaj-yatay-zeminli.svg`, `assets/img/logo/*.svg`, `assets/img/favicon.svg`.
