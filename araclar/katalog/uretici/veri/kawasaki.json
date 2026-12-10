@@ -1,0 +1,1696 @@
+{
+ "id": "kawasaki",
+ "marka": "Kawasaki",
+ "site": "https://www.kawasaki.eu/en.html",
+ "kosullar": "https://www.kawasaki.eu/en/meta/legal_notice.html",
+ "not": null,
+ "listeler": [
+  "https://www.kawasaki.eu/en/Motorcycles/Hypersport.html",
+  "https://www.kawasaki.eu/en/Motorcycles/Supersport_Sport.html",
+  "https://www.kawasaki.eu/en/Motorcycles/Supernaked.html",
+  "https://www.kawasaki.eu/en/Motorcycles/Sport_Tourer.html",
+  "https://www.kawasaki.eu/en/Motorcycles/Adventure_Tourer.html",
+  "https://www.kawasaki.eu/en/Motorcycles/Adventure.html",
+  "https://www.kawasaki.eu/en/Motorcycles/Retro_Sport.html",
+  "https://www.kawasaki.eu/en/Motorcycles/Classic.html",
+  "https://www.kawasaki.eu/en/Motorcycles/Urban_Cruiser.html",
+  "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes.html"
+ ],
+ "toplama": "2026-12-10",
+ "durum": "tamam",
+ "engel": [],
+ "modeller": [
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Hypersport/NinjaH2R_2027.html",
+   "ad": "Ninja H2R",
+   "yil": 2027,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Hypersport/NinjaH2R_2027.html",
+   "gorseller": [
+    {
+     "renk": "Mirror Coated Spark Black",
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/zx/Resource_336385_27_ZX1000Y_201_GY1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/e4191f81c15fc379d407c1d1c65589b1ea059fbf.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Hypersport/NinjaH2_Carbon_2027.html",
+   "ad": "Ninja H2 Carbon",
+   "yil": 2027,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Hypersport/NinjaH2_Carbon_2027.html",
+   "gorseller": [
+    {
+     "renk": "Mirror Coated Spark Black",
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/zx/Resource_335649_27_ZX1002X_GY1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/149fde2e18ac16f7de298decc12a6efb0e4a210c.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Hypersport/NinjaH2_2027.html",
+   "ad": "Ninja H2",
+   "yil": 2027,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Hypersport/NinjaH2_2027.html",
+   "gorseller": [
+    {
+     "renk": "Mirror Coated Spark Black",
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/zx/Resource_335647_27_ZX1002W_GY1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/231893b39dcc6001a3878711c56271476b767434.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Supersport_Sport/Ninja_650_2027.html",
+   "ad": "Ninja 650",
+   "yil": 2027,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Supersport_Sport/Ninja_650_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/ex/Resource_336090_27_EX650V_44T_GN1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/a01d643fbfb3bfcfb18f12a0894b39df908d3659.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Supersport_Sport/Ninja_ZX-10RR_2027.html",
+   "ad": "Ninja ZX-10RR",
+   "yil": 2027,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Supersport_Sport/Ninja_ZX-10RR_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/Resource_325568_26ZX1003C_40TGN2DRF3CG_A_v2.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/efabd05cce59bfa84d39cb33973677d73ea717ab.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Supersport_Sport/Ninja_ZX-10R_2027.html",
+   "ad": "Ninja ZX-10R",
+   "yil": 2027,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Supersport_Sport/Ninja_ZX-10R_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/zx/Resource_336339_27_ZX1003A_40T_GN1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/456a283cdc9c101f755f2d626cdf13a803166593.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Supersport_Sport/Ninja_ZX-6R_2027.html",
+   "ad": "Ninja ZX-6R",
+   "yil": 2027,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Supersport_Sport/Ninja_ZX-6R_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/zx/Resource_330387_27_ZX636J_40T_GN1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/d4b342dac9f8d08b2327e817b4e973c23d7af439.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Supersport_Sport/Ninja_ZX-4RR_2027.html",
+   "ad": "Ninja ZX-4RR",
+   "yil": 2027,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Supersport_Sport/Ninja_ZX-4RR_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/Resource_328891_27ZX400S_141GY1DRS3CG_A.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/703646ddbf714a9a841e5304e29ed37244000eb9.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/Resource_328896_27ZX400S_141GN1DRF3CG_A.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/5d4dee44eea4976e9be9fd67aecf189cb31f5b01.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Supersport_Sport/Ninja_ZX-4R_2027.html",
+   "ad": "Ninja ZX-4R",
+   "yil": 2027,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Supersport_Sport/Ninja_ZX-4R_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/Resource_320402_26ZX400P_141BK1DRF3CG_A.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/007b2ad57f2b30e18a5eb3a60e4213b370413555.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Supersport_Sport/Ninja_500_SE_2027.html",
+   "ad": "Ninja 500 SE",
+   "yil": 2027,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Supersport_Sport/Ninja_500_SE_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/Resource_330545_27EX500J_44T_GN3_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/456320562f5c2168c1f502fbcec38dbe9d08cbeb.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Supersport_Sport/Ninja_500_2027.html",
+   "ad": "Ninja 500",
+   "yil": 2027,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Supersport_Sport/Ninja_500_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/Resource_322500_26EX500G_242BK1DRF3CG_A.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/cd6d39878820f790c93e25beac9f395028d4eee6.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Supersport_Sport/Ninja_125_2027.html",
+   "ad": "Ninja 125",
+   "yil": 2027,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Supersport_Sport/Ninja_125_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/bx/Resource_333840_27_BX125C_47T_GN1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/6381e7c742219c6245278dd3fa5005ee15eb161a.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Supersport_Sport/ninja_e-1_2024.html",
+   "ad": "Ninja e-1",
+   "yil": 2024,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Supersport_Sport/ninja_e-1_2024.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/nin/Resource_298748_24MY_Ninja_e-1_SL1_STU.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/fd4bd6ba8234369d9c79038505edbeb5170ca951.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z_H2_SE_2027.html",
+   "ad": "Z H2 SE",
+   "yil": 2027,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z_H2_SE_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/r/Resource_320876_26ZR1000L_R_40TGY1DRF3CG_A.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/eaea46264d9d807e9635fd1d8484d06d7e0efaf9.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z_H2_2027.html",
+   "ad": "Z H2",
+   "yil": 2027,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z_H2_2027.html",
+   "gorseller": [
+    {
+     "renk": "Metallic Diablo Black / Metallic Carbon Gray",
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/zr/Resource_333612_27_ZR1000K_P_40T_BK1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/65c9442f7b77bb49dcd5f6b2ed23585f60523141.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z1100_SE_2027.html",
+   "ad": "Z1100 SE",
+   "yil": 2027,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z1100_SE_2027.html",
+   "gorseller": [
+    {
+     "renk": "Metallic Matte Graphenesteel Gray / Metallic Matte Carbon Gray",
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/zr/Resource_333651_27_ZR1100H_40T_GY2_DA_RS_K_v2.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/fd85aa7c5b91395423be70d5e8d9a6b735d5ff83.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z1100_2027.html",
+   "ad": "Z1100",
+   "yil": 2027,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z1100_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/Resource_323134_26ZR1100G_40TBK1DRF3CG_A.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/1aef952802636ff4fef349b0d8de8decbb2e2c8a.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z900_SE_2027.html",
+   "ad": "Z900 SE",
+   "yil": 2027,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z900_SE_2027.html",
+   "gorseller": [
+    {
+     "renk": "Metallic Matte Graphenesteel Gray / Metallic Matte Carbon Gray",
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/zr/Resource_333958_27_ZR900T_40T_GY2_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/0b4d2a1af5305343865413372fd945d46956b0e3.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z900_2027.html",
+   "ad": "Z900",
+   "yil": 2027,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z900_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/zr/Resource_335121_27_ZR900S_40T_WT1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/c8879ffaa171965630feaa6eb3cf49324249c27b.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z900_70kW_2027.html",
+   "ad": "Z900 (70kW)",
+   "yil": 2027,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z900_70kW_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/zr/Resource_335121_27_ZR900S_40T_WT1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/c8879ffaa171965630feaa6eb3cf49324249c27b.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z650_S_2027.html",
+   "ad": "Z650 S",
+   "yil": 2027,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z650_S_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/er/Resource_333932_27_ER650W_44T_WT2_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/e5ba19af75f6055fb450815b8a9deb72923f5b55.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z500_SE_2027.html",
+   "ad": "Z500 SE",
+   "yil": 2027,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z500_SE_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/er/Resource_330588_27_ER500F_44T_WT1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/b9505ff2fb4fd95dbf6c80a90c523d37df3601fc.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z500_2027.html",
+   "ad": "Z500",
+   "yil": 2027,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z500_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/Resource_320259_26ER500E_44TBK1DRF3CG_A.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/cb6aa0da92e4e904cb861428ddcd7993767d2c07.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z125_2027.html",
+   "ad": "Z125",
+   "yil": 2027,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z125_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/br/Resource_333916_27_BR125M_47T_GY1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/7bc3307ae9003f807fca9c7f1de4271f1a219e21.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z650_2026.html",
+   "ad": "Z650",
+   "yil": 2026,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z650_2026.html",
+   "gorseller": [
+    {
+     "renk": "Pearl Blizzard White",
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/s/Resource_320249_26ER650N_S_44TWT1DRS3CG_A.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/5881ec61a7b95bc049ccefe63fc1174c56f168c1.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Sport_Tourer/Ninja_H2_SX_SE_2027.html",
+   "ad": "Ninja H2 SX SE",
+   "yil": 2027,
+   "kategori": "spor_touring",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Sport_Tourer/Ninja_H2_SX_SE_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/Resource_320163_26ZX1002R_40TGY1DRF3CG_A.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/667972df90e6aafae4e1c71236041c5cb612321c.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Sport_Tourer/Ninja_H2_SX_2027.html",
+   "ad": "Ninja H2 SX",
+   "yil": 2027,
+   "kategori": "spor_touring",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Sport_Tourer/Ninja_H2_SX_2027.html",
+   "gorseller": [
+    {
+     "renk": "Metallic Carbon Gray / Metallic Diablo Black",
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/zx/Resource_333860_27_ZX1002P_40T_GY2_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/fae50dfffafdb91a9b913e55e1c28fc9863f9f5e.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Sport_Tourer/Ninja_1100SX_SE_2027.html",
+   "ad": "Ninja 1100SX SE",
+   "yil": 2027,
+   "kategori": "spor_touring",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Sport_Tourer/Ninja_1100SX_SE_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/zx/Resource_333502_27_ZX1100J_40T_GN1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/2587a2136d2d1e1bb006b0a391ca4ee327410be6.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Sport_Tourer/Ninja_1100SX_2027.html",
+   "ad": "Ninja 1100SX",
+   "yil": 2027,
+   "kategori": "spor_touring",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Sport_Tourer/Ninja_1100SX_2027.html",
+   "gorseller": [
+    {
+     "renk": "Metallic Carbon Gray / Metallic Diablo Black",
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/zx/Resource_333463_27_ZX1100H_40T_GY1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/cd815af63f05cd7554b41c8ea345d2778c8d709c.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Adventure_Tourer/Versys_900_SE_2027.html",
+   "ad": "Versys 900 SE",
+   "yil": 2027,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Adventure_Tourer/Versys_900_SE_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/klz/Resource_336423_27_KLZ900C_40T_GN1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/1b20ba5b7dc1ad7a8e0c490664535e62c6c1a12d.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Adventure_Tourer/Versys_900_SE_70kW_2027.html",
+   "ad": "Versys 900 SE (70kW)",
+   "yil": 2027,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Adventure_Tourer/Versys_900_SE_70kW_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/klz/Resource_336423_27_KLZ900C_40T_GN1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/1b20ba5b7dc1ad7a8e0c490664535e62c6c1a12d.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Adventure_Tourer/Versys_900_2027.html",
+   "ad": "Versys 900",
+   "yil": 2027,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Adventure_Tourer/Versys_900_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/klz/Resource_336416_27_KLZ900A_40T_BK1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/c2bde8e4f178ff56ea2ef7e5600dfb1b85142b71.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Adventure_Tourer/Versys_900_70kW_2027.html",
+   "ad": "Versys 900 (70kW)",
+   "yil": 2027,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Adventure_Tourer/Versys_900_70kW_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/klz/Resource_336416_27_KLZ900A_40T_BK1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/c2bde8e4f178ff56ea2ef7e5600dfb1b85142b71.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Adventure_Tourer/Versys_1100SE_2027.html",
+   "ad": "Versys 1100 SE",
+   "yil": 2027,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Adventure_Tourer/Versys_1100SE_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/klz/Resource_333725_27_KLZ1100C_40T_GN1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/3515b8e7b1899f7ba35b446785f32c4648fca305.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Adventure_Tourer/Versys_1100S_2027.html",
+   "ad": "Versys 1100 S",
+   "yil": 2027,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Adventure_Tourer/Versys_1100S_2027.html",
+   "gorseller": [
+    {
+     "renk": "Metallic Carbon Gray / Metallic Diablo Black",
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/klz/Resource_333697_27_KLZ1100B_40T_GY2_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/89b3891ded39130f036898f6c5655ff0149b04d3.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Adventure_Tourer/Versys_1100_2027.html",
+   "ad": "Versys 1100",
+   "yil": 2027,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Adventure_Tourer/Versys_1100_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/ver/Resource_323108_26MY_Versys_1100_GY1_TDF.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/a4d87f2923f6fd82f8d76acfe5ad48757d2546d0.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Adventure_Tourer/Versys_650_2027.html",
+   "ad": "Versys 650",
+   "yil": 2027,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Adventure_Tourer/Versys_650_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/j/Resource_329912_27KLE650H_J_K_44TGN1DRS3CG_A.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/7c5fb887cf060e2b3b0f50024bb0d68e67fe02da.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Adventure/KLE500_SE_Smartride_2027.html",
+   "ad": "KLE500 SE Smartride",
+   "yil": 2027,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Adventure/KLE500_SE_Smartride_2027.html",
+   "gorseller": [
+    {
+     "renk": "Pearl Blizzard White",
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/kle/Resource_336660_27_KLE500E_244_WT2_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/4de35606632d0b9e80a5bbb0423526ccf9d1bec5.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Adventure/KLE650_SE_2027.html",
+   "ad": "KLE650 SE",
+   "yil": 2027,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Adventure/KLE650_SE_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/kle/Resource_336920_27_KLE650N_44T_GY2_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/457c28e804ee758a853cef6e4d5047e9fba3ead4.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Adventure/KLE650_2027.html",
+   "ad": "KLE650",
+   "yil": 2027,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Adventure/KLE650_2027.html",
+   "gorseller": [
+    {
+     "renk": "Metallic Matte Graphenesteel Gray",
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/kle/Resource_336916_27_KLE650L_44T_GY1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/d59165d7921e00d572619cfd2c45ca23704822a6.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Adventure/KLE500_SE_2027.html",
+   "ad": "KLE500 SE",
+   "yil": 2027,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Adventure/KLE500_SE_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/kle/Resource_330237_27_KLE500D_44T_WT2_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/1a0d9cc4296bfc2601f88bcbd00d0b5d888a9db6.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Adventure/KLE500_2027.html",
+   "ad": "KLE500",
+   "yil": 2027,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Adventure/KLE500_2027.html",
+   "gorseller": [
+    {
+     "renk": "Metallic Carbon Gray",
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/kle/Resource_330229_27_KLE500C_44T_GY1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/580a87d86cf704c927ca2c022bdc14ee0d6adc20.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Retro_Sport/Z900RS_SE_2027.html",
+   "ad": "Z900RS SE",
+   "yil": 2027,
+   "kategori": "klasik",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Retro_Sport/Z900RS_SE_2027.html",
+   "gorseller": [
+    {
+     "renk": "Metallic Spark Black",
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/Resource_334264_27ZR902B_40T_BK1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/5bbcee504e41d53a010537ac2df0614c7a037c5e.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Retro_Sport/Z900RS_Black_Ball_Edition_2027.html",
+   "ad": "Z900RS Black Ball Edition",
+   "yil": 2027,
+   "kategori": "klasik",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Retro_Sport/Z900RS_Black_Ball_Edition_2027.html",
+   "gorseller": [
+    {
+     "renk": "Ebony",
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/zr/Resource_330448_27_ZR902A_40T_BK2_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/419ff2f24c73d074f84333900d484d9b493087cd.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Retro_Sport/Z900RS_2027.html",
+   "ad": "Z900RS",
+   "yil": 2027,
+   "kategori": "klasik",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Retro_Sport/Z900RS_2027.html",
+   "gorseller": [
+    {
+     "renk": "Candytone Greenish Blue",
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/zr/Resource_330417_27_ZR902A_40T_BU1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/259bba2d407e126912cc80309bd0d0422ecee3e9.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Retro_Sport/Z650RS_BlackBall_2027.html",
+   "ad": "Z650RS Black Ball Edition",
+   "yil": 2027,
+   "kategori": "klasik",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Retro_Sport/Z650RS_BlackBall_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/er/Resource_334049_27_ER650R_44T_BK2_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/0295370ec3a67fb01da4004fdaa94cf2d954d95d.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/er/Resource_334055_27_ER650R_44T_BK1_DA_RF_K.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/2e008cdaaa6c2c0d16579526ee6e61c6e73a27d2.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Retro_Sport/Z650RS_2027.html",
+   "ad": "Z650RS",
+   "yil": 2027,
+   "kategori": "klasik",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Retro_Sport/Z650RS_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/er/Resource_334053_27_ER650R_44T_BU1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/1948c0bdb8fcf39308bbb7a49375ed04d581c206.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/er/Resource_334079_27_ER650R_44T_BK2_DA_RS_K_Crop1.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/7a0c51c0c1e0daebc5cf62653765e9b00432aa0e.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/er/Resource_334055_27_ER650R_44T_BK1_DA_RF_K.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/2e008cdaaa6c2c0d16579526ee6e61c6e73a27d2.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Retro_Sport/Z900RS_SE_70kW_2027.html",
+   "ad": "Z900RS SE (70kW)",
+   "yil": 2027,
+   "kategori": "klasik",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Retro_Sport/Z900RS_SE_70kW_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/a/Resource_324753_26ZR902B_A40TBK1DRF3CG_A.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/e8edb0c446ed8a29fe23c0a7eb9ed8b2d1518f8f.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Retro_Sport/Z900RS_Black_Ball_Edition_70kW_2027.html",
+   "ad": "Z900RS Black Ball Edition (70kW)",
+   "yil": 2027,
+   "kategori": "klasik",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Retro_Sport/Z900RS_Black_Ball_Edition_70kW_2027.html",
+   "gorseller": [
+    {
+     "renk": "Ebony",
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/zr/Resource_330448_27_ZR902A_40T_BK2_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/419ff2f24c73d074f84333900d484d9b493087cd.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Retro_Sport/Z900RS_70kW_2027.html",
+   "ad": "Z900RS (70kW)",
+   "yil": 2027,
+   "kategori": "klasik",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Retro_Sport/Z900RS_70kW_2027.html",
+   "gorseller": [
+    {
+     "renk": "Candytone Greenish Blue",
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/zr/Resource_330417_27_ZR902A_40T_BU1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/259bba2d407e126912cc80309bd0d0422ecee3e9.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Classic/W230_2027.html",
+   "ad": "W230",
+   "yil": 2027,
+   "kategori": "klasik",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Classic/W230_2027.html",
+   "gorseller": [
+    {
+     "renk": "Ebony",
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/bj/Resource_330816_27_BJ230A_540_BK1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/0be60cc076bfa3dd2ee6ae76c3d01cf8c5d41075.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Classic/Meguro_S1_2027.html",
+   "ad": "Meguro S1",
+   "yil": 2027,
+   "kategori": "klasik",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Classic/Meguro_S1_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/a/Resource_315865_25BJ230B_A141GY1DRF3CG_A.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/0b53dc5f8d9aacf2d8b11452b12e65f52614211a.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Classic/w800_2025.html",
+   "ad": "W800",
+   "yil": 2025,
+   "kategori": "klasik",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Classic/w800_2025.html",
+   "gorseller": [
+    {
+     "renk": "Metallic Brilliant Golden Black / Metallic Diablo Black",
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/e/Resource_312865_25EJ800D_E_40RGD1DRS1CG_A.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/c980bb79f8a16499669727f72dcbedf74bbd595e.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Urban_Cruiser/Vulcan_S_2027.html",
+   "ad": "Vulcan S",
+   "yil": 2027,
+   "kategori": "cruiser",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Urban_Cruiser/Vulcan_S_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/m/Resource_329866_27EN650D_M_44TGY1DRS1CG_A.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/b190298de7c1c58eac0c230152e22ca3e2db7e66.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Urban_Cruiser/Eliminator_500_SE_2027.html",
+   "ad": "Eliminator 500 SE",
+   "yil": 2027,
+   "kategori": "cruiser",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Urban_Cruiser/Eliminator_500_SE_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/el/Resource_334287_27_EL450B_44T_GY1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/96ebb7f71a93f7bc9496d1404b8cde9b93cf123a.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/Urban_Cruiser/Eliminator_500_2027.html",
+   "ad": "Eliminator 500",
+   "yil": 2027,
+   "kategori": "cruiser",
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/Urban_Cruiser/Eliminator_500_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/el/Resource_334271_27_EL450A_44T_RD1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/ed9e2f4a9cce1ae7515a6001e9084749ad4e3fca.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Versys_900_SE_70kW_2027.html",
+   "ad": "Versys 900 SE (70kW)",
+   "yil": 2027,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Versys_900_SE_70kW_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/klz/Resource_336423_27_KLZ900C_40T_GN1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/1b20ba5b7dc1ad7a8e0c490664535e62c6c1a12d.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Versys_900_70kW_2027.html",
+   "ad": "Versys 900 (70kW)",
+   "yil": 2027,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Versys_900_70kW_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/klz/Resource_336416_27_KLZ900A_40T_BK1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/c2bde8e4f178ff56ea2ef7e5600dfb1b85142b71.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/KLE650_SE_2027.html",
+   "ad": "KLE650 SE",
+   "yil": 2027,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/KLE650_SE_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/kle/Resource_336920_27_KLE650N_44T_GY2_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/457c28e804ee758a853cef6e4d5047e9fba3ead4.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/KLE650_2027.html",
+   "ad": "KLE650",
+   "yil": 2027,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/KLE650_2027.html",
+   "gorseller": [
+    {
+     "renk": "Metallic Matte Graphenesteel Gray",
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/kle/Resource_336916_27_KLE650L_44T_GY1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/d59165d7921e00d572619cfd2c45ca23704822a6.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/KLE500_SE_Smartride_2027.html",
+   "ad": "KLE500 SE Smartride",
+   "yil": 2027,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/KLE500_SE_Smartride_2027.html",
+   "gorseller": [
+    {
+     "renk": "Pearl Blizzard White",
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/kle/Resource_336660_27_KLE500E_244_WT2_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/4de35606632d0b9e80a5bbb0423526ccf9d1bec5.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/KLE500_SE_2027.html",
+   "ad": "KLE500 SE",
+   "yil": 2027,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/KLE500_SE_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/kle/Resource_330237_27_KLE500D_44T_WT2_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/1a0d9cc4296bfc2601f88bcbd00d0b5d888a9db6.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/KLE500_2027.html",
+   "ad": "KLE500",
+   "yil": 2027,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/KLE500_2027.html",
+   "gorseller": [
+    {
+     "renk": "Metallic Carbon Gray",
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/kle/Resource_330229_27_KLE500C_44T_GY1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/580a87d86cf704c927ca2c022bdc14ee0d6adc20.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/KLX230SM_2027.html",
+   "ad": "KLX230SM",
+   "yil": 2027,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/KLX230SM_2027.html",
+   "gorseller": [
+    {
+     "renk": "Lime Green / Ebony",
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/klx/Resource_337122_27_KLX232Z_49A_GN1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/b3ae54de7d827c13b8dca8352d99287dfb6ca272.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/KLX230_2027.html",
+   "ad": "KLX230",
+   "yil": 2027,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/KLX230_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/klx/Resource_337110_27_KLX232T_49A_GN1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/4c1bd293df1963d8cf3d1171ba863b34ebdc82ec.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Ninja_ZX-4RR_2027.html",
+   "ad": "Ninja ZX-4RR",
+   "yil": 2027,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Ninja_ZX-4RR_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/Resource_328891_27ZX400S_141GY1DRS3CG_A.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/703646ddbf714a9a841e5304e29ed37244000eb9.jpg",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/Resource_328896_27ZX400S_141GN1DRF3CG_A.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/5d4dee44eea4976e9be9fd67aecf189cb31f5b01.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Ninja_ZX-4R_2027.html",
+   "ad": "Ninja ZX-4R",
+   "yil": 2027,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Ninja_ZX-4R_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/Resource_320402_26ZX400P_141BK1DRF3CG_A.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/007b2ad57f2b30e18a5eb3a60e4213b370413555.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Ninja_650_2027.html",
+   "ad": "Ninja 650",
+   "yil": 2027,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Ninja_650_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/ex/Resource_336090_27_EX650V_44T_GN1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/a01d643fbfb3bfcfb18f12a0894b39df908d3659.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Z650RS_BlackBall_2027.html",
+   "ad": "Z650RS Black Ball Edition",
+   "yil": 2027,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Z650RS_BlackBall_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/er/Resource_334049_27_ER650R_44T_BK2_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/0295370ec3a67fb01da4004fdaa94cf2d954d95d.jpg",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/er/Resource_334055_27_ER650R_44T_BK1_DA_RF_K.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/2e008cdaaa6c2c0d16579526ee6e61c6e73a27d2.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Z650RS_2027.html",
+   "ad": "Z650RS",
+   "yil": 2027,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Z650RS_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/er/Resource_334053_27_ER650R_44T_BU1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/1948c0bdb8fcf39308bbb7a49375ed04d581c206.jpg",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/er/Resource_334079_27_ER650R_44T_BK2_DA_RS_K_Crop1.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/7a0c51c0c1e0daebc5cf62653765e9b00432aa0e.jpg",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/er/Resource_334055_27_ER650R_44T_BK1_DA_RF_K.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/2e008cdaaa6c2c0d16579526ee6e61c6e73a27d2.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Z900_70kW_2027.html",
+   "ad": "Z900 (70kW)",
+   "yil": 2027,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Z900_70kW_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/zr/Resource_335121_27_ZR900S_40T_WT1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/c8879ffaa171965630feaa6eb3cf49324249c27b.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Z900RS_70kW_2027.html",
+   "ad": "Z900RS (70kW)",
+   "yil": 2027,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Z900RS_70kW_2027.html",
+   "gorseller": [
+    {
+     "renk": "Candytone Greenish Blue",
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/zr/Resource_330417_27_ZR902A_40T_BU1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/259bba2d407e126912cc80309bd0d0422ecee3e9.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Z900RS_SE_70kW_2027.html",
+   "ad": "Z900RS SE (70kW)",
+   "yil": 2027,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Z900RS_SE_70kW_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/a/Resource_324753_26ZR902B_A40TBK1DRF3CG_A.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/e8edb0c446ed8a29fe23c0a7eb9ed8b2d1518f8f.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Z900RS_Black_Ball_Edition_70kW_2027.html",
+   "ad": "Z900RS Black Ball Edition (70kW)",
+   "yil": 2027,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Z900RS_Black_Ball_Edition_70kW_2027.html",
+   "gorseller": [
+    {
+     "renk": "Ebony",
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/zr/Resource_330448_27_ZR902A_40T_BK2_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/419ff2f24c73d074f84333900d484d9b493087cd.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Versys_650_2027.html",
+   "ad": "Versys 650",
+   "yil": 2027,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Versys_650_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/j/Resource_329912_27KLE650H_J_K_44TGN1DRS3CG_A.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/7c5fb887cf060e2b3b0f50024bb0d68e67fe02da.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Z650_S_2027.html",
+   "ad": "Z650 S",
+   "yil": 2027,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Z650_S_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/er/Resource_333932_27_ER650W_44T_WT2_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/e5ba19af75f6055fb450815b8a9deb72923f5b55.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Ninja_500_SE_2027.html",
+   "ad": "Ninja 500 SE",
+   "yil": 2027,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Ninja_500_SE_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/Resource_330545_27EX500J_44T_GN3_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/456320562f5c2168c1f502fbcec38dbe9d08cbeb.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Ninja_500_2027.html",
+   "ad": "Ninja 500",
+   "yil": 2027,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Ninja_500_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/Resource_322500_26EX500G_242BK1DRF3CG_A.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/cd6d39878820f790c93e25beac9f395028d4eee6.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Z500_SE_2027.html",
+   "ad": "Z500 SE",
+   "yil": 2027,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Z500_SE_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/er/Resource_330588_27_ER500F_44T_WT1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/b9505ff2fb4fd95dbf6c80a90c523d37df3601fc.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Z500_2027.html",
+   "ad": "Z500",
+   "yil": 2027,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Z500_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/Resource_320259_26ER500E_44TBK1DRF3CG_A.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/cb6aa0da92e4e904cb861428ddcd7993767d2c07.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Eliminator_500_2027.html",
+   "ad": "Eliminator 500",
+   "yil": 2027,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Eliminator_500_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/el/Resource_334271_27_EL450A_44T_RD1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/ed9e2f4a9cce1ae7515a6001e9084749ad4e3fca.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Eliminator_500_SE_2027.html",
+   "ad": "Eliminator 500 SE",
+   "yil": 2027,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Eliminator_500_SE_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/el/Resource_334287_27_EL450B_44T_GY1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/96ebb7f71a93f7bc9496d1404b8cde9b93cf123a.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Meguro_S1_2027.html",
+   "ad": "Meguro S1",
+   "yil": 2027,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Meguro_S1_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/a/Resource_315865_25BJ230B_A141GY1DRF3CG_A.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/0b53dc5f8d9aacf2d8b11452b12e65f52614211a.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/W230_2027.html",
+   "ad": "W230",
+   "yil": 2027,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/W230_2027.html",
+   "gorseller": [
+    {
+     "renk": "Ebony",
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/bj/Resource_330816_27_BJ230A_540_BK1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/0be60cc076bfa3dd2ee6ae76c3d01cf8c5d41075.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Ninja_125_2027.html",
+   "ad": "Ninja 125",
+   "yil": 2027,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Ninja_125_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/bx/Resource_333840_27_BX125C_47T_GN1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/6381e7c742219c6245278dd3fa5005ee15eb161a.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Z125_2027.html",
+   "ad": "Z125",
+   "yil": 2027,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Z125_2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kawasaki.eu/content/dam/products/pim/studio/br/Resource_333916_27_BR125M_47T_GY1_DA_RS_K.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/7bc3307ae9003f807fca9c7f1de4271f1a219e21.jpg",
+     "indirildi": true
+    }
+   ]
+  }
+ ],
+ "ziyaret": {
+  "https://www.kawasaki.eu/en/Motorcycles/Hypersport.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Supersport_Sport.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Supernaked.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Sport_Tourer.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Adventure_Tourer.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Adventure.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Retro_Sport.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Classic.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Urban_Cruiser.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Hypersport/NinjaH2R_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Hypersport/NinjaH2_Carbon_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Hypersport/NinjaH2_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Supersport_Sport/Ninja_650_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Supersport_Sport/Ninja_ZX-10RR_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Supersport_Sport/Ninja_ZX-10R_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Supersport_Sport/Ninja_ZX-6R_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Supersport_Sport/Ninja_ZX-4RR_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Supersport_Sport/Ninja_ZX-4R_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Supersport_Sport/Ninja_500_SE_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Supersport_Sport/Ninja_500_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Supersport_Sport/Ninja_125_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Supersport_Sport/ninja_e-1_2024.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z_H2_SE_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z_H2_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z1100_SE_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z1100_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z900_SE_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z900_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z900_70kW_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z650_S_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z500_SE_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z500_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z125_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Supernaked/Z650_2026.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Sport_Tourer/Ninja_H2_SX_SE_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Sport_Tourer/Ninja_H2_SX_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Sport_Tourer/Ninja_1100SX_SE_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Sport_Tourer/Ninja_1100SX_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Adventure_Tourer/Versys_900_SE_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Adventure_Tourer/Versys_900_SE_70kW_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Adventure_Tourer/Versys_900_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Adventure_Tourer/Versys_900_70kW_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Adventure_Tourer/Versys_1100SE_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Adventure_Tourer/Versys_1100S_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Adventure_Tourer/Versys_1100_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Adventure_Tourer/Versys_650_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Adventure/KLE500_SE_Smartride_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Adventure/KLE650_SE_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Adventure/KLE650_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Adventure/KLE500_SE_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Adventure/KLE500_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Retro_Sport/Z900RS_SE_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Retro_Sport/Z900RS_Black_Ball_Edition_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Retro_Sport/Z900RS_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Retro_Sport/Z650RS_BlackBall_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Retro_Sport/Z650RS_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Retro_Sport/Z900RS_SE_70kW_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Retro_Sport/Z900RS_Black_Ball_Edition_70kW_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Retro_Sport/Z900RS_70kW_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Classic/W230_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Classic/Meguro_S1_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Classic/w800_2025.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Urban_Cruiser/Vulcan_S_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Urban_Cruiser/Eliminator_500_SE_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/Urban_Cruiser/Eliminator_500_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Versys_900_SE_70kW_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Versys_900_70kW_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/KLE650_SE_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/KLE650_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/KLE500_SE_Smartride_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/KLE500_SE_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/KLE500_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/KLX230SM_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/KLX230_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Ninja_ZX-4RR_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Ninja_ZX-4R_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Ninja_650_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Z650RS_BlackBall_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Z650RS_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Z900_70kW_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Z900RS_70kW_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Z900RS_SE_70kW_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Z900RS_Black_Ball_Edition_70kW_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Versys_650_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Z650_S_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Ninja_500_SE_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Ninja_500_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Z500_SE_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Z500_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Eliminator_500_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Eliminator_500_SE_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Meguro_S1_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/W230_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Ninja_125_2027.html": "tamam",
+  "https://www.kawasaki.eu/en/Motorcycles/A2_Bikes/Z125_2027.html": "tamam"
+ }
+}

@@ -1,0 +1,1388 @@
+{
+ "id": "sym",
+ "marka": "SYM",
+ "site": "https://www.sym-global.com/",
+ "kosullar": null,
+ "not": null,
+ "listeler": [
+  "https://www.sym-global.com/"
+ ],
+ "toplama": "2026-12-10",
+ "durum": "tamam",
+ "engel": [],
+ "modeller": [
+  {
+   "anahtar": "https://www.sym-global.com/jepardo",
+   "ad": "JEPARDO",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 249,
+   "sayfa": "https://www.sym-global.com/jepardo",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~257/COLOR/L45_800X700.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/d5a8bdfc9f32f650c95074dc581d8118f69bfbe4.webp",
+     "indirildi": true
+    },
+    {
+     "renk": "Siyah",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~257/COLOR/BK-532U_jepardo800x700.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/0513e6d46ee35165902bcb184cf5c4f5c2d52f18.webp",
+     "indirildi": true
+    },
+    {
+     "renk": "Siyah",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~257/COLOR/BK-532U.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/fcc4d3913d0ff0738f3456a80b63a78216aa2ae6.webp",
+     "indirildi": true
+    },
+    {
+     "renk": "Siyah",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~257/COLOR/BK-2593U.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/b8d3a10f3bbc2e5f8a1888c1ee944ec1a50bc817.webp",
+     "indirildi": true
+    },
+    {
+     "renk": "Beyaz",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~257/COLOR/WH-006U.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/1b1d0c6d8a816f0b8979a1f882b8f5c5bab37eec.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.sym-global.com/ttlbt",
+   "ad": "TTLBT 508",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 508,
+   "sayfa": "https://www.sym-global.com/ttlbt",
+   "gorseller": [
+    {
+     "renk": "Beyaz",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~176/color/WH.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/ed22274ee7386f8479d2862b5d9010851a1b3039.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~176/color/cl_WH.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/f6f7be1f22b80035bdf71c9a526f629c65c94d20.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~176/color/cl_BU.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/d6b7d98231b2444cefd0478c935bfa0ac8a2e604.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~176/color/cl_BK.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/2069ddf1ec6e87f973c8acd6f53f9f71e5818e78.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.sym-global.com/cruisym-400",
+   "ad": "CRUiSYM 400",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 400,
+   "sayfa": "https://www.sym-global.com/cruisym-400",
+   "gorseller": [
+    {
+     "renk": "Siyah",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~181/color/CRUISYM_BK-2593U.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/fe06587d0d5e0a7825507d43213a56bc9727ec92.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~181/color/cl_BK2593.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/fceffe767bdb89a6559fb464663180bf7a71b665.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~181/color/cl_GNR.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/d5de3ca6946e1296991eb0ed13287a6c96beeca2.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.sym-global.com/cruisym",
+   "ad": "CRUiSYM",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 125,
+   "sayfa": "https://www.sym-global.com/cruisym",
+   "gorseller": [
+    {
+     "renk": "Beyaz",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~180/color/WH.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/fbd02affb4fc61cb41d7153ea05e6f582e5ae77a.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~180/color/S-403S.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/f962bb6942d264aaf9fc6e53123f20de1c36f30e.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~180/color/cl_SV.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/2032a5803929a027f940052a0ff24684b34c3b69.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~180/color/cl_BK.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/406baa500da9fee2821dee56cd01ca8d51052165.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~180/color/cl_WH.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/1eef93aa68a70d39627bb9eabd293d8ebd5bdd95.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~180/color/cl_BU.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/d40d581995795a63b23b1752eb41e099e12677f0.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~180/color/cl_GY.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/72915fa63595ad296bdeedbb290983d0a957dada.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~180/color/S.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/1c008e1becb97bc2ec007ef8de7ed2478dd593df.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~180/color/cl_S.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/e694732168f4480367a2618c76b336669b6e517b.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~180/color/cl_GNR.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/7ef5ca84bb6fe52ea806c7ee677cc1f2d03d22ab.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.sym-global.com/jet14evo",
+   "ad": "JET 14 EVO",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 125,
+   "sayfa": "https://www.sym-global.com/jet14evo",
+   "gorseller": [
+    {
+     "renk": "Siyah",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~184/color/BK-007U.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/30e1cd5c52143963274541a67cc7acaaac333a25.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~184/color/cl_BK.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/3bb8262d3cdcf89fea5fffa17472e10b53334a27.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~184/color/cl_BK2593.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/f05ef447d99672aa4d12f8230dab00a096d0b7fc.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~184/color/cl_GY430.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/4432230795a8af8dcc149603c18985c16b9af8aa.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~184/color/cl_GY7547.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/f68fdee308f2aed180c1e4e7eb01ade9221e847e.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~184/color/cl_WH.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/b7037e751c7adcbdf6a51d7591aa12bc5e27b50c.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.sym-global.com/jetx",
+   "ad": "JET X 125",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 125,
+   "sayfa": "https://www.sym-global.com/jetx",
+   "gorseller": [
+    {
+     "renk": "Kırmızı",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~182/color/R-010ca.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/c8213cbc88c84600c04314b624344c69200995c6.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~182/color/cl_R.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/f765f40b9b93ee63d0ad5988a938ac639e07d388.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~182/color/cl_GY.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/03337b0ec99094408e7b79c324379d5164f6f95f.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~182/color/cl_BK.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/03fbca78a35b03ac30cb82a599c0848df76cc1c1.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~182/color/cl_WH.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/542707771973432dde19a0f52f776fc3c83b6b71.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.sym-global.com/maxsymtl-508",
+   "ad": "MAXSYM TL 508",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 508,
+   "sayfa": "https://www.sym-global.com/maxsymtl-508",
+   "gorseller": [
+    {
+     "renk": "Mavi",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~177/color/BUP.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/4f153324b211cce8a4efca29c3ee9cc9f0231151.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~177/color/cl_BUP.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/f83b26d2e381fe334a59b0240b1428b632816c06.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~177/color/cl_BK.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/c3e14f4a87be0e7963824f81f3de5f0eeec4c169.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~177/color/cl_GY.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/7d172dbb53a80dde637044512f4e1d1fa87f6bfe.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~177/color/cl_WH.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/736469b9d415d941c4a00e047cc4554450e0ba8d.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.sym-global.com/joyride-s",
+   "ad": "JOYRIDE S",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 124,
+   "sayfa": "https://www.sym-global.com/joyride-s",
+   "gorseller": [
+    {
+     "renk": "Mavi",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~185/color/BU-653U.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/8ecdada382372cd55b0ca9d7ae574873d2f294e0.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~185/color/cl_BU.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/730e153dd07910105e0f48b98b4f5eff82cd4df4.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~185/color/cl_GY.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/c53a82b66651d5cb88de84aa2eb6604682cd9542.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~185/color/cl_WH.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/d47649272e00cbcd828742e8462540dc23c6a7a5.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~185/color/cl_BK-001UL.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/d52d7418464f79bc55a27d1f0a0e54608c4fc54d.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~185/color/cl_BK.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/ec5318468783a3a8236a5bda8d588021b26a0bf3.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.sym-global.com/adxtg-400",
+   "ad": "ADXTG 400",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 399,
+   "sayfa": "https://www.sym-global.com/adxtg-400",
+   "gorseller": [
+    {
+     "renk": "Gri",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~135/product~174/color/gy009c.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/f3a7e0121b52ff4e67a3e0a9ea02ace9dba0a14b.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~135/product~174/color/cl_BK.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/df43329fcef290646b5d077c834575571b54a7d3.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~135/product~174/color/cl_wh.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/bd2832a3622b8272a3d1219415a6ca9189453d1b.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~135/product~174/color/cl_gy.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/63f69b90fb4322c049f9c91b5542ef628421cb60.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.sym-global.com/adx-300",
+   "ad": "ADX 300",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 249,
+   "sayfa": "https://www.sym-global.com/adx-300",
+   "gorseller": [
+    {
+     "renk": "Siyah",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~135/product~199/color/BK.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/29f6e03886ee88f758f6655c6f9503f1cbcd9959.webp",
+     "indirildi": true
+    },
+    {
+     "renk": "Mavi",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~135/product~199/color/BU.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/29ed66da2971ea5b0615e293e1df14a4c579b721.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~135/product~199/color/cl_BU.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/a78fdac480acaf35271533814fe59ee0aaffb3c5.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~135/product~199/color/cl_BK.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/f9be75a331b8f965fb46f2eaedb2b846dd216e7b.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~135/product~199/color/cl_BKS.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/9c380500917b92f951e0bd7937e61bff66b8acd4.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~135/product~199/color/cl_GY.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/474c84a04473a516ff0d45e83b7dfd6064b56f6b.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~135/product~199/color/cl_WH.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/57ccb8347544133e5ac3568167836989af81b43f.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.sym-global.com/adx-125",
+   "ad": "ADX 125/200",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 125,
+   "sayfa": "https://www.sym-global.com/adx-125",
+   "gorseller": [
+    {
+     "renk": "Gri",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~135/product~198/color/GY.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/84ed5f1940aa872ec1704ea33a3de0fa86e037f3.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~135/product~198/color/cl_WH.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/98c451c7a9f1bcdb24c907702ebae8676067dc49.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.sym-global.com/symnh-r",
+   "ad": "SYMNH R",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 125,
+   "sayfa": "https://www.sym-global.com/symnh-r",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~135/product~173/COLORS/L45_800x700.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/a553fbdff8afc4567aeff94ce3db7a3cbfe36164.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~135/product~173/COLORS/SYMNHR.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/b61d265db4e1ccae21d256b3428aeeab1d2dc6b0.webp",
+     "indirildi": true
+    },
+    {
+     "renk": "Siyah",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~135/product~173/COLORS/BK-532U.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/b3b42e292af582495d3b8c8fafbe06ed721925eb.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~135/product~173/COLORS/GN546U_NHR.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/69003824b86ab0a51f34f349581a993403649e61.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.sym-global.com/symnh-x-125",
+   "ad": "SYMNH X 125",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 125,
+   "sayfa": "https://www.sym-global.com/symnh-x-125",
+   "gorseller": [
+    {
+     "renk": "Mavi",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~135/product~210/color/BUP.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/3f2464fc08e91db61921a842efeb0f984d42d6aa.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~135/product~210/color/cl_BUP.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/b3fae10f29955ee830555f21862cdddcd3263c52.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~135/product~210/color/cl_S.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/8651b11bad17d94047d74af12048d87b31fe2212.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~135/product~210/color/cl_GY.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/ae7421fab7de0a5d21726dfc84000011242576b2.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.sym-global.com/vf-185",
+   "ad": "VF 185",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 183,
+   "sayfa": "https://www.sym-global.com/vf-185",
+   "gorseller": [
+    {
+     "renk": "Sarı",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~135/product~209/color/Y.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/69257a90952d5848a0c857309072d8199559679b.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~135/product~209/color/cl_Y.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/2dad4f85de57fc2a315fa0e47effdd392ce30682.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~135/product~209/color/cl_BU.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/5f2e47e576f7ddd8fa9d78f4f10525c11a1739a4.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~135/product~209/color/cl_WH.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/1a14823f353e8bf36cb524bb75bb4106331ca90f.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.sym-global.com/vf-125",
+   "ad": "VF 125",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": null,
+   "sayfa": "https://www.sym-global.com/vf-125",
+   "gorseller": [
+    {
+     "renk": "Siyah",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~135/product~208/color/BK.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/055b02a2d1853bb126f50921157a2568edc15b23.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~135/product~208/color/cl_BK.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/6ebb441629f836813812fc1c126cae019772b246.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~135/product~208/color/cl_BU.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/189bd97ebcccd22674e420f80af094aa74b3bfcc.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~135/product~208/color/cl_R.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/9d36fbf12b4141e8fe61c8f67ef9d0068b93a49d.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~135/product~208/color/cl_WH.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/80c4937a6b77bc0a975779041a405a26fa401366.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.sym-global.com/joyride",
+   "ad": "JOYRIDE 300",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 278,
+   "sayfa": "https://www.sym-global.com/joyride",
+   "gorseller": [
+    {
+     "renk": "Siyah",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~165/product~196/color/BK.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/17676101d6896fdc88713c4e5968500002c6c508.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~165/product~196/color/cl_BK.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/560dfbdd9e2496de6491cf858f3c18744d4abab1.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~165/product~196/color/cl_GNR.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/e1d1207cc3e80951fc52685d553f8634ba7e3ad2.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~165/product~196/color/cl_WH.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/c38546b5c8599835f8a1216f925727f05f95b6df.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.sym-global.com/symphony-st",
+   "ad": "SYMPHONY ST",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 49,
+   "sayfa": "https://www.sym-global.com/symphony-st",
+   "gorseller": [
+    {
+     "renk": "Gri",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~165/product~255/COLORS/gy-7547ul.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/fe7f3becd7c479a9c4d6acbaa09b00677b726264.webp",
+     "indirildi": true
+    },
+    {
+     "renk": "Gri",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~165/product~255/COLORS/gy010U_redseat.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/1791e2f383cf50e51c17c4ce7256caf5177a8c36.webp",
+     "indirildi": true
+    },
+    {
+     "renk": "Gri",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~165/product~255/COLORS/GY-010U.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/4378650fc98bf2d31a6304c8f0dc265bf1935e1e.webp",
+     "indirildi": true
+    },
+    {
+     "renk": "Gri",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~165/product~255/COLORS/SR_GY-7547UL.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/51c435ebd200e1d97fa666689beed216ce0af99e.webp",
+     "indirildi": true
+    },
+    {
+     "renk": "Siyah",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~165/product~255/COLORS/BK-7C.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/ca862165fb96b5ad6bc2c41634e9519d308d3dad.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~165/product~255/COLORS/cl_GY430.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/b8800f51c78893c2f03ce0c674e51e52820f77a6.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.sym-global.com/symphony-sr",
+   "ad": "SYMPHONY SR",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 125,
+   "sayfa": "https://www.sym-global.com/symphony-sr",
+   "gorseller": [
+    {
+     "renk": "Gri",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~165/product~252/COLORS/GY-7547UL.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/df31d76f19d0378b5d8fb72bc594202f15558f82.webp",
+     "indirildi": true
+    },
+    {
+     "renk": "Gri",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~165/product~252/COLORS/SR_GY-7547UL.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/ddf8f67702c5ed6443cd622ae3d66c129624a8d1.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~165/product~252/COLORS/cl_S.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/3157461f4f6ca21b893216df7666910ea5689d64.webp",
+     "indirildi": true
+    },
+    {
+     "renk": "Gri",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~165/product~252/COLORS/GY-010U.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/ac7ad70ab1f89ecf831adc690c94b67699a16f00.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~165/product~252/COLORS/cl_WH.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/acde6a7dcd1220bd626874fd1abfc4c900b20144.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.sym-global.com/symphony",
+   "ad": "SYMPHONY",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 49,
+   "sayfa": "https://www.sym-global.com/symphony",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~165/product~197/color/GNR.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/cbf5b280459fe4c03b886b13b7131e549a8ddd87.webp",
+     "indirildi": true
+    },
+    {
+     "renk": "Beyaz",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~165/product~197/color/WH.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/a8e5e0eefb3c88065590405e61c432a672e5cad6.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~165/product~197/color/cl_WH.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/b4e67e6eed409fbe13d058ea66ddd5aa53099ab5.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~165/product~197/color/cl_BK.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/e342f53145275200385201984c0c02c34418cc5f.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~165/product~197/color/cl_BKS.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/5ec66b5d9ba664df5ac627d51266594fffd9b86a.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~165/product~197/color/cl_BUP.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/f5513c8e82a419396af65fed064a4ad125f9c619.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~165/product~197/color/cl_GY.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/e125cda0d53dfd8269a7993cda7495b98a98423b.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~165/product~197/color/cl_GNR.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/91e0719be4364d260093a21681bdce38f3b4d293.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.sym-global.com/bwt",
+   "ad": "BWT",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 125,
+   "sayfa": "https://www.sym-global.com/bwt",
+   "gorseller": [
+    {
+     "renk": "Yeşil",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~165/product~195/color/GN.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/b018a909d17c9b58e128986b4c780765aad208cf.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~165/product~195/color/cl_GN.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/f768cb4ff0c289cd3bc05c23d5a55e06546205a4.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~165/product~195/color/cl_GY.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/874fa28a23eb18074a70e4e5552314e88e925291.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~165/product~195/color/cl_BK.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/7ebd9522227848562d0a307bb278f0cab6fb2ce0.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~165/product~195/color/cl_WH.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/d301dfb9f168bd877559ca0ee84161695cf5fc49.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.sym-global.com/mmbcu",
+   "ad": "MMBCU",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 125,
+   "sayfa": "https://www.sym-global.com/mmbcu",
+   "gorseller": [
+    {
+     "renk": "Yeşil",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~164/product~189/color/GN-S443U.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/6cf12421bcba49dc0e73474063973c45e435d1bd.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~164/product~189/color/cl_S.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/517ac23233de390778665bea744133b89b89b0c5.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~164/product~189/color/cl_WH.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/d94e3ce8b0922ebf6006eb2213289c5d3e1a8a51.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~164/product~189/color/cl_GY.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/ff390193fd56e92d8c5007ba787a394d3f8fcd1d.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~164/product~189/color/cl_BK.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/1120d75a10f2d24445ec55272a1b9bf867b0c692.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.sym-global.com/echs",
+   "ad": "ECHS",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 125,
+   "sayfa": "https://www.sym-global.com/echs",
+   "gorseller": [
+    {
+     "renk": "Siyah",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~164/product~186/color/BK_2593U.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/913bdce7a43e593cbe06cbd7f4d3f78185176b2e.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~164/product~186/color/cl_BK_2593U.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/e306f84a965ab6c2c75062464fbae0783746ce3a.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~164/product~186/color/cl_GN.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/fa0138cdd17e0e7008eab4a2b55973438f9e8dd2.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~164/product~186/color/cl_BU.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/e548ebb3a6872fa9f81336ab088db2b9adf61ccb.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~164/product~186/color/cl_BK.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/423d9385e10fc5ec563e8f507af30a22df25f425.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~164/product~186/color/cl_WH.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/b8390684f2b9ae20c7f124776a56be8b80ca008f.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.sym-global.com/4micaep",
+   "ad": "4MICAEP",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 125,
+   "sayfa": "https://www.sym-global.com/4micaep",
+   "gorseller": [
+    {
+     "renk": "Beyaz",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~164/product~187/color/WH.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/fd782dfd0e38c6cf8a4c679283fdbdcf16cfad24.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~164/product~187/color/cl_WH.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/d3260fcaeb6fcdaabc31a1900fe385f37c7ece9f.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~164/product~187/color/cl_BK.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/326ff341d8d01f865992f90116f312daad78f955.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~164/product~187/color/cl_GN_OR.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/2ad96eeaca14edfb752b526b14b8927db227e4c9.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.sym-global.com/jet4rx",
+   "ad": "JET 4 RX",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 49,
+   "sayfa": "https://www.sym-global.com/jet4rx",
+   "gorseller": [
+    {
+     "renk": "Kırmızı",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~164/product~188/color/R.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/db719d01e1020496b98c622f5f563c051c16c745.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~164/product~188/color/cl_BU_DK.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/42a7105b910d216af64d7d8dc0a52bce802fb9d3.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~164/product~188/color/cl_GY_M.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/bcf80701ee20f03634942576ce400cd4b6312c5d.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~164/product~188/color/cl_R.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/cf05cb0d0906b2f4084619080133a986f4922ba7.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~164/product~188/color/cl_BU.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/79e7ee9cbb3f5a2cf2e21e22d0aaa23cf06986bf.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~164/product~188/color/cl_BK.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/9d6416b8a5e7c84bb2dbefda988d7b7102367e7e.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~164/product~188/color/cl_GY.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/81ddad8b81e560342a92395de08a3581fc7bcfe3.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~164/product~188/color/cl_WH.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/5550f4ca91c403b5b1d1f2ce445682d2a7f793c5.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.sym-global.com/orbitiii",
+   "ad": "ORBIT III",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 49,
+   "sayfa": "https://www.sym-global.com/orbitiii",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~164/product~190/color/PGN-5477S.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/6595ef37e187e48f201d680730c204d1ccca8612.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~164/product~190/color/cl_PGN.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/a38afa35edc8fb3083d6d3595d79243885d762f0.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~164/product~190/color/cl_BU.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/83fb6f590ec6d8d7608428b4f47aa2dc28b3fd86.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~164/product~190/color/cl_GY.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/72e609699f97dd3d438bac1af333a7dcac1f2316.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~164/product~190/color/cl_BK.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/74b43b55cc756dc1a73bf0eb38b3324ee2c54473.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~164/product~190/color/cl_WH_GY.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/00f17d299554787c6d754dc8e6876f355736262a.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~164/product~190/color/cl_WH.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/3350a7eb21d1c0c376dafd0874dc5029f8f60d1e.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.sym-global.com/fiddle125",
+   "ad": "FIDDLE 125",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 125,
+   "sayfa": "https://www.sym-global.com/fiddle125",
+   "gorseller": [
+    {
+     "renk": "Yeşil",
+     "url": "https://www.sym-global.com/storage/architecture/product~201/product~202/product~207/product~191/color/GN-553U.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/e5b65e9c7237bb7ea93e46932559838a5be1c638.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.sym-global.com/fugue",
+   "ad": "FUGUE",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 125,
+   "sayfa": "https://www.sym-global.com/fugue",
+   "gorseller": [
+    {
+     "renk": "Gri",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~267/product~194/color/GY.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/a7f30ef7ea534b2446a33535b2a9322e1336efe1.webp",
+     "indirildi": true
+    },
+    {
+     "renk": "Siyah",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~267/product~194/color/BK.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/11eed60826a0666bcaaca95e51949bfa4fb420dc.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~267/product~194/color/cl_BK.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/56b7afb640baca7a3c5d549a71bbbde5487673f5.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~267/product~194/color/cl_GY.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/e7069e9afdf334211002e3d2a76d2cdefc0e4796.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~267/product~194/color/cl_WH.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/3adf9b62995767c6b8d66bdbc298165745513fb7.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.sym-global.com/clbcu",
+   "ad": "CLBCU",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 49,
+   "sayfa": "https://www.sym-global.com/clbcu",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~267/product~225/COLORS/4.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/bf56ed12262ae0329c7730b8eb4cc26f54ba6586.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~267/product~225/COLORS/S-5285P.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/a8bc6ec280d388c18dedca1138b12495cb91c454.webp",
+     "indirildi": true
+    },
+    {
+     "renk": "Mavi",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~267/product~225/COLORS/bu-539pu.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/9edc8f713b171299a4a6a61360dbb83c513fb57a.webp",
+     "indirildi": true
+    },
+    {
+     "renk": "Gri",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~267/product~225/COLORS/GY-380U.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/f49e842b90e16930ffab5f27e164511af3942ce1.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~267/product~225/COLORS/cl_WH.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/71ed1dcd405ca176976feb30edbc8ada5c2c9b82.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.sym-global.com/fiddle-50",
+   "ad": "FIDDLE 50",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 49,
+   "sayfa": "https://www.sym-global.com/fiddle-50",
+   "gorseller": [
+    {
+     "renk": "Yeşil",
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~267/product~192/color/GN.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/238ad1312461dcabf1a978bb78f416bbfe1f05b2.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~267/product~192/color/cl_GN.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/584b7c0290a92d46cd0e7996cd53622646796375.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~267/product~192/color/cl_BU_GY.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/454674f3f2efdab703ba9ee9f071a13059326c4e.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~267/product~192/color/cl_BK.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/8e8b126400e78f8bd952943509a8045214941aee.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~267/product~192/color/cl_GY.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/a05d1ef0f4bd108d44b92ef375225d1d5d1c479a.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~267/product~192/color/cl_BU.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/ce91555e5985b5ad85d1c1315826f9267859dc2f.webp",
+     "indirildi": true
+    },
+    {
+     "renk": null,
+     "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~267/product~192/color/cl_WH.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/7f97922c2282cbbe73b1682980e45cfff03cb716.webp",
+     "indirildi": true
+    }
+   ]
+  }
+ ],
+ "ziyaret": {
+  "https://www.sym-global.com/": "tamam",
+  "https://www.sym-global.com/jepardo": "tamam",
+  "https://www.sym-global.com/ttlbt": "tamam",
+  "https://www.sym-global.com/cruisym-400": "tamam",
+  "https://www.sym-global.com/cruisym": "tamam",
+  "https://www.sym-global.com/jet14evo": "tamam",
+  "https://www.sym-global.com/jetx": "tamam",
+  "https://www.sym-global.com/maxsymtl-508": "tamam",
+  "https://www.sym-global.com/joyride-s": "tamam",
+  "https://www.sym-global.com/adxtg-400": "tamam",
+  "https://www.sym-global.com/adx-300": "tamam",
+  "https://www.sym-global.com/adx-125": "tamam",
+  "https://www.sym-global.com/symnh-r": "tamam",
+  "https://www.sym-global.com/symnh-x-125": "tamam",
+  "https://www.sym-global.com/vf-185": "tamam",
+  "https://www.sym-global.com/vf-125": "tamam",
+  "https://www.sym-global.com/joyride": "tamam",
+  "https://www.sym-global.com/symphony-st": "tamam",
+  "https://www.sym-global.com/symphony-sr": "tamam",
+  "https://www.sym-global.com/symphony": "tamam",
+  "https://www.sym-global.com/bwt": "tamam",
+  "https://www.sym-global.com/mmbcu": "tamam",
+  "https://www.sym-global.com/echs": "tamam",
+  "https://www.sym-global.com/4micaep": "tamam",
+  "https://www.sym-global.com/jet4rx": "tamam",
+  "https://www.sym-global.com/orbitiii": "tamam",
+  "https://www.sym-global.com/fiddle125": "tamam",
+  "https://www.sym-global.com/fugue": "tamam",
+  "https://www.sym-global.com/clbcu": "tamam",
+  "https://www.sym-global.com/fiddle-50": "tamam"
+ }
+}

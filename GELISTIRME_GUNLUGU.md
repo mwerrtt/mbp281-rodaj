@@ -431,3 +431,24 @@ Kullanıcı Apache'yi başlattıktan sonra (`xampp startapache`) proje `araclar/
 ### Yapılmayanlar
 - Lighthouse yeniden ölçülmedi; README'deki Lighthouse satırları önceki sürüme aittir.
 - 55 modelde fotoğraf yok: Husqvarna, CFMoto, Indian, Bajaj, Vespa ve GasGas modellerinin hepsi, diğer markaların bazı modelleri. Bu modellerde garaj, "Fotoğraf ekle" yönlendirmesiyle boş durumu gösterir.
+
+
+## Üretici fotoğrafları ve garaj vitrini (10–11 Aralık 2026)
+
+Önceki çalışmada toplanan yerel dosyalardan devam edildi. İlk katalogda 433 sürüm vardı. Yerel işlem sonuçları yeniden derlendiğinde CFMoto, Kymco, Mondial, RKS ve SYM kayıtları da listeye girdi. Son üretici kataloğu 18 marka, 436 model ve 548 sürüm içeriyor. Temel katalogla 49 model ortak. Birleşik model sayısı 512.
+
+### Görsel inceleme
+
+- Koyu zeminde jant telleri arasında ve gövdenin altında kalan beyaz alanlar, lastik altındaki açık gölge şeritleri ve kaynaktaki baskılar tespit edildi. 192 kaynak için her iki WebP boyutunda yeniden uygulanabilen düzeltmeler kaydedildi.
+- BMW S 1000 RR’nin üç sürümündeki kalan “R” harfi ve Kawasaki Versys 1100’ün sağ üstündeki etkinlik etiketi kullanıcının seçimiyle aynı fotoğraftan temizlendi. Model üzerindeki yazılar korundu.
+- Mondial 125 Drift L ve X-Treme Maxx 200i’de tekerlek boşlukları, Fuzion 125’te zemindeki gölge işlendi. Fuzion’un beyaz arka çantasındaki silinmiş kısım özgün pikselleriyle geri alındı.
+- 548 büyük görsel ve 548 küçük görsel GD ile açıldı. 1600×1000 ve 800×500 boyut, şeffaf köşe ve görünür içerik kontrolleri geçti. Aynı düzeltme komutu tekrar çalıştırıldığında işlenen dosya sayısı sıfırdı.
+- Özgün kadraj genişliği 19 sürümde 400 pikselin altında kalıyor. Honda Monkey, NX500, X-ADV ve Suzuki Address 125, Avenis 125, Burgman Street 125EX, DR-Z4S, DR-Z4SM, GSX-8R, GSX-8S, GSX-R125, GSX-S125, GSX-S1000, GSX-S1000GT, GSX-S1000GX, Hayabusa, V-Strom 800, V-Strom 800 DE ve V-Strom 1050 DE büyük ekranda yumuşak görünebilir. Kaynak fotoğrafları değiştirilmedi.
+- Yerel inceleme çıktıları `testler/cikti/v4-uretici-karsilastirma.jpg`, `v4-garaj-320.png` ve `v4-garaj-1440.png` dosyalarında. Ham ve işlenmiş üretici görselleri ile bu çıktılar Git dışında tutuluyor.
+
+### Garaj ve doğrulama
+
+- Garajda model değişince önceki sürüm seçenekleri hemen temizleniyor. Açık bir sürüm seçimi bilinen yılı ve rengi forma aktarırken sayfayı yeniden açmak kullanıcının kaydettiği rengi koruyor. Görsel yüklenemezse önizlemede açıklama gösteriliyor.
+- Otomatik seçimde yıl boşken renk eşleşmesinin daha eski bir yılı öne geçirmesi düzeltildi. İşlenmiş fotoğraf adresindeki sürüm bilgisi tarayıcının güncel WebP’yi almasını sağlıyor.
+- Chrome’da 320 px açık tema ve azaltılmış hareket, 1440 px koyu tema ile KTM 390 Duke sürümleri arasında geçiş, kaydetme, yeniden açma ve kontrol merkezinde aynı görselin gösterilmesi denendi. Mobilde üretici önizlemesinin açıklaması görselin altına alındı. İki genişlikte de sayfa yatay taşmadı.
+- PHP 8.5.6 ve XAMPP PHP 8.0.28 ile birim testleri 107/107. Her iki yerleşik sunucuda ve ayrı bir geçici XAMPP Apache kurulumunda HTTP testleri 108/108. Üretici görselsiz temiz kopyada HTTP betiği 108/108 tamamlandı. Bu kopyada sürüm kaydetme senaryosu yerel görsel gerektirdiği için atlanıyor. Testler sentetik verilerle çalıştı. Önceki Lighthouse ölçümleri bu sürüm için yenilenmedi.

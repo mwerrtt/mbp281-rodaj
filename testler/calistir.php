@@ -667,7 +667,11 @@ test('katalog okunur; istenen 25 markanın hepsi listede', function () {
 test('her model kaydı: geçerli ve benzersiz kimlik, bilinen marka, makul yıl/hacim/kategori', function () {
     $markalar = array_column(katalog()['markalar'], 'ad');
     $ham = json_decode((string) file_get_contents(KATALOG_DOSYASI), true);
-    esit(count($ham['modeller']), count(katalog()['modeller']), 'yinelenen kimlik var');
+    $commonsKimlikleri = array_column($ham['modeller'], 'id');
+    esit(count($commonsKimlikleri), count(array_unique($commonsKimlikleri)), 'yinelenen kimlik var');
+    foreach ($commonsKimlikleri as $cid) {
+        dogru(isset(katalog()['modeller'][$cid]), "$cid üretici kataloğuyla birleşince kayboldu");
+    }
     foreach (katalog()['modeller'] as $id => $m) {
         dogru(katalog_kimligi_gecerli_mi($id), "kimlik: $id");
         dogru(in_array($m['marka'], $markalar, true), "$id marka listede yok");
@@ -757,7 +761,7 @@ test('araç formu: bilinmeyen veya bozuk katalog kimliği reddedilir', function 
 test('görsel önceliği: kişisel fotoğraf > katalog fotoğrafı > yok', function () {
     $m = null;
     foreach (katalog()['modeller'] as $aday) {
-        if (katalog_gorseli_var_mi($aday)) {
+        if (katalog_gorseli_var_mi($aday) && katalog_surumleri($aday) === []) {
             $m = $aday;
             break;
         }
@@ -772,10 +776,140 @@ test('görsel önceliği: kişisel fotoğraf > katalog fotoğrafı > yok', funct
     esit('yok', arac_gorseli(arac_bilgisi(['arac' => ['marka' => 'Honda', 'model' => 'Elle']]), false)['tur']);
     esit(null, arac_bilgisi(['arac' => ['katalog_id' => '../../etc']])['katalog_id'], 'bozuk kimlik okunmamalı');
 });
+// -----------------------------------------------------------------------------
+// Üretici kataloğu: model yılı · renk sürümleri
+// -----------------------------------------------------------------------------
+test('üretici kataloğu: kimlikler, yollar ve kaynak adresleri geçerli; sürüm kimlikleri benzersiz', function () {
+    dogru(is_file(URETICI_KATALOG_DOSYASI), 'lib/uretici-katalogu.json yok');
+    $u = json_decode((string) file_get_contents(URETICI_KATALOG_DOSYASI), true);
+    dogru(is_array($u['modeller'] ?? null) && $u['modeller'] !== [], 'model yok');
+    $markalar = array_column(katalog()['markalar'], 'ad');
+    $sid = [];
+    foreach ($u['modeller'] as $m) {
+        dogru(katalog_kimligi_gecerli_mi($m['id']), "kimlik: {$m['id']}");
+        dogru(in_array($m['marka'], $markalar, true), "{$m['id']} marka listede yok: {$m['marka']}");
+        dogru($m['motor_cc'] === null || (is_int($m['motor_cc']) && $m['motor_cc'] >= 49 && $m['motor_cc'] <= 2500), "{$m['id']} motor_cc");
+        foreach ($m['surumler'] as $s) {
+            dogru(surum_kimligi_gecerli_mi($s['id']), "sürüm kimliği: {$s['id']}");
+            dogru(!isset($sid[$s['id']]), "yinelenen sürüm: {$s['id']}");
+            $sid[$s['id']] = true;
+            dogru(preg_match(URETICI_GORSEL_DESENI, $s['gorsel']) === 1, "yol: {$s['gorsel']}");
+            dogru($s['gorsel_kucuk'] === null || preg_match(URETICI_GORSEL_DESENI, $s['gorsel_kucuk']) === 1, "küçük yol: {$s['id']}");
+            dogru(str_starts_with((string) $s['kaynak_gorsel'], 'https://'), "özgün görsel adresi yok: {$s['id']}");
+            dogru($s['kaynak_sayfa'] === null || str_starts_with($s['kaynak_sayfa'], 'https://'), "ürün sayfası: {$s['id']}");
+            dogru($s['yil'] === null || (is_int($s['yil']) && $s['yil'] >= 2015 && $s['yil'] <= (int) date('Y') + 2), "yıl: {$s['id']}");
+            esit(null, $s['nesil'], "{$s['id']} nesil resmî kaynaktan doğrulanmadan doldurulmamalı");
+            // Yol, sürümün yılını taşır: 2027 sürümünün görseli 2027 klasöründedir.
+            dogru(str_contains($s['gorsel'], '/' . ($s['yil'] ?? 'guncel') . '/'), "yıl klasörü uyuşmuyor: {$s['gorsel']}");
+        }
+    }
+});
+
+/** Geçici üretici görseli oluşturur (assets/images/uretici/rodaj-test/...); test sonunda silinir. */
+function test_surum_dosyasi(string $yol): void
+{
+    $tam = dirname(__DIR__) . '/' . $yol;
+    @mkdir(dirname($tam), 0775, true);
+    file_put_contents($tam, 'RIFF....WEBP');
+}
+$testSurumKoku = dirname(__DIR__) . '/assets/images/uretici/rodaj-test';
+test('sürüm seçimi: model yılları karışmaz, renk uyuşanı önce, dosyası olmayan sürüm yok sayılır', function () {
+    $k = 'assets/images/uretici/rodaj-test/deneme';
+    foreach (['2026/siyah', '2027/siyah', '2027/beyaz'] as $p) {
+        test_surum_dosyasi("$k/$p.webp");
+    }
+    $m = ['id' => 'rodaj-test-deneme', 'marka' => 'Test', 'model' => 'Deneme', 'surumler' => [
+        ['id' => 'rt-2027-eksik', 'yil' => 2027, 'renk' => 'Mavi', 'gorsel' => "$k/2027/mavi.webp", 'gorsel_kucuk' => null],
+        ['id' => 'rt-2027-siyah', 'yil' => 2027, 'renk' => 'Siyah', 'gorsel' => "$k/2027/siyah.webp", 'gorsel_kucuk' => null],
+        ['id' => 'rt-2027-beyaz', 'yil' => 2027, 'renk' => 'Beyaz', 'gorsel' => "$k/2027/beyaz.webp", 'gorsel_kucuk' => null],
+        ['id' => 'rt-2026-siyah', 'yil' => 2026, 'renk' => 'Gece Siyahı', 'gorsel' => "$k/2026/siyah.webp", 'gorsel_kucuk' => null],
+    ]];
+    esit(['rt-2027-siyah', 'rt-2027-beyaz', 'rt-2026-siyah'], array_column(katalog_surumleri($m), 'id'), 'dosyası olmayan sürüm listede');
+    $a = static fn (array $x): array => array_merge(['katalog_surum' => null, 'yil' => null, 'renk' => ''], $x);
+    esit('rt-2027-beyaz', arac_surumu($a(['yil' => 2027, 'renk' => 'beyaz']), $m)['surum']['id'], 'aynı yıl ve renk');
+    esit('rt-2027-siyah', arac_surumu($a(['yil' => 2027]), $m)['surum']['id'], 'aynı yıl, renk yok');
+    esit('rt-2026-siyah', arac_surumu($a(['yil' => 2026, 'renk' => 'Beyaz']), $m)['surum']['id'], '2026 için 2027 beyaz seçilmemeli');
+    esit(null, arac_surumu($a(['yil' => 2024]), $m), 'başka yılın görseli gösterilmemeli');
+    esit(2027, arac_surumu($a(['renk' => 'Gece']), $m)['surum']['yil'], 'otomatik seçim eski model yılının rengini almamalı');
+    $enYeni = arac_surumu($a([]), $m);
+    esit(2027, $enYeni['surum']['yil']);
+    esit('en-yeni', $enYeni['eslesme']);
+    esit('secili', arac_surumu($a(['katalog_surum' => 'rt-2026-siyah', 'yil' => 2026]), $m)['eslesme']);
+    esit('rt-2027-siyah', arac_surumu($a(['katalog_surum' => 'rt-2027-eksik', 'yil' => 2027]), $m)['surum']['id'], 'dosyası olmayan seçili sürüm yerine aynı yılın sürümü');
+    esit(null, arac_surumu($a(['yil' => 2027]), ['surumler' => []]));
+    esit('2027 · Siyah', surum_etiketi(katalog_surumleri($m)[0]));
+    esit('2027 model yılı', surum_etiketi(['yil' => 2027, 'renk' => null]));
+    esit('Güncel model', surum_etiketi(['yil' => null, 'renk' => null]));
+});
+test('araç formu: sürüm seçimi yalnızca seçili modelin sürümü olabilir ve model yılıyla çelişemez', function () {
+    $m = null;
+    $s = null;
+    foreach (katalog()['modeller'] as $aday) {
+        foreach ($aday['surumler'] ?? [] as $x) {
+            if (is_int($x['yil']) && is_string($x['renk'])) {
+                [$m, $s] = [$aday, $x];
+                break 2;
+            }
+        }
+    }
+    dogru($m !== null, 'yılı ve rengi bilinen sürüm yok');
+    [$t, $h] = arac_formunu_dogrula(['katalog_id' => $m['id'], 'katalog_surum' => $s['id'], 'yil' => '', 'renk' => '']);
+    esit([], $h);
+    esit($s['id'], $t['katalog_surum']);
+    esit($s['yil'], $t['yil'], 'boş model yılı sürümden doldurulmalı');
+    esit(mb_substr($s['renk'], 0, 30), $t['renk'], 'boş renk sürümden doldurulmalı');
+    [$t] = arac_formunu_dogrula(['katalog_id' => $m['id'], 'katalog_surum' => $s['id'], 'renk' => 'Kendi rengim']);
+    esit('Kendi rengim', $t['renk'], 'kullanıcının rengi korunmalı');
+    [$t, $h] = arac_formunu_dogrula(['katalog_id' => $m['id'], 'katalog_surum' => $s['id'], 'yil' => (string) ($s['yil'] - 1)]);
+    esit(null, $t);
+    dogru(str_contains($h['katalog_surum'] ?? '', 'model yılına ait'), 'yıl çelişkisi reddedilmeli');
+    [$t, $h] = arac_formunu_dogrula(['katalog_id' => '', 'marka' => 'Honda', 'model' => 'X', 'katalog_surum' => $s['id']]);
+    dogru(isset($h['katalog_surum']), 'model seçilmeden sürüm kabul edildi');
+    $baska = null;
+    foreach (katalog()['modeller'] as $aday) {
+        if ($aday['id'] !== $m['id']) {
+            $baska = $aday;
+            break;
+        }
+    }
+    [$t, $h] = arac_formunu_dogrula(['katalog_id' => $baska['id'], 'katalog_surum' => $s['id']]);
+    dogru(isset($h['katalog_surum']), 'başka modelin sürümü kabul edildi');
+    foreach (['../../etc/passwd', 'BUYUK-HARF', str_repeat('a', 161)] as $bozuk) {
+        [$t, $h] = arac_formunu_dogrula(['katalog_id' => $m['id'], 'katalog_surum' => $bozuk]);
+        dogru(isset($h['katalog_surum']), "bozuk sürüm kabul edildi: $bozuk");
+    }
+    [$t, $h] = arac_formunu_dogrula(['katalog_id' => $m['id'], 'katalog_surum' => ['dizi']]);
+    dogru(isset($h['katalog_surum']), 'dizi kabul edildi');
+    [$t, $h] = arac_formunu_dogrula(['katalog_id' => $m['id'], 'katalog_surum' => '']);
+    esit(null, $t['katalog_surum'], 'boş sürüm otomatik seçim demektir');
+    esit(null, arac_bilgisi(['arac' => ['katalog_surum' => '../x']])['katalog_surum'], 'bozuk sürüm okunmamalı');
+    esit($s['id'], arac_bilgisi(['arac' => ['katalog_surum' => $s['id']]])['katalog_surum']);
+});
+test('üretici sürümü olan modelde görsel önceliği: kişisel fotoğraf yine önce gelir', function () {
+    $m = null;
+    foreach (katalog()['modeller'] as $aday) {
+        if (katalog_surumleri($aday) !== []) {
+            $m = $aday;
+            break;
+        }
+    }
+    if ($m === null) {
+        echo "      (yerel üretici görseli yok; temiz kopyada beklenen durum)\n";
+        return;
+    }
+    $arac = arac_bilgisi(['arac' => ['katalog_id' => $m['id'], 'marka' => $m['marka'], 'model' => $m['model'], 'foto' => 'aaaaaaaaaaaaaaaa-bbbbbbbbbbbbbbbb.jpg']]);
+    esit('kisisel', arac_gorseli($arac, true)['tur']);
+    $g = arac_gorseli($arac, false);
+    esit('uretici', $g['tur']);
+    dogru(str_starts_with($g['src'], 'assets/images/uretici/'), 'üretici görsel yolu');
+    dogru(str_contains($g['alt'], surum_etiketi($g['surum'])), 'alt metin sürümü söylemeli');
+});
 test('üretim yılı metni', function () {
     esit('2014 ve sonrası', katalog_yil_araligi(['yil_baslangic' => 2014, 'yil_bitis' => null]));
     esit('2014–2020', katalog_yil_araligi(['yil_baslangic' => 2014, 'yil_bitis' => 2020]));
     esit(null, katalog_yil_araligi(['yil_baslangic' => null, 'yil_bitis' => 2020]));
+    esit('2026–2027 model yılları', katalog_yil_araligi(['yil_baslangic' => null, 'model_yillari' => [2026, 2027]]));
+    esit('2027 model yılı', katalog_yil_araligi(['yil_baslangic' => null, 'model_yillari' => [2027, 2027]]));
 });
 
 // =============================================================================
@@ -787,6 +921,13 @@ foreach (glob($geciciDizin . '/fotograflar/{,.}*', GLOB_BRACE) ?: [] as $dosya) 
     }
 }
 @rmdir($geciciDizin . '/fotograflar');
+// Sürüm testinin geçici görselleri
+foreach (['2026/siyah', '2027/siyah', '2027/beyaz'] as $p) {
+    @unlink("$testSurumKoku/deneme/$p.webp");
+}
+foreach (["$testSurumKoku/deneme/2026", "$testSurumKoku/deneme/2027", "$testSurumKoku/deneme", $testSurumKoku] as $d) {
+    @rmdir($d);
+}
 foreach (glob($geciciDizin . '/{,.}*', GLOB_BRACE) ?: [] as $dosya) {
     if (is_file($dosya)) {
         unlink($dosya);

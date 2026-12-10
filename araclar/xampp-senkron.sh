@@ -26,6 +26,7 @@ rsync -a --delete \
   --exclude '.playwright-mcp/' \
   --exclude 'testler/cikti/' \
   --exclude 'arsiv/' \
+  --exclude '/araclar/katalog/onbellek/' \
   --exclude '/data/fotograflar/' \
   --exclude '.DS_Store' \
   --exclude '/data/*.json' \

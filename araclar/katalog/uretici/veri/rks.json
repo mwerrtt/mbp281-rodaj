@@ -1,0 +1,1063 @@
+{
+ "id": "rks",
+ "marka": "RKS",
+ "site": "https://www.rksmotor.com.tr/",
+ "kosullar": null,
+ "not": null,
+ "listeler": [
+  "https://www.rksmotor.com.tr/"
+ ],
+ "toplama": "2026-12-10",
+ "durum": "tamam",
+ "engel": [],
+ "modeller": [
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/srx50.html",
+   "ad": "SRX50",
+   "yil": null,
+   "kategori": null,
+   "cc": 50,
+   "sayfa": "https://www.rksmotor.com.tr/model/srx50.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/srx50-20261125-143813-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/80cd8c729ab80c4adf09f230468998d4996cc2d6.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/icon-50-st.html",
+   "ad": "ICON 50 ST",
+   "yil": null,
+   "kategori": null,
+   "cc": 50,
+   "sayfa": "https://www.rksmotor.com.tr/model/icon-50-st.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/icon-50-st-20250805-150256-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/cfc5ce34aa0e9b693fd765171e437fa185faaadb.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/lt50pro-plus.html",
+   "ad": "LT50PRO PLUS",
+   "yil": null,
+   "kategori": null,
+   "cc": 50,
+   "sayfa": "https://www.rksmotor.com.tr/model/lt50pro-plus.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/lt50pro-plus-20250520-114008-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/b44ca3d2bc44afedbfd4c04c0dea767455d9a36b.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/rosa-50-pro.html",
+   "ad": "ROSA 50 PRO",
+   "yil": null,
+   "kategori": null,
+   "cc": 50,
+   "sayfa": "https://www.rksmotor.com.tr/model/rosa-50-pro.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/rosa-50-pro-20250610-211455-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/e40f650598246934f25bf0932d7d44f9e2aad6c0.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/parmida-50.html",
+   "ad": "PARMIDA 50",
+   "yil": null,
+   "kategori": null,
+   "cc": 50,
+   "sayfa": "https://www.rksmotor.com.tr/model/parmida-50.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/parmida-50-20250312-095714-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/bb8a19ae9794a7b399220446307e62b4844d030f.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/ltm125.html",
+   "ad": "LTM125",
+   "yil": null,
+   "kategori": null,
+   "cc": 124,
+   "sayfa": "https://www.rksmotor.com.tr/model/ltm125.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/ltm125-20240318-144014-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/2b67f56fbd85129e286881765ea548c04927716e.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/neon125.html",
+   "ad": "NEON125",
+   "yil": null,
+   "kategori": null,
+   "cc": 125,
+   "sayfa": "https://www.rksmotor.com.tr/model/neon125.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/neon125-20240120-115352-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/58f151d1de3f2b386c240560e22fb8d486298c17.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/vps125-pro.html",
+   "ad": "VPS125",
+   "yil": null,
+   "kategori": null,
+   "cc": 124,
+   "sayfa": "https://www.rksmotor.com.tr/model/vps125-pro.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/vps125-pro-20240613-073232-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/6a5a5026a0d465f1a2397b3d68fb9709e99b1f1b.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/des125.html",
+   "ad": "DES125",
+   "yil": null,
+   "kategori": null,
+   "cc": 125,
+   "sayfa": "https://www.rksmotor.com.tr/model/des125.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/des125-20240723-223808-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/1d0935336d5cf172ebcf7e9c0d981f2b2fbe474a.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/vrs125.html",
+   "ad": "VRS125 PRO",
+   "yil": null,
+   "kategori": null,
+   "cc": 125,
+   "sayfa": "https://www.rksmotor.com.tr/model/vrs125.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/vrs125-20240416-095440-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/1afd0e9bebcb0b8d6f374bfa6875f1903b40e439.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/ltr125.html",
+   "ad": "LTR125",
+   "yil": null,
+   "kategori": null,
+   "cc": 125,
+   "sayfa": "https://www.rksmotor.com.tr/model/ltr125.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/ltr125-20240112-075538-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/4491b24e8a155bce1311be5c0f1903138f6368e3.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/spontini-110.html",
+   "ad": "SPONTINI 110",
+   "yil": null,
+   "kategori": null,
+   "cc": 109,
+   "sayfa": "https://www.rksmotor.com.tr/model/spontini-110.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/spontini-110-20240112-074827-2.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/a858213b296b70c8c7eaf8bd7112a332fcd27a6c.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/reale125.html",
+   "ad": "REALE125",
+   "yil": null,
+   "kategori": null,
+   "cc": 125,
+   "sayfa": "https://www.rksmotor.com.tr/model/reale125.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/relae125-20240112-081506-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/c4a8fefb9bd95d381650f72a69a6826ed83a2572.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/reale125x.html",
+   "ad": "REALE125X",
+   "yil": null,
+   "kategori": null,
+   "cc": 125,
+   "sayfa": "https://www.rksmotor.com.tr/model/reale125x.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/reale125x-20240120-121840-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/afc30a7e23bcef93ec8b07f6f9648720bf4d9eea.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/lince125.html",
+   "ad": "LINCE125",
+   "yil": null,
+   "kategori": null,
+   "cc": 125,
+   "sayfa": "https://www.rksmotor.com.tr/model/lince125.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/lince125-20250311-102508-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/f8b71da53c45b71c052425a5724ecd4f1f0a3daf.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/sc150re.html",
+   "ad": "SC150RE",
+   "yil": null,
+   "kategori": null,
+   "cc": 150,
+   "sayfa": "https://www.rksmotor.com.tr/model/sc150re.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/sc150re-20240112-081705-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/b74c447b94f16a85b7d7d465b3fb63d0f7594d51.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/freccia-150.html",
+   "ad": "FRECCIA 150",
+   "yil": null,
+   "kategori": null,
+   "cc": 149,
+   "sayfa": "https://www.rksmotor.com.tr/model/freccia-150.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/freccia-150-20240112-074924-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/799c371480693202dbd458e11bca81dd159285e3.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/vieste-249.html",
+   "ad": "VIESTE 249",
+   "yil": null,
+   "kategori": null,
+   "cc": 244,
+   "sayfa": "https://www.rksmotor.com.tr/model/vieste-249.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/vieste-249-20240112-075044-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/bbcfb78643b8a70a6cce1e0f5b8ee8cd920861b9.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/rz250s.html",
+   "ad": "RZ250S",
+   "yil": null,
+   "kategori": null,
+   "cc": 250,
+   "sayfa": "https://www.rksmotor.com.tr/model/rz250s.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/rz250s-20240219-143843-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/5cc02baff349f01e2ec8e9a94be780b4b3fdd403.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/fort250.html",
+   "ad": "FORT250",
+   "yil": null,
+   "kategori": null,
+   "cc": 250,
+   "sayfa": "https://www.rksmotor.com.tr/model/fort250.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/fort250-20240112-082032-2.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/e6cbfb3090d2a83339545da07f039bf74cb98420.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/blade-250.html",
+   "ad": "BLADE 250",
+   "yil": null,
+   "kategori": null,
+   "cc": 249,
+   "sayfa": "https://www.rksmotor.com.tr/model/blade-250.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/blade-250-20240124-105224-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/c4d891f31473e82b38028d1b9b24dee9a4893094.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/blade-350.html",
+   "ad": "BLADE 350",
+   "yil": null,
+   "kategori": null,
+   "cc": 333,
+   "sayfa": "https://www.rksmotor.com.tr/model/blade-350.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/blade-350-20240124-105429-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/a471515d58d1373becc2a7a38bacc5b5cfab1540.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/precio-250-max.html",
+   "ad": "PRECIO 250 MAX",
+   "yil": null,
+   "kategori": null,
+   "cc": 250,
+   "sayfa": "https://www.rksmotor.com.tr/model/precio-250-max.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/precio-250-20250711-073752-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/132306d2aeedc816950f7d3bb4f893cec6351797.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/gtr50.html",
+   "ad": "GTR50",
+   "yil": null,
+   "kategori": null,
+   "cc": 50,
+   "sayfa": "https://www.rksmotor.com.tr/model/gtr50.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/gtr50-20250728-112923-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/f97fc0e09b11d1b16cea1bdf1c4766a91e4b6565.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/rk125s.html",
+   "ad": "RK125S",
+   "yil": null,
+   "kategori": null,
+   "cc": 124,
+   "sayfa": "https://www.rksmotor.com.tr/model/rk125s.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/rk125s-20240122-084722-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/150184c5be7740a4f4c1757bb50f63383f6fa0bc.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/rk250s.html",
+   "ad": "RK250S",
+   "yil": null,
+   "kategori": null,
+   "cc": 249,
+   "sayfa": "https://www.rksmotor.com.tr/model/rk250s.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/rk250s-20240209-141029-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/b53ec191c289319a54c6247fb0f1a1d6dc679c50.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/srk125s.html",
+   "ad": "SRK125S",
+   "yil": null,
+   "kategori": null,
+   "cc": 125,
+   "sayfa": "https://www.rksmotor.com.tr/model/srk125s.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/srk125s-20240111-143337-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/ca2c2ef3faa255398a2f02cd11e2c5123c8933dc.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/rz125.html",
+   "ad": "RZ125",
+   "yil": null,
+   "kategori": null,
+   "cc": 125,
+   "sayfa": "https://www.rksmotor.com.tr/model/rz125.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/rz125-20240130-082015-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/7aa31028effdb24a58084f9a27a13593cffbbb0b.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/rz150.html",
+   "ad": "RZ150",
+   "yil": null,
+   "kategori": null,
+   "cc": 150,
+   "sayfa": "https://www.rksmotor.com.tr/model/rz150.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/rz150-20240130-082740-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/caafda6fe78140bd244084eb4c21aaec2b4a0948.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/srk250.html",
+   "ad": "SRK250",
+   "yil": null,
+   "kategori": null,
+   "cc": 249,
+   "sayfa": "https://www.rksmotor.com.tr/model/srk250.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/srk250-20240112-061602-3.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/c686c43cefb7fc342311ad36df859a61f88e9beb.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/srk250s.html",
+   "ad": "SRK250S",
+   "yil": null,
+   "kategori": null,
+   "cc": 249,
+   "sayfa": "https://www.rksmotor.com.tr/model/srk250s.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/srk250s-20250311-071842-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/5a4f5c67d737aac8eb827eb41fd4d48f56bda04c.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/a250.html",
+   "ad": "A250",
+   "yil": null,
+   "kategori": null,
+   "cc": 248,
+   "sayfa": "https://www.rksmotor.com.tr/model/a250.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/a250-20240210-073848-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/cd53f80ddf608667ade6a16d62a1836b0eb79f0b.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/m502n.html",
+   "ad": "M502N",
+   "yil": null,
+   "kategori": null,
+   "cc": 486,
+   "sayfa": "https://www.rksmotor.com.tr/model/m502n.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/m502n-20240112-074706-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/b4cbddf600f6d11b9786a766c9e1f3ec9bf5b585.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/srk550.html",
+   "ad": "SRK550",
+   "yil": null,
+   "kategori": null,
+   "cc": 554,
+   "sayfa": "https://www.rksmotor.com.tr/model/srk550.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/srk550-20240129-074130-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/9e2f778dbbd695b773d026fa5e364e6137bd951b.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/srk125r.html",
+   "ad": "SRK125R",
+   "yil": null,
+   "kategori": null,
+   "cc": 125,
+   "sayfa": "https://www.rksmotor.com.tr/model/srk125r.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/srk125r-20240112-071809-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/874c3a53df2e0a3aabd644bdd39dcbb46dafb278.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/srk250rs.html",
+   "ad": "SRK250RS",
+   "yil": null,
+   "kategori": null,
+   "cc": 249,
+   "sayfa": "https://www.rksmotor.com.tr/model/srk250rs.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/srk250rs-20240226-135919-2.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/4061111091e5098f66addc3fbe0d2ec0da8680d8.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/r250.html",
+   "ad": "R250",
+   "yil": null,
+   "kategori": null,
+   "cc": 248,
+   "sayfa": "https://www.rksmotor.com.tr/model/r250.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/r250-20240112-070025-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/7072e287763036180c15cd904300e405053ad227.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/srk250rr.html",
+   "ad": "SRK250RR",
+   "yil": null,
+   "kategori": null,
+   "cc": 249,
+   "sayfa": "https://www.rksmotor.com.tr/model/srk250rr.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/srk250rr-20240112-072049-2.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/2d09d8db40f9ef0f59372a35bc39074946feaed0.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/srk400rr.html",
+   "ad": "SRK400RR",
+   "yil": null,
+   "kategori": null,
+   "cc": 400,
+   "sayfa": "https://www.rksmotor.com.tr/model/srk400rr.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/srk400rr-20240112-072252-2.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/28b59d8d73f2406fdb78be04689318f5eba19e6c.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/srk450ra.html",
+   "ad": "SRK450RA",
+   "yil": null,
+   "kategori": null,
+   "cc": 450,
+   "sayfa": "https://www.rksmotor.com.tr/model/srk450ra.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/srk450ra-20250711-205741-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/240de2467d595948c426d176f78603c2deddefad.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/srk550rs.html",
+   "ad": "SRK550RS",
+   "yil": null,
+   "kategori": null,
+   "cc": 554,
+   "sayfa": "https://www.rksmotor.com.tr/model/srk550rs.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/srk500rs-20240112-072406-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/72c22af67bb980fc6ccc5e247cdce4e8915b5f1d.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/m250.html",
+   "ad": "M250",
+   "yil": null,
+   "kategori": null,
+   "cc": 250,
+   "sayfa": "https://www.rksmotor.com.tr/model/m250.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/m250-20251216-152554-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/9b4070d6d6897f4538f022105b19d65269ccbe8d.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/rz125x.html",
+   "ad": "RZ125X",
+   "yil": null,
+   "kategori": null,
+   "cc": 125,
+   "sayfa": "https://www.rksmotor.com.tr/model/rz125x.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/rz125x-20240130-083808-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/4fb1b6a13acf06ebe879410345828249cba12d17.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/rz150x.html",
+   "ad": "RZ150X",
+   "yil": null,
+   "kategori": null,
+   "cc": 150,
+   "sayfa": "https://www.rksmotor.com.tr/model/rz150x.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/rz150x-20240130-091213-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/3d3aa1db1cdb8e7dbb767bfd24a931f901eb6404.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/svt650x.html",
+   "ad": "SVT650X",
+   "yil": null,
+   "kategori": null,
+   "cc": 645,
+   "sayfa": "https://www.rksmotor.com.tr/model/svt650x.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/svt650x-20240112-065010-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/322d282d04618e1d06f2ffbeeb91c78d6ce69971.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/srt800sx.html",
+   "ad": "SRT800SX",
+   "yil": null,
+   "kategori": null,
+   "cc": 799,
+   "sayfa": "https://www.rksmotor.com.tr/model/srt800sx.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/srt800sx-20240112-065828-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/6934a73d3b586c00a86c5b9abe7fef93c804906d.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/srt900sx.html",
+   "ad": "SRT900SX/SRT902S",
+   "yil": null,
+   "kategori": null,
+   "cc": 904,
+   "sayfa": "https://www.rksmotor.com.tr/model/srt900sx.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/srt900sx-20250627-064645-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/fc15511510a7f0701e56d8bf2482fb6da554a9c2.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/125n.html",
+   "ad": "125N",
+   "yil": null,
+   "kategori": null,
+   "cc": 125,
+   "sayfa": "https://www.rksmotor.com.tr/model/125n.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/125n-20240121-194858-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/1d63773d025d6de789262ad87f6c237767cd0214.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/srv125.html",
+   "ad": "SRV125",
+   "yil": null,
+   "kategori": null,
+   "cc": 125,
+   "sayfa": "https://www.rksmotor.com.tr/model/srv125.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/srv125-20240112-072650-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/35057b26cba18a836e4e2c1c26ed527b1ddc53a3.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/k-light-250.html",
+   "ad": "K-LIGHT 250",
+   "yil": null,
+   "kategori": null,
+   "cc": 249,
+   "sayfa": "https://www.rksmotor.com.tr/model/k-light-250.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/k-light-250-20240102-113716-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/98552b7fa12cbfd6fffcbd467937978beeb8ed25.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/srv250vs.html",
+   "ad": "SRV250VS",
+   "yil": null,
+   "kategori": null,
+   "cc": 249,
+   "sayfa": "https://www.rksmotor.com.tr/model/srv250vs.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/srv250vs-20240112-072842-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/049194e9b6e0040e689c4a95209defc7ce7d60f6.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/srv700.html",
+   "ad": "SRV700",
+   "yil": null,
+   "kategori": null,
+   "cc": 700,
+   "sayfa": "https://www.rksmotor.com.tr/model/srv700.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/srv700-20240112-072942-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/74436863386376ffca0295ca85f7053aa674a195.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/c1002v.html",
+   "ad": "C1002V",
+   "yil": null,
+   "kategori": null,
+   "cc": 997,
+   "sayfa": "https://www.rksmotor.com.tr/model/c1002v.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/c1002v-20240112-073027-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/70f904001a25ae2bb7774f377b05a9f986060e9d.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/rk250x.html",
+   "ad": "RK250X",
+   "yil": null,
+   "kategori": null,
+   "cc": 250,
+   "sayfa": "https://www.rksmotor.com.tr/model/rk250x.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/rk250x-20260723-090955-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/5c2f8d5a7b2e9e55e35112437d3bc5ea1afd1eab.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.rksmotor.com.tr/model/rt250.html",
+   "ad": "RT250",
+   "yil": null,
+   "kategori": null,
+   "cc": 250,
+   "sayfa": "https://www.rksmotor.com.tr/model/rt250.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.rksmotor.com.tr/upload/urunler/rt250-20251216-142511-1.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/2d1bccdbe2346986b3ebcffa5436a2b184fbce79.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  }
+ ],
+ "ziyaret": {
+  "https://www.rksmotor.com.tr/": "tamam",
+  "https://www.rksmotor.com.tr/model/srx50.html": "tamam",
+  "https://www.rksmotor.com.tr/model/icon-50-st.html": "tamam",
+  "https://www.rksmotor.com.tr/model/lt50pro-plus.html": "tamam",
+  "https://www.rksmotor.com.tr/model/rosa-50-pro.html": "tamam",
+  "https://www.rksmotor.com.tr/model/parmida-50.html": "tamam",
+  "https://www.rksmotor.com.tr/model/ltm125.html": "tamam",
+  "https://www.rksmotor.com.tr/model/neon125.html": "tamam",
+  "https://www.rksmotor.com.tr/model/vps125-pro.html": "tamam",
+  "https://www.rksmotor.com.tr/model/des125.html": "tamam",
+  "https://www.rksmotor.com.tr/model/vrs125.html": "tamam",
+  "https://www.rksmotor.com.tr/model/ltr125.html": "tamam",
+  "https://www.rksmotor.com.tr/model/spontini-110.html": "tamam",
+  "https://www.rksmotor.com.tr/model/reale125.html": "tamam",
+  "https://www.rksmotor.com.tr/model/reale125x.html": "tamam",
+  "https://www.rksmotor.com.tr/model/lince125.html": "tamam",
+  "https://www.rksmotor.com.tr/model/sc150re.html": "tamam",
+  "https://www.rksmotor.com.tr/model/freccia-150.html": "tamam",
+  "https://www.rksmotor.com.tr/model/vieste-249.html": "tamam",
+  "https://www.rksmotor.com.tr/model/rz250s.html": "tamam",
+  "https://www.rksmotor.com.tr/model/fort250.html": "tamam",
+  "https://www.rksmotor.com.tr/model/blade-250.html": "tamam",
+  "https://www.rksmotor.com.tr/model/blade-350.html": "tamam",
+  "https://www.rksmotor.com.tr/model/precio-250-max.html": "tamam",
+  "https://www.rksmotor.com.tr/model/gtr50.html": "tamam",
+  "https://www.rksmotor.com.tr/model/rk125s.html": "tamam",
+  "https://www.rksmotor.com.tr/model/rk250s.html": "tamam",
+  "https://www.rksmotor.com.tr/model/srk125s.html": "tamam",
+  "https://www.rksmotor.com.tr/model/rz125.html": "tamam",
+  "https://www.rksmotor.com.tr/model/rz150.html": "tamam",
+  "https://www.rksmotor.com.tr/model/srk250.html": "tamam",
+  "https://www.rksmotor.com.tr/model/srk250s.html": "tamam",
+  "https://www.rksmotor.com.tr/model/a250.html": "tamam",
+  "https://www.rksmotor.com.tr/model/m502n.html": "tamam",
+  "https://www.rksmotor.com.tr/model/srk550.html": "tamam",
+  "https://www.rksmotor.com.tr/model/srk125r.html": "tamam",
+  "https://www.rksmotor.com.tr/model/srk250rs.html": "tamam",
+  "https://www.rksmotor.com.tr/model/r250.html": "tamam",
+  "https://www.rksmotor.com.tr/model/srk250rr.html": "tamam",
+  "https://www.rksmotor.com.tr/model/srk400rr.html": "tamam",
+  "https://www.rksmotor.com.tr/model/srk450ra.html": "tamam",
+  "https://www.rksmotor.com.tr/model/srk550rs.html": "tamam",
+  "https://www.rksmotor.com.tr/model/m250.html": "tamam",
+  "https://www.rksmotor.com.tr/model/rz125x.html": "tamam",
+  "https://www.rksmotor.com.tr/model/rz150x.html": "tamam",
+  "https://www.rksmotor.com.tr/model/svt650x.html": "tamam",
+  "https://www.rksmotor.com.tr/model/srt800sx.html": "tamam",
+  "https://www.rksmotor.com.tr/model/srt900sx.html": "tamam",
+  "https://www.rksmotor.com.tr/model/125n.html": "tamam",
+  "https://www.rksmotor.com.tr/model/srv125.html": "tamam",
+  "https://www.rksmotor.com.tr/model/k-light-250.html": "tamam",
+  "https://www.rksmotor.com.tr/model/srv250vs.html": "tamam",
+  "https://www.rksmotor.com.tr/model/srv700.html": "tamam",
+  "https://www.rksmotor.com.tr/model/c1002v.html": "tamam",
+  "https://www.rksmotor.com.tr/model/rk250x.html": "tamam",
+  "https://www.rksmotor.com.tr/model/rt250.html": "tamam"
+ }
+}

@@ -1,0 +1,667 @@
+{
+ "id": "bmw",
+ "marka": "BMW Motorrad",
+ "site": "https://www.bmw-motorrad.com.tr/tr/home.html",
+ "kosullar": null,
+ "not": null,
+ "listeler": [
+  "https://www.bmw-motorrad.com.tr/tr/models/bmw-motorrad-modelleri.html"
+ ],
+ "toplama": "2026-12-10",
+ "durum": "tamam",
+ "engel": [],
+ "modeller": [
+  {
+   "anahtar": "https://www.bmw-motorrad.com.tr/tr/models/adventure/r1300gs.html",
+   "ad": "R 1300 GS",
+   "yil": 2026,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.bmw-motorrad.com.tr/tr/models/adventure/r1300gs.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/adventure/r1300gs/2026/softconfigurator/nsc-r1300gs-P0NA5-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/f1d2765b83db7099f51c4e57e5dd909f11889bfe.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bmw-motorrad.com.tr/tr/models/adventure/r1300gs-adventure.html",
+   "ad": "R 1300 GS Adventure",
+   "yil": null,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.bmw-motorrad.com.tr/tr/models/adventure/r1300gs-adventure.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/adventure/r1300gs-adventure/softconfigurator/nsc-r1300gs-adventure-P0NA5-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/f23848286986e1500b596e9732f1bde5a490c096.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/adventure/r1300gs-adventure/softconfigurator/nsc-r1300gs-adventure-P0N2L-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/323e9f3cd0ab97978b3f14fa835c394eb19f6f6c.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/adventure/r1300gs-adventure/softconfigurator/nsc-r1300gs-adventure-P0ND2-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/8ce06519442ec0c5163fae0448ff0523fec45b70.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/adventure/r1300gs-adventure/softconfigurator/nsc-r1300gs-adventure-P0N4L-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/ca64e8c9bb438ecb18028e4f9cc49f30190f9564.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bmw-motorrad.com.tr/tr/models/adventure/f900gs.html",
+   "ad": "F 900 GS",
+   "yil": 2026,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.bmw-motorrad.com.tr/tr/models/adventure/f900gs.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/adventure/f900gs-2023/2026-2/softconfigurator/nsc-f900gs-P0N4U-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/80975c46ad62c389b6b28dfd91b61e0c541a5852.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bmw-motorrad.com.tr/tr/models/adventure/f900gs-adventure.html",
+   "ad": "F 900 GS Adventure",
+   "yil": 2026,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.bmw-motorrad.com.tr/tr/models/adventure/f900gs-adventure.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/adventure/f900gs-adventure-2023/softconfigurator/nsc-f900gs-adventure-P0ND2-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/aa0dd7cdc2bf43eaf86794d566d9bf6f322041a8.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/adventure/f900gs-adventure-2023/2026/softconfigurator/nsc-f900gs-adventure-P0N4V-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/11f6b43293813097da772e23e88ac6aed7999b2d.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bmw-motorrad.com.tr/tr/models/adventure/f800gs.html",
+   "ad": "F 800 GS",
+   "yil": 2026,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.bmw-motorrad.com.tr/tr/models/adventure/f800gs.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/adventure/f800gs-2023/softconfigurator/nsc-f800gs-P0NB5-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/d7edf9736bce07280e40567f01f877cf1e6b4b84.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/adventure/f800gs-2023/2026/softconfigurator/nsc-f800gs-P0N3N-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/6c4b49fef6bbc4a863ecf6e2be47ccd0173f8da0.jpg",
+     "indirildi": true,
+     "hata": "apiRequestContext.get: socket hang up (ECONNRESET)\nCall log:\n  - → GET https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/adventure/f800gs-2023/2026/softconfigurator/nsc-f800gs-P0N3N-softconfigurator.jpg\n    - user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36\n    - accept: */*\n    - accept-encoding: gzip,deflate,br\n    - Referer: https://www.bmw-motorrad.com.tr/tr/models/adventure/f800gs.html\n    - cookie: C5tM5s_origin=%7B%22sentAnomalies%22%3A%5B%5D%2C%22from%22%3A%22bmw-motorrad_com_tr%22%2C%22sid%22%3A%2213294488880705868855188151217137353224%22%7D\n",
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/adventure/f800gs-2023/softconfigurator/nsc-f800gs-P0ND2-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/16079a00ae2b310949e5eb6802a6e75de0680bd1.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bmw-motorrad.com.tr/tr/models/adventure/f450gs.html",
+   "ad": "F 450 GS",
+   "yil": null,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.bmw-motorrad.com.tr/tr/models/adventure/f450gs.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/adventure/f450gs/softconfigurator/nsc-f450gs-P0N0Z-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/f48f8d83e73ffff448a095ac671026bd5bb4df1f.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/adventure/f450gs/softconfigurator/nsc-f450gs-exclusive-P0N0Z-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/4f5864969318a4dae66099054efbcbd55d9b0cea.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/adventure/f450gs/softconfigurator/nsc-f450gs-sport-P0NA5-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/4af00520e317a759ca721ffcbd55ddab289936de.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/adventure/f450gs/softconfigurator/nsc-f450gs-gs-trophy-P0N2L-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/244af6f6cb6da023e951f09f4329fcc4228daf16.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bmw-motorrad.com.tr/tr/models/adventure/r12gs.html",
+   "ad": "R 12 GS",
+   "yil": null,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.bmw-motorrad.com.tr/tr/models/adventure/r12gs.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/heritage/r12gs/softconfigurator/nsc-r12gs-P0N4B-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/83b85117dc5bb154677ae69fcc44ad0874793585.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/heritage/r12gs/softconfigurator/nsc-r12gs-P0NB6-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/f2546a3244a620b76a28f8f88fd1f72f5e5eea65.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/heritage/r12gs/softconfigurator/nsc-r12gs-P0N4S-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/3297fe6396351c48d0873e782de086b2edf21bf3.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bmw-motorrad.com.tr/tr/models/sport/m1000rr.html",
+   "ad": "M 1000 RR",
+   "yil": null,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.bmw-motorrad.com.tr/tr/models/sport/m1000rr.html",
+   "gorseller": []
+  },
+  {
+   "anahtar": "https://www.bmw-motorrad.com.tr/tr/models/sport/s1000rr.html",
+   "ad": "S 1000 RR",
+   "yil": 2024,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.bmw-motorrad.com.tr/tr/models/sport/s1000rr.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/sport/s1000rr/2024/softconfigurator/nsc-s1000rr-P0N3H-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/a0021dc8c6f49b66ec2bad50c3d9f3d69f95f64b.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/sport/s1000rr/2024/softconfigurator/nsc-s1000rr-P0N3R-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/dfe7aeb5d57ca8e2c573e3fa6f0449f058de13e4.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/sport/s1000rr/2024/softconfigurator/nsc-s1000rr-P0ND2-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/794bf3907477494a3362b5e58a87b13f6a9dd7a2.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bmw-motorrad.com.tr/tr/models/sport/m1000xr.html",
+   "ad": "M 1000 XR",
+   "yil": 2026,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.bmw-motorrad.com.tr/tr/models/sport/m1000xr.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/m/m1000xr/2026/softconfigurator/nsc-m1000xr-P0N4D-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/875be751dd67eee4b3c7506b6d979e3cd55968ee.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bmw-motorrad.com.tr/tr/models/sport/s1000xr.html",
+   "ad": "S 1000 XR",
+   "yil": 2026,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.bmw-motorrad.com.tr/tr/models/sport/s1000xr.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/sport/s1000xr-2023/2026/softconfigurator/nsc-s1000xr-P0N2U-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/e94409f4085dec2f843743bb92d09749f9a6efeb.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/sport/s1000xr-2023/2026/softconfigurator/nsc-s1000xr-P0N4V-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/9e624a377589110696b34382253bac50d02087ba.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/sport/s1000xr-2023/2026/softconfigurator/nsc-s1000xr-P0N3H-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/e2f43f72a0cd1f2e6f2d8fc935bfeb64135a1dda.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bmw-motorrad.com.tr/tr/models/sport/f900xr.html",
+   "ad": "F 900 XR",
+   "yil": null,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.bmw-motorrad.com.tr/tr/models/sport/f900xr.html",
+   "gorseller": []
+  },
+  {
+   "anahtar": "https://www.bmw-motorrad.com.tr/tr/models/sport/r1300rs.html",
+   "ad": "R 1300 RS",
+   "yil": null,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.bmw-motorrad.com.tr/tr/models/sport/r1300rs.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/sport/r1300rs/softconfigurator/nsc-r1300rs-P0N2L-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/cf30a76ed953b1bbf14acf1a0aa1b1a2ad955527.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bmw-motorrad.com.tr/tr/models/tour/k1600gt.html",
+   "ad": "K 1600 GT",
+   "yil": 2026,
+   "kategori": "touring",
+   "cc": null,
+   "sayfa": "https://www.bmw-motorrad.com.tr/tr/models/tour/k1600gt.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/tour/k1600gt-2021/2026/softconfigurator/nsc-k1600gt-P0N2L-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/747427886b13a46343fd2747fa18588e6df9969e.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/tour/k1600gt-2021/2024/softconfigurator/nsc-k1600gt-P0H0P-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/fa7bce635cb500e840cae14ddc99f8849df44a53.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/tour/k1600gt-2021/2024/softconfigurator/nsc-k1600gt-P0ND2-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/953846e1a375c4f49ba1bf60e2193ee1ab5a2275.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bmw-motorrad.com.tr/tr/models/tour/k1600gtl.html",
+   "ad": "K 1600 GTL",
+   "yil": 2024,
+   "kategori": "touring",
+   "cc": null,
+   "sayfa": "https://www.bmw-motorrad.com.tr/tr/models/tour/k1600gtl.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/tour/k1600gtl-2021/2024/softconfigurator/nsc-k1600gtl-P0ND2-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/015cfd51d92778829d34cf06b657d14923b9c703.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/tour/k1600gtl-2021/2024/softconfigurator/nsc-k1600gtl-P0N3N-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/61885074929d444022c4d8395527b0d0ed8528ad.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/tour/k1600gtl-2021/2024/softconfigurator/nsc-k1600gtl-P0H0P-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/2958fdf5998eb6b8cdf2ef5ebfb3795ca1027752.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bmw-motorrad.com.tr/tr/models/tour/k1600b.html",
+   "ad": "K 1600 B",
+   "yil": 2024,
+   "kategori": "touring",
+   "cc": null,
+   "sayfa": "https://www.bmw-motorrad.com.tr/tr/models/tour/k1600b.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/tour/k1600b-2021/2024/softconfigurator/nsc-k1600b-P0N3G-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/56d2b586f7abff34bade69a892aa016847c21e5c.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/tour/k1600b-2021/2024/softconfigurator/nsc-k1600b-P0ND2-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/2a640771b1f81c223c7fec8d57ff8e2b0005dad1.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/tour/k1600b-2021/2024/softconfigurator/nsc-k1600b-P0N4E-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/3c2ffbbaebe2f6660e4695a87444764daa2454bf.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bmw-motorrad.com.tr/tr/models/tour/k1600-grand-america.html",
+   "ad": "K 1600 Grand America",
+   "yil": 2024,
+   "kategori": "touring",
+   "cc": null,
+   "sayfa": "https://www.bmw-motorrad.com.tr/tr/models/tour/k1600-grand-america.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/tour/k1600-grandamerica-2021/2024/softconfigurator/nsc-k1600ga-P0ND2-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/50459f394d62c162bae607024f911d1107b10ffd.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/tour/k1600-grandamerica-2021/2024/softconfigurator/nsc-k1600ga-P0N3G-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/e7f2a383c1f41790786c4f63f7e2e4c4b4c6846c.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/tour/k1600-grandamerica-2021/2024/softconfigurator/nsc-k1600ga-P0N4E-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/c31cd4948a698e68a3fbb1a71172d62ec39d1c5d.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bmw-motorrad.com.tr/tr/models/tour/r1300rt.html",
+   "ad": "R 1300 RT",
+   "yil": null,
+   "kategori": "touring",
+   "cc": null,
+   "sayfa": "https://www.bmw-motorrad.com.tr/tr/models/tour/r1300rt.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/tour/r1300rt/softconfigurator/nsc-r1300rt-P0N4A-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/3f95af4138084bc65a86f21f60d57ae61eee307c.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/tour/r1300rt/softconfigurator/nsc-r1300rt-P0ND2-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/7fce7313b67eaec2ead22c58c683a40c1a6a3c95.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/tour/r1300rt/softconfigurator/nsc-r1300rt-P0N2L-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/a3b09718d0c0fcbac13f07b09bf35405aeca500f.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/tour/r1300rt/softconfigurator/nsc-r1300rt-P0H0P-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/68e8a6a54d71b9b2ba81a29ab1f57b9adb45ce9d.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bmw-motorrad.com.tr/tr/models/tour/r18-b.html",
+   "ad": "R 18 B",
+   "yil": 2024,
+   "kategori": "touring",
+   "cc": null,
+   "sayfa": "https://www.bmw-motorrad.com.tr/tr/models/tour/r18-b.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/heritage/r18-b/2024/softconfigurator/nsc-r18b-P0ND2-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/1d96f93baa64358425781b77304871c109fa420d.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/heritage/r18-b/2024/softconfigurator/nsc-r18b-Q45EA-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/0701354ad53c187ea520eca54d08c5c69aa51eec.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/heritage/r18-b/2024/softconfigurator/nsc-r18b-P0N3G-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/dfe34970a68c1f98592a35060e9a93a50bc7d5be.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/heritage/r18-b/2024/softconfigurator/nsc-r18b-P0N4R-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/d60f292511ae06f7ec835a29ab14a5fd5e53b233.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/heritage/r18-b/2024/softconfigurator/nsc-r18b-P0N2U-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/d3a5a998506c12a1135704132932e7aaf391b5e2.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bmw-motorrad.com.tr/tr/models/tour/r18-transcontinental.html",
+   "ad": "R 18 Transcontinental",
+   "yil": 2024,
+   "kategori": "touring",
+   "cc": null,
+   "sayfa": "https://www.bmw-motorrad.com.tr/tr/models/tour/r18-transcontinental.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/heritage/r18_transcontinental/2024/softconfigurator/nsc-r18-transcontinental-P0ND2-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/1761be1c520a9bf298fdfdf8197ede74a9130fd9.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/heritage/r18_transcontinental/2024/softconfigurator/nsc-r18-transcontinental-P0N4R-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/48e786bf2166e28f951b30652eaf858b01c60765.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    },
+    {
+     "renk": null,
+     "url": "https://www.bmw-motorrad.com.tr/content/dam/bmwmotorradnsc/common/images/models/heritage/r18_transcontinental/2024/softconfigurator/nsc-r18-transcontinental-P0H0R-softconfigurator.jpg",
+     "aci": "sol",
+     "ham": "araclar/katalog/onbellek/ham/6a1611fb11aa99c41ed65f7fea0065f605753ef1.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bmw-motorrad.com.tr/tr/models/adventure/overview-adventure.html",
+   "ad": "overview Adventure",
+   "yil": null,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.bmw-motorrad.com.tr/tr/models/adventure/overview-adventure.html",
+   "gorseller": []
+  },
+  {
+   "anahtar": "https://www.bmw-motorrad.com.tr/tr/models/sport/overview-sport.html",
+   "ad": "overview Sport",
+   "yil": null,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.bmw-motorrad.com.tr/tr/models/sport/overview-sport.html",
+   "gorseller": []
+  },
+  {
+   "anahtar": "https://www.bmw-motorrad.com.tr/tr/models/tour/overview-tour.html",
+   "ad": "overview Tour",
+   "yil": null,
+   "kategori": "touring",
+   "cc": null,
+   "sayfa": "https://www.bmw-motorrad.com.tr/tr/models/tour/overview-tour.html",
+   "gorseller": []
+  }
+ ],
+ "ziyaret": {
+  "https://www.bmw-motorrad.com.tr/tr/models/bmw-motorrad-modelleri.html": "tamam",
+  "https://www.bmw-motorrad.com.tr/tr/models/adventure/r1300gs.html": "tamam",
+  "https://www.bmw-motorrad.com.tr/tr/models/adventure/r1300gs-adventure.html": "tamam",
+  "https://www.bmw-motorrad.com.tr/tr/models/adventure/f900gs.html": "tamam",
+  "https://www.bmw-motorrad.com.tr/tr/models/adventure/f900gs-adventure.html": "tamam",
+  "https://www.bmw-motorrad.com.tr/tr/models/adventure/f800gs.html": "tamam",
+  "https://www.bmw-motorrad.com.tr/tr/models/adventure/f450gs.html": "tamam",
+  "https://www.bmw-motorrad.com.tr/tr/models/adventure/r12gs.html": "tamam",
+  "https://www.bmw-motorrad.com.tr/tr/models/sport/m1000rr.html": "tamam",
+  "https://www.bmw-motorrad.com.tr/tr/models/sport/s1000rr.html": "tamam",
+  "https://www.bmw-motorrad.com.tr/tr/models/sport/m1000xr.html": "tamam",
+  "https://www.bmw-motorrad.com.tr/tr/models/sport/s1000xr.html": "tamam",
+  "https://www.bmw-motorrad.com.tr/tr/models/sport/f900xr.html": "tamam",
+  "https://www.bmw-motorrad.com.tr/tr/models/sport/r1300rs.html": "tamam",
+  "https://www.bmw-motorrad.com.tr/tr/models/tour/k1600gt.html": "tamam",
+  "https://www.bmw-motorrad.com.tr/tr/models/tour/k1600gtl.html": "tamam",
+  "https://www.bmw-motorrad.com.tr/tr/models/tour/k1600b.html": "tamam",
+  "https://www.bmw-motorrad.com.tr/tr/models/tour/k1600-grand-america.html": "tamam",
+  "https://www.bmw-motorrad.com.tr/tr/models/tour/r1300rt.html": "tamam",
+  "https://www.bmw-motorrad.com.tr/tr/models/tour/r18-b.html": "tamam",
+  "https://www.bmw-motorrad.com.tr/tr/models/tour/r18-transcontinental.html": "tamam",
+  "https://www.bmw-motorrad.com.tr/tr/models/adventure/overview-adventure.html": "tamam",
+  "https://www.bmw-motorrad.com.tr/tr/models/sport/overview-sport.html": "tamam",
+  "https://www.bmw-motorrad.com.tr/tr/models/tour/overview-tour.html": "tamam"
+ }
+}

@@ -1,0 +1,781 @@
+{
+ "id": "husqvarna",
+ "marka": "Husqvarna",
+ "site": "https://www.husqvarna-motorcycles.com/en-int.html",
+ "kosullar": "https://www.husqvarna-motorcycles.com/en-int/legal/imprint.html",
+ "not": null,
+ "listeler": [
+  "https://www.husqvarna-motorcycles.com/en-int/models/naked.html",
+  "https://www.husqvarna-motorcycles.com/en-int/models/travel.html",
+  "https://www.husqvarna-motorcycles.com/en-int/models/supermoto.html",
+  "https://www.husqvarna-motorcycles.com/en-int/models/enduro.html"
+ ],
+ "toplama": "2026-12-10",
+ "durum": "tamam",
+ "engel": [],
+ "modeller": [
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/naked/svartpilen/svartpilen-801-se2027.html",
+   "ad": "Svartpilen 801 SE",
+   "yil": 2027,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/naked/svartpilen/svartpilen-801-se2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_HQV-Naked-Svartpilen-801-SE-MY27-90-right-PMW_%23SALL_%23AEPI_%23V2.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/fce8ae191031bdd2fe00d7c334fd7ffdec18091a.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/naked/svartpilen/svartpilen-401-2026.html",
+   "ad": "Svartpilen 401",
+   "yil": 2026,
+   "kategori": "naked",
+   "cc": 399,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/naked/svartpilen/svartpilen-401-2026.html",
+   "gorseller": [
+    {
+     "renk": "Gri",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_Svartpilen-401-MY24-90-right_%23SALL_%23AEPI_%23V2.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/e3d1f44ddbb338a450e7b81b923cc2e878bc2c82.png",
+     "indirildi": true,
+     "tur": "image/png"
+    },
+    {
+     "renk": "Gri",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_HQV-Naked-Svartpilen-401-MY25-90-right-PMW_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/085e104d3a6780b1d2dd8be829db8f5efc7ee44f.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/naked/svartpilen/svartpilen-250-2025.html",
+   "ad": "Svartpilen 250",
+   "yil": 2025,
+   "kategori": "naked",
+   "cc": 249,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/naked/svartpilen/svartpilen-250-2025.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_Svartpilen-250-MY24-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/5ce15bb508631f89a9dfc90404310d08c3097d14.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/naked/svartpilen/svartpilen-125-2025.html",
+   "ad": "Svartpilen 125",
+   "yil": 2025,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/naked/svartpilen/svartpilen-125-2025.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_HQV-Naked-Svartpilen-125-MY25-90-right-PMW_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/6b8a5e89d5a5188471b288b7aacb1689be7bbbbc.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/naked/vitpilen/vitpilen-801-2026.html",
+   "ad": "Vitpilen 801",
+   "yil": 2026,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/naked/vitpilen/vitpilen-801-2026.html",
+   "gorseller": [
+    {
+     "renk": "Sarı",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_HQV-Naked-Vitpilen801-MY26-90-right-yellow-PMW_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/a9bf6ebda13f740f5f2f1ab7bd8878aa5c3b1165.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/naked/vitpilen/vitpilen-401-2026.html",
+   "ad": "Vitpilen 401",
+   "yil": 2026,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/naked/vitpilen/vitpilen-401-2026.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_HQV-Naked-Vitpilen-401-MY25-90-right-PMW_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/a9143a1783d6e3fad3fe125fdb04acf838a8bca3.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/naked/vitpilen/vitpilen-801-l-2025.html",
+   "ad": "Vitpilen 801 L",
+   "yil": 2025,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/naked/vitpilen/vitpilen-801-l-2025.html",
+   "gorseller": [
+    {
+     "renk": "Sarı",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_husqvarna-naked-vitpilen-801-L-yellow-my25-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/e72fcb83990427d72e88a0aa6d7171e8c52ea62a.png",
+     "indirildi": true,
+     "tur": "image/png"
+    },
+    {
+     "renk": "Gümüş",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_HQV-Naked-Vitpilen-801-L-MY25-90-right-silver-PMW_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/bcc6ac03f5d4a1a8b25e6e0f55d417efd3c62179.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/naked/vitpilen/vitpilen-125-2025.html",
+   "ad": "Vitpilen 125",
+   "yil": 2025,
+   "kategori": "naked",
+   "cc": 125,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/naked/vitpilen/vitpilen-125-2025.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_HQV-Naked-Vitpilen-125-MY25-90-right-PMW_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/ee5004a3a1491dfd92dde3cf467f9d1acfc4bc0a.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/travel/norden-901-2027.html",
+   "ad": "Norden 901",
+   "yil": 2027,
+   "kategori": "adventure",
+   "cc": 889,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/travel/norden-901-2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_hqv-travel-my27-norden-901-90-right-wty_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/77d637c560ec32557a4a7d713ac7208c3634f836.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/travel/701-enduro-2027.html",
+   "ad": "701 Enduro",
+   "yil": 2027,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/travel/701-enduro-2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_HQV-travel-2027-701-enduro-side-view-warranty_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/3c62a140ee575a284994e8857c4b81b3c024101a.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/travel/norden-901-expedition2026.html",
+   "ad": "Norden 901 Expedition",
+   "yil": 2026,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/travel/norden-901-expedition2026.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_Husqvarna-travel-bikes-norden-901-expedition-2025-right-side-view-studio-image_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/882c8c42924811041cda127fa20f4d3a7c553f48.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/supermoto/701-supermoto-2027.html",
+   "ad": "701 Supermoto",
+   "yil": 2027,
+   "kategori": "supermoto",
+   "cc": null,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/supermoto/701-supermoto-2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_HQV-supermoto-2027-701-supermoto-side-view-warranty_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/35a411e49f9a51555ce0a6d6d56b54ea57ee0483.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/supermoto/fs-450-2026.html",
+   "ad": "FS 450",
+   "yil": 2026,
+   "kategori": "supermoto",
+   "cc": null,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/supermoto/fs-450-2026.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_Husqvarna-Supermoto-FS-450-MY26-90-right_%23SALL_%23AEPI_%23V1.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/90928b0eab6c67e53c6b909447463b1adae38ed1.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/2-stroke/te-300-pro-2027.html",
+   "ad": "TE 300 PRO",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 293,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/2-stroke/te-300-pro-2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_Husqvarna-Enduro-TE-300-PRO-MY27-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/58e74ad6a507d0f764fb23892532e1f2b81a0ebc.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/2-stroke/te-300-2027.html",
+   "ad": "TE 300",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 293,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/2-stroke/te-300-2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_Husqvarna-Enduro-TE-300-MY27-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/6e84ff531f94670e3c1f7d2d5f9f5bab26cf5a1e.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/2-stroke/te-250-2027.html",
+   "ad": "TE 250",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": null,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/2-stroke/te-250-2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_Husqvarna-Enduro-TE-250-MY27-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/912b292c8bab2fe8744723809afdd1672a93caf4.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/2-stroke/te-150-2027.html",
+   "ad": "TE 150",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 144,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/2-stroke/te-150-2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_Husqvarna-Enduro-TE-150-US-MY27-90-right_%23SALL_%23AEPI_%23V2.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/0e1c9bf6c6637e7b72dc12427cd00966c034cc89.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/2-stroke/te-125-2027.html",
+   "ad": "TE 125",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": null,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/2-stroke/te-125-2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_Husqvarna-Enduro-TE-125-MY27-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/a7bc7db4f669a57e8f6483bcb3cc77e0a630b808.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/2-stroke/te-300-pro-2025.html",
+   "ad": "TE 300 Pro",
+   "yil": 2025,
+   "kategori": "enduro",
+   "cc": null,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/2-stroke/te-300-pro-2025.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_husqvarna-TE-350-Pro-MY-2025-US-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/9fd06dd65b1af9e2eadcf9be4c96f92e5b7d3878.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/4-stroke/fe-501s-2027.html",
+   "ad": "FE 501s",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": null,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/4-stroke/fe-501s-2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_Husqvarna-Enduro-FE-501s-US-MY27-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/4f2acd5a7b1e3f365e077edefb0f36221d67c2ae.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/4-stroke/fe-501-2027.html",
+   "ad": "FE 501",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": null,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/4-stroke/fe-501-2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_Husqvarna-Enduro-FE-501-MY27-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/d4b78a23906c00efef534a2b8ee5846471ce1784.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/4-stroke/fe-450-2027.html",
+   "ad": "FE 450",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": null,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/4-stroke/fe-450-2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_Husqvarna-Enduro-FE-450-MY27-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/2bf2934952e11598ba044886b11cc3b099424bd2.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/4-stroke/fe-350s-2027.html",
+   "ad": "FE 350s",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 350,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/4-stroke/fe-350s-2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_Husqvarna-Enduro-FE-350s-US-MY27-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/ab5d1c0872e49da60bced20870f6c31378064313.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/4-stroke/fe-350-pro-2027.html",
+   "ad": "FE 350 PRO",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 350,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/4-stroke/fe-350-pro-2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_Husqvarna-Enduro-FE-350-PRO-MY27-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/a53b7c727900faa89a7aa4b5fa2bf9bbaa7b1bf7.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/4-stroke/fe-350-2027.html",
+   "ad": "FE 350",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 350,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/4-stroke/fe-350-2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_Husqvarna-Enduro-FE-350-MY27-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/93324d4765156e6b2fdc2a9378a21179139c1e9a.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/4-stroke/fe-250-2027.html",
+   "ad": "FE 250",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 250,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/4-stroke/fe-250-2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_Husqvarna-Enduro-FE-250-MY27-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/ba112393e0a1db8ec34bc682c144e1a4247320e5.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/cross-country/fx-450-2027.html",
+   "ad": "FX 450",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 450,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/cross-country/fx-450-2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_Husqvarna-CrossCountry-FX-450-MY27-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/2dd8b8f7e07d98b3fcb12ea8f8bd38245b360a0d.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/cross-country/fx-350-2027.html",
+   "ad": "FX 350",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": null,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/cross-country/fx-350-2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_Husqvarna-CrossCountry-FX-350-MY27-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/a8c6274712613d312dad22ede3125205b8d651df.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/cross-country/tx-300-2027.html",
+   "ad": "TX 300",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 293,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/cross-country/tx-300-2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_Husqvarna-CrossCountry-TX-300-MY27-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/8851c59730dbae1ec6944714f6f7389d6b405507.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/heritage/fe-501s-heritage2025.html",
+   "ad": "FE 501s Heritage",
+   "yil": 2025,
+   "kategori": "enduro",
+   "cc": 511,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/heritage/fe-501s-heritage2025.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_husqvarna-FE-501s-Heritage-MY-2025-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/119cbc12157abc3ce06c855a6d294a624b747723.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/heritage/fe-501-heritage-2025.html",
+   "ad": "FE 501 Heritage",
+   "yil": 2025,
+   "kategori": "enduro",
+   "cc": null,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/heritage/fe-501-heritage-2025.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_FE-501-Heritage-My25-90-right_%23SALL_%23AEPI_%23V2.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/8869d968303613cd3d477fd6dcd5dced18d7825c.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/heritage/fe-450-heritage-2025.html",
+   "ad": "FE 450 Heritage",
+   "yil": 2025,
+   "kategori": "enduro",
+   "cc": 450,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/heritage/fe-450-heritage-2025.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_FE-450-Heritage--HQV-2025-90-right_%23SALL_%23AEPI_%23V2.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/5f41652ae87ff1b7e5b32cb0ffdb4070af52cd7a.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/heritage/fe-350s-heritage2025.html",
+   "ad": "FE 350s Heritage",
+   "yil": 2025,
+   "kategori": "enduro",
+   "cc": 350,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/heritage/fe-350s-heritage2025.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_husqvarna-FE-350s-Heritage-MY-2025-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/e3d708e099a3d0aee13fd7ee02a7deeda9b2155b.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/heritage/fe-350-heritage-2025.html",
+   "ad": "FE 350 Heritage",
+   "yil": 2025,
+   "kategori": "enduro",
+   "cc": null,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/heritage/fe-350-heritage-2025.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_FE-350-Heritage-2025-90-right_%23SALL_%23AEPI_%23V3.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/ae12db0e26863483f802a9eddd951c8c686090c0.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/heritage/fe-250-heritage-2025.html",
+   "ad": "FE 250 Heritage",
+   "yil": 2025,
+   "kategori": "enduro",
+   "cc": null,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/heritage/fe-250-heritage-2025.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_FE-250-Heritage-2025-90-right_%23SALL_%23AEPI_%23V3.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/ea99f861eb08f1b73a4b52a251f3b0bb87bdeea3.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/heritage/te-300-heritage-2025.html",
+   "ad": "TE 300 Heritage",
+   "yil": 2025,
+   "kategori": "enduro",
+   "cc": 293,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/heritage/te-300-heritage-2025.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_TE-300-Heritage-MY25-90-right-US_%23SALL_%23AEPI_%23V2.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/9c547e4fa442ec7d7bf2b629d0eef11e554f458f.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/heritage/te-250-heritage-2025.html",
+   "ad": "TE 250 Heritage",
+   "yil": 2025,
+   "kategori": "enduro",
+   "cc": 249,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/heritage/te-250-heritage-2025.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_TE-250-Heritage-2025-90-right_%23SALL_%23AEPI_%23V2.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/61a958bd744eff6bdbc752e45894219cb31062e3.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/heritage/fx-350-heritage-2025.html",
+   "ad": "FX 350 Heritage",
+   "yil": 2025,
+   "kategori": "enduro",
+   "cc": 350,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/heritage/fx-350-heritage-2025.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_husqvarna-FX-350-Heritage-MY-2025-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/f9593bed6e3a5189c55b5e93a9e9fc18530c4981.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/heritage/tx-300-heritage-2025.html",
+   "ad": "TX 300 Heritage",
+   "yil": 2025,
+   "kategori": "enduro",
+   "cc": 293,
+   "sayfa": "https://www.husqvarna-motorcycles.com/en-int/models/enduro/heritage/tx-300-heritage-2025.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_husqvarna-TX-300-Heritage-MY-2025-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/166e1cf11d81b6db7a1f480dc85309dcd68759a4.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  }
+ ],
+ "ziyaret": {
+  "https://www.husqvarna-motorcycles.com/en-int/models/naked.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/travel.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/supermoto.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/enduro.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/naked/svartpilen/svartpilen-801-se2027.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/naked/svartpilen/svartpilen-401-2026.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/naked/svartpilen/svartpilen-250-2025.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/naked/svartpilen/svartpilen-125-2025.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/naked/vitpilen/vitpilen-801-2026.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/naked/vitpilen/vitpilen-401-2026.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/naked/vitpilen/vitpilen-801-l-2025.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/naked/vitpilen/vitpilen-125-2025.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/travel/norden-901-2027.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/travel/701-enduro-2027.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/travel/norden-901-expedition2026.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/supermoto/701-supermoto-2027.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/supermoto/fs-450-2026.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/enduro/2-stroke/te-300-pro-2027.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/enduro/2-stroke/te-300-2027.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/enduro/2-stroke/te-250-2027.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/enduro/2-stroke/te-150-2027.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/enduro/2-stroke/te-125-2027.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/enduro/2-stroke/te-300-pro-2025.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/enduro/4-stroke/fe-501s-2027.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/enduro/4-stroke/fe-501-2027.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/enduro/4-stroke/fe-450-2027.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/enduro/4-stroke/fe-350s-2027.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/enduro/4-stroke/fe-350-pro-2027.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/enduro/4-stroke/fe-350-2027.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/enduro/4-stroke/fe-250-2027.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/enduro/cross-country/fx-450-2027.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/enduro/cross-country/fx-350-2027.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/enduro/cross-country/tx-300-2027.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/enduro/heritage/fe-501s-heritage2025.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/enduro/heritage/fe-501-heritage-2025.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/enduro/heritage/fe-450-heritage-2025.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/enduro/heritage/fe-350s-heritage2025.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/enduro/heritage/fe-350-heritage-2025.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/enduro/heritage/fe-250-heritage-2025.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/enduro/heritage/te-300-heritage-2025.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/enduro/heritage/te-250-heritage-2025.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/enduro/heritage/fx-350-heritage-2025.html": "tamam",
+  "https://www.husqvarna-motorcycles.com/en-int/models/enduro/heritage/tx-300-heritage-2025.html": "tamam"
+ }
+}

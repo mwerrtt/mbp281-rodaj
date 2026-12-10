@@ -534,36 +534,123 @@
         var ccDeger = o.getAttribute('data-cc');
         // Kullanıcı modeli değiştirdiğinde hacim yeni modelin katalog değerini alır;
         // sayfa açılışında ve katalogda hacmi olmayan modellerde kayıtlı değer korunur.
-        if (kullaniciSecti && cc && ccDeger) {
-          cc.value = ccDeger;
+        // Yeni modelin hacmi katalogda yoksa önceki modelin hacmi taşınmaz; alan boşalır.
+        if (kullaniciSecti && cc) {
+          cc.value = ccDeger || '';
         }
         var aralik = yilAraligi(o);
         if (yil) {
           yil.min = o.getAttribute('data-yil-bas') || '1950';
         }
-        if (ipucu) ipucu.textContent = aralik ? 'Üretim: ' + aralik + '. Model yılını girin.' : 'Bu modelin üretim yılları doğrulanamadı.';
+        var resmiYillar = o.getAttribute('data-yil-metni');
+        if (ipucu) ipucu.textContent = aralik ? 'Üretim: ' + aralik + '. Model yılını girin.'
+          : (resmiYillar ? 'Üreticinin sitesinde ' + resmiYillar + ' bulunuyor; önceki yılların üretim aralığı doğrulanamadı.' : 'Bu modelin üretim yılları doğrulanamadı.');
       } else {
         if (yil) yil.min = '1950';
         if (kullaniciSecti && markaGirdi && markaSec.value && markaSec.value !== '__diger') markaGirdi.value = markaSec.value;
         if (kullaniciSecti && markaGirdi && markaSec.value === '__diger' && tumSecenekler.some(function (x) { return x.getAttribute('data-marka') === markaGirdi.value; })) markaGirdi.value = '';
         if (ipucu) ipucu.textContent = 'Marka ve modeli aşağıya yazın.';
       }
+      if (kullaniciSecti) surumleriGetir(katalogda ? o.value : '');
+      if (!onizleme) return;
+      var gorsel = katalogda ? o.getAttribute('data-gorsel') : null;
+      if (gorsel) {
+        onizlemeGoster(gorsel, o.getAttribute('data-marka') + ' ' + o.getAttribute('data-model'),
+          (o.getAttribute('data-uretici') ? '' : 'Fotoğraf: ') + o.getAttribute('data-atif'), !!o.getAttribute('data-uretici'));
+      } else {
+        onizlemeGoster(null, '', katalogda ? 'Bu model için katalog görseli yok; kendi fotoğrafınızı ekleyebilirsiniz.' : 'Katalogda olmayan motosikletler için kendi fotoğrafınızı ekleyebilirsiniz.', false);
+      }
+    }
+
+    // Önizleme görseli yumuşak geçişle değişir: eski görsel solar, yenisi yüklenince belirir.
+    var gecisSayaci = 0;
+    function onizlemeGoster(src, ad, yaziMetni, uretici) {
       if (!onizleme) return;
       var resim = onizleme.querySelector('img');
       var yazi = onizleme.querySelector('figcaption');
-      var gorsel = katalogda ? o.getAttribute('data-gorsel') : null;
-      onizleme.classList.toggle('bos', !gorsel);
-      if (gorsel) {
-        resim.hidden = false;
-        resim.src = gorsel;
-        resim.alt = o.getAttribute('data-marka') + ' ' + o.getAttribute('data-model') + ' (katalog fotoğrafı)';
-        yazi.textContent = 'Fotoğraf: ' + o.getAttribute('data-atif');
-      } else {
+      var bu = ++gecisSayaci;
+      yazi.textContent = yaziMetni;
+      onizleme.classList.toggle('uretici', !!uretici);
+      if (!src) {
+        onizleme.classList.add('bos');
+        onizleme.classList.remove('degisiyor');
         resim.hidden = true;
         resim.removeAttribute('src');
         resim.alt = '';
-        yazi.textContent = katalogda ? 'Bu model için katalog fotoğrafı yok; kendi fotoğrafınızı ekleyebilirsiniz.' : 'Katalogda olmayan motosikletler için kendi fotoğrafınızı ekleyebilirsiniz.';
+        return;
       }
+      if (resim.getAttribute('src') === src && !resim.hidden) {
+        onizleme.classList.remove('degisiyor');
+        return;
+      }
+      onizleme.classList.add('degisiyor');
+      var yeni = new Image();
+      yeni.onerror = function () {
+        if (bu === gecisSayaci) onizlemeGoster(null, '', 'Model görseli yüklenemedi.', false);
+      };
+      yeni.onload = function () {
+        if (bu !== gecisSayaci) return;
+        resim.src = src;
+        resim.alt = ad + (uretici ? ' (üretici görseli)' : ' (katalog fotoğrafı)');
+        resim.hidden = false;
+        onizleme.classList.remove('bos');
+        window.requestAnimationFrame(function () { onizleme.classList.remove('degisiyor'); });
+      };
+      yeni.src = src;
+    }
+
+    // Model yılı · renk sürümleri: model değişince sunucudan alınır (JavaScript kapalıyken
+    // liste kayıtlı model için sunucuda üretilir).
+    var surumSec = form.querySelector('[data-surum-sec]');
+    var surumAlani = form.querySelector('[data-surum-alani]');
+    var yilOnerileri = form.querySelector('[data-yil-onerileri]');
+    var renk = form.elements.renk;
+    var istekSayaci = 0;
+    function surumleriKur(liste) {
+      if (!surumSec) return;
+      var ilk = surumSec.options[0];
+      surumSec.textContent = '';
+      surumSec.appendChild(ilk);
+      liste.forEach(function (s) {
+        var o = document.createElement('option');
+        o.value = s.id;
+        o.textContent = s.etiket;
+        o.setAttribute('data-gorsel', s.gorsel);
+        if (s.yil) o.setAttribute('data-yil', s.yil);
+        if (s.renk) o.setAttribute('data-renk', s.renk);
+        surumSec.appendChild(o);
+      });
+      surumSec.value = '';
+      if (surumAlani) surumAlani.hidden = liste.length === 0;
+      if (yilOnerileri) {
+        yilOnerileri.textContent = '';
+        liste.map(function (s) { return s.yil; }).filter(function (y, i, d) { return y && d.indexOf(y) === i; }).forEach(function (y) {
+          var o = document.createElement('option');
+          o.value = y;
+          yilOnerileri.appendChild(o);
+        });
+      }
+    }
+    function surumleriGetir(id) {
+      var bu = ++istekSayaci;
+      surumleriKur([]);
+      if (!id || !window.fetch) return;
+      fetch('katalog-surum.php?model=' + encodeURIComponent(id), { credentials: 'same-origin', headers: { Accept: 'application/json' } })
+        .then(function (y) { return y.ok ? y.json() : { surumler: [] }; })
+        .then(function (v) { if (bu === istekSayaci) surumleriKur(Array.isArray(v.surumler) ? v.surumler : []); })
+        .catch(function () { if (bu === istekSayaci) surumleriKur([]); });
+    }
+    function surumGoster(secimDegisti) {
+      var o = surumSec.options[surumSec.selectedIndex];
+      var m = modelSec.options[modelSec.selectedIndex];
+      if (!o || !o.value) { modelGuncelle(false); return; }
+      if (secimDegisti && yil && o.getAttribute('data-yil')) yil.value = o.getAttribute('data-yil');
+      if (secimDegisti && renk && o.getAttribute('data-renk')) renk.value = Array.from(o.getAttribute('data-renk')).slice(0, 30).join('');
+      onizlemeGoster(o.getAttribute('data-gorsel'), m ? m.getAttribute('data-marka') + ' ' + m.getAttribute('data-model') : '',
+        o.textContent + '. Görsel: ' + (m ? m.getAttribute('data-marka') : '') + ' resmî sitesi.', true);
+    }
+    if (surumSec) {
+      surumSec.addEventListener('change', function () { surumGoster(true); });
     }
 
     // Başlangıç: kayıtlı model varsa markası seçili gelir; elle girilmiş markayı da seç.
@@ -573,6 +660,7 @@
     }
     modelleriKur();
     modelGuncelle(false);
+    if (surumSec && surumSec.value) surumGoster(false);
     markaSec.addEventListener('change', function () { modelleriKur(); modelGuncelle(true); });
     modelSec.addEventListener('change', function () { modelGuncelle(true); });
   }

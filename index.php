@@ -229,11 +229,12 @@ sayfa_basi('Kontrol merkezi', 'merkez', true, $b);
       <a class="arac-karti" href="garaj.php">
         <?php $gorsel = arac_gorseli($arac, $b['foto_var']); ?>
         <?php if ($gorsel['src'] !== null): ?>
-        <span class="arac-foto"><img src="<?= e($gorsel['src']) ?>"<?= $gorsel['srcset'] !== null ? ' srcset="' . e($gorsel['srcset']) . '" sizes="(max-width: 960px) 100vw, 26rem"' : '' ?> alt="<?= e($gorsel['alt']) ?>" width="<?= $gorsel['en'] ?>" height="<?= $gorsel['boy'] ?>" loading="lazy" decoding="async" data-arac-gorsel></span>
+        <span class="arac-foto<?= $gorsel['tur'] === 'uretici' ? ' uretici' : '' ?>"><img src="<?= e($gorsel['src']) ?>"<?= $gorsel['srcset'] !== null ? ' srcset="' . e($gorsel['srcset']) . '" sizes="(max-width: 960px) 100vw, 26rem"' : '' ?> alt="<?= e($gorsel['alt']) ?>" width="<?= $gorsel['en'] ?>" height="<?= $gorsel['boy'] ?>" loading="lazy" decoding="async" data-arac-gorsel></span>
         <?php else: ?>
         <span class="arac-foto bos"><?= ikon('garaj') ?><span class="arac-foto-not">Modelinizi garajdan seçin ya da fotoğraf ekleyin.</span></span>
         <?php endif; ?>
         <span class="arac-ad"><?= e(arac_adi($arac)) ?></span>
+        <?php if ($gorsel['tur'] === 'uretici'): ?><span class="arac-atif"><?= e(surum_etiketi($gorsel['surum'])) ?>. Görsel: <?= e($gorsel['atif']['marka']) ?> resmî sitesi</span><?php endif; ?>
         <?php if ($gorsel['tur'] === 'katalog' && $gorsel['atif'] !== null): ?><span class="arac-atif">Katalog fotoğrafı: <?= e($gorsel['atif']['yazar'] . ', ' . $gorsel['atif']['lisans']) ?>, Wikimedia Commons</span><?php endif; ?>
         <span class="arac-alt"><?php if ($arac['plaka'] !== ''): ?><span class="plaka-rozet"><?= e($arac['plaka']) ?></span> <?php endif; ?><?= e(implode(', ', array_filter([$arac['yil'] !== null ? (string) $arac['yil'] : '', $arac['motor_cc'] !== null ? $arac['motor_cc'] . ' cc' : '']))) ?: 'Araç bilgilerini garajdan ekleyin.' ?></span>
       </a>

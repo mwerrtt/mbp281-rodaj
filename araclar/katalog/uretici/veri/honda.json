@@ -1,0 +1,493 @@
+{
+ "id": "honda",
+ "marka": "Honda",
+ "site": "https://www.honda.com.tr/motosiklet",
+ "kosullar": "https://www.honda.com.tr/yasal-uyari",
+ "not": null,
+ "listeler": [
+  "https://www.honda.com.tr/motosiklet/modeller"
+ ],
+ "toplama": "2026-12-10",
+ "durum": "tamam",
+ "engel": [],
+ "modeller": [
+  {
+   "anahtar": "https://www.honda.com.tr/motosiklet/modeller/scooter/honda-pcx125",
+   "ad": "PCX125",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 125,
+   "sayfa": "https://www.honda.com.tr/motosiklet/modeller/scooter/honda-pcx125",
+   "gorseller": [
+    {
+     "renk": "Gri",
+     "url": "https://cdn.v5.honda.com.tr/img/motosiklet/pcx125/gri-dx.png",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/d0c0240bbbf3dcf57683d56d2118c3ff1afeb970.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.honda.com.tr/motosiklet/modeller/scooter/honda-sh125i",
+   "ad": "SH125i",
+   "yil": 2026,
+   "kategori": "scooter",
+   "cc": 125,
+   "sayfa": "https://www.honda.com.tr/motosiklet/modeller/scooter/honda-sh125i",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.v5.honda.com.tr/img/motosiklet/modelImg/sh125i-2026.png",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/f651ef80961fd42d5bd2d1cac7a3492ea18d2bd4.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.honda.com.tr/motosiklet/modeller/naked/honda-cb125f",
+   "ad": "CB125F",
+   "yil": 2025,
+   "kategori": "naked",
+   "cc": 124,
+   "sayfa": "https://www.honda.com.tr/motosiklet/modeller/naked/honda-cb125f",
+   "gorseller": [
+    {
+     "renk": "Kırmızı",
+     "url": "https://cdn.v5.honda.com.tr/img/motosiklet/cb125f/cb125f-kirmizi-2025.png",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/e8015d370c7decb5bcd67513a3da56e5132f47b7.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.honda.com.tr/motosiklet/modeller/naked/honda-cl250",
+   "ad": "CL250",
+   "yil": 2025,
+   "kategori": "naked",
+   "cc": 249,
+   "sayfa": "https://www.honda.com.tr/motosiklet/modeller/naked/honda-cl250",
+   "gorseller": [
+    {
+     "renk": "Gri",
+     "url": "https://cdn.v5.honda.com.tr/img/motosiklet/cl250/gray.png",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/8ab74c799ac2ce7356e851865c6ef465065abd02.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.honda.com.tr/motosiklet/modeller/big-scooter/honda-forza-250",
+   "ad": "Forza 250",
+   "yil": 2026,
+   "kategori": "maxi_scooter",
+   "cc": 249,
+   "sayfa": "https://www.honda.com.tr/motosiklet/modeller/big-scooter/honda-forza-250",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.v5.honda.com.tr/img/motosiklet/modelImg/forza-250-2026.png",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/e03c6b1f3280187ccf14a681f257775efe52beff.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.honda.com.tr/motosiklet/modeller/adventure/honda-crf250-rally",
+   "ad": "CRF250 Rally",
+   "yil": 2025,
+   "kategori": "adventure",
+   "cc": 249,
+   "sayfa": "https://www.honda.com.tr/motosiklet/modeller/adventure/honda-crf250-rally",
+   "gorseller": [
+    {
+     "renk": "Kırmızı",
+     "url": "https://cdn.v5.honda.com.tr/img/motosiklet/crf250-rally/kirmizi.png",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/c6e40f542fa2fe7a4b0dee97f8b6ff587b248d82.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.honda.com.tr/motosiklet/modeller/naked/honda-monkey",
+   "ad": "Monkey",
+   "yil": 2025,
+   "kategori": "naked",
+   "cc": 124,
+   "sayfa": "https://www.honda.com.tr/motosiklet/modeller/naked/honda-monkey",
+   "gorseller": [
+    {
+     "renk": "Kırmızı",
+     "url": "https://cdn.v5.honda.com.tr/img/motosiklet/monkey/kirmizi.png",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/92b277513c03181e8f8a7fe3e00dd3d837f6f681.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.honda.com.tr/motosiklet/modeller/big-scooter/honda-adv350",
+   "ad": "ADV350",
+   "yil": 2026,
+   "kategori": "maxi_scooter",
+   "cc": 330,
+   "sayfa": "https://www.honda.com.tr/motosiklet/modeller/big-scooter/honda-adv350",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.v5.honda.com.tr/img/motosiklet/modelImg/adv-350-2026.png",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/c5886fb1c87d8cae5297d5cabc2dc12d0a8fe28d.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.honda.com.tr/motosiklet/modeller/naked/honda-cb500-hornet",
+   "ad": "CB500 Hornet",
+   "yil": null,
+   "kategori": "naked",
+   "cc": 471,
+   "sayfa": "https://www.honda.com.tr/motosiklet/modeller/naked/honda-cb500-hornet",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.v5.honda.com.tr/img/motosiklet/modelImg/cb500.png",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/41c1a0125c8cc485556fa4369cf811007ca6645a.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.honda.com.tr/motosiklet/modeller/adventure/honda-nx500",
+   "ad": "NX500",
+   "yil": 2025,
+   "kategori": "adventure",
+   "cc": 471,
+   "sayfa": "https://www.honda.com.tr/motosiklet/modeller/adventure/honda-nx500",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.v5.honda.com.tr/img/motosiklet/modelImg/nx500-2025.png",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/70145ff9e5be69df17a115af7d5d817367033076.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.honda.com.tr/motosiklet/modeller/supersport/honda-cbr500r",
+   "ad": "CBR500R",
+   "yil": 2026,
+   "kategori": null,
+   "cc": 471,
+   "sayfa": "https://www.honda.com.tr/motosiklet/modeller/supersport/honda-cbr500r",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.v5.honda.com.tr/img/motosiklet/modelImg/cbr500r-2026.png",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/1d056336d156485d58efa8e81033b922c82ffb43.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.honda.com.tr/motosiklet/modeller/naked/honda-cb650r",
+   "ad": "CB650R",
+   "yil": 2026,
+   "kategori": "naked",
+   "cc": 649,
+   "sayfa": "https://www.honda.com.tr/motosiklet/modeller/naked/honda-cb650r",
+   "gorseller": [
+    {
+     "renk": "Kırmızı",
+     "url": "https://cdn.v5.honda.com.tr/img/motosiklet/cb650r/cb650r-kirmizi-2026.png",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/1d334f340a703134dab2086712c2ec73531ceee5.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.honda.com.tr/motosiklet/modeller/supersport/honda-cbr650r",
+   "ad": "CBR650R",
+   "yil": 2026,
+   "kategori": null,
+   "cc": 649,
+   "sayfa": "https://www.honda.com.tr/motosiklet/modeller/supersport/honda-cbr650r",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.v5.honda.com.tr/img/motosiklet/modelImg/cbr650r-2026-v2.png",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/202dbe3150fef8c29aa366039b70bb3f41cbdfae.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.honda.com.tr/motosiklet/modeller/naked/honda-cb750-hornet",
+   "ad": "CB750 Hornet",
+   "yil": null,
+   "kategori": "naked",
+   "cc": 755,
+   "sayfa": "https://www.honda.com.tr/motosiklet/modeller/naked/honda-cb750-hornet",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.v5.honda.com.tr/img/motosiklet/modelImg/hornet-new.png",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/c17d52e52a91ae53425c42f10d54a750b0dcbd2e.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.honda.com.tr/motosiklet/modeller/adventure/honda-x-adv",
+   "ad": "X-ADV",
+   "yil": 2026,
+   "kategori": "adventure",
+   "cc": 745,
+   "sayfa": "https://www.honda.com.tr/motosiklet/modeller/adventure/honda-x-adv",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.v5.honda.com.tr/img/motosiklet/modelImg/x-adv-2026.png",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/e0a18e99c2e6eed36cf2d4a55bef7c88f14111f1.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.honda.com.tr/motosiklet/modeller/adventure/honda-nc750x",
+   "ad": "NC750X",
+   "yil": null,
+   "kategori": "adventure",
+   "cc": 745,
+   "sayfa": "https://www.honda.com.tr/motosiklet/modeller/adventure/honda-nc750x",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.v5.honda.com.tr/img/motosiklet/modelImg/nc-750x-new.png",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/f558de2413dce12c19de2928863a78714ec5b941.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.honda.com.tr/motosiklet/modeller/adventure/honda-xl750l-transalp",
+   "ad": "XL750 Transalp",
+   "yil": 2025,
+   "kategori": "adventure",
+   "cc": 755,
+   "sayfa": "https://www.honda.com.tr/motosiklet/modeller/adventure/honda-xl750l-transalp",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.v5.honda.com.tr/img/motosiklet/modelImg/transalp-2025.png",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/86ec029232efa8ec370f00c16148031b29591a2b.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.honda.com.tr/motosiklet/modeller/big-scooter/honda-forza-750",
+   "ad": "Forza 750",
+   "yil": 2025,
+   "kategori": "maxi_scooter",
+   "cc": 745,
+   "sayfa": "https://www.honda.com.tr/motosiklet/modeller/big-scooter/honda-forza-750",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.v5.honda.com.tr/img/motosiklet/modelImg/forza-750-2025-v2.png",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/5fd51405e5c2b7cbaa36fa3c37e1b2bcccca8db0.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.honda.com.tr/motosiklet/modeller/adventure/honda-africa-twin",
+   "ad": "Africa Twin",
+   "yil": 2026,
+   "kategori": "adventure",
+   "cc": 1084,
+   "sayfa": "https://www.honda.com.tr/motosiklet/modeller/adventure/honda-africa-twin",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.v5.honda.com.tr/img/motosiklet/modelImg/africa-twin-2026.png",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/12ba0f1a289737cc3c3c70ea4fef0ece4498832b.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.honda.com.tr/motosiklet/modeller/adventure/honda-africa-twin-adventure-sports",
+   "ad": "Africa Twin Adventure Sports",
+   "yil": 2026,
+   "kategori": "adventure",
+   "cc": 1084,
+   "sayfa": "https://www.honda.com.tr/motosiklet/modeller/adventure/honda-africa-twin-adventure-sports",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.v5.honda.com.tr/img/motosiklet/modelImg/africa-twin-ad-sports-2026.png",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/4ea5f4f0243fd59ea87d879a36e9c49cec558e8b.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.honda.com.tr/motosiklet/modeller/touring/honda-nt1100",
+   "ad": "NT1100",
+   "yil": 2026,
+   "kategori": "touring",
+   "cc": 1084,
+   "sayfa": "https://www.honda.com.tr/motosiklet/modeller/touring/honda-nt1100",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.v5.honda.com.tr/img/motosiklet/modelImg/nt1100-2026.png",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/c0356387c6af8830a91b78e5394f2f9e9a7969be.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.honda.com.tr/motosiklet/modeller/supersport/honda-cbr1000rr-r-fireblade-sp",
+   "ad": "CBR1000RR-R Fireblade SP",
+   "yil": null,
+   "kategori": null,
+   "cc": 1000,
+   "sayfa": "https://www.honda.com.tr/motosiklet/modeller/supersport/honda-cbr1000rr-r-fireblade-sp",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.v5.honda.com.tr/img/motosiklet/modelImg/cbr-1000rr-r-v2.png",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/535d8799ef9cf1e11a8c378d8dbc1b34b680e75a.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.honda.com.tr/motosiklet/modeller/touring/honda-gl1800-gold-wing",
+   "ad": "GL1800 Gold Wing",
+   "yil": 2026,
+   "kategori": "touring",
+   "cc": 1833,
+   "sayfa": "https://www.honda.com.tr/motosiklet/modeller/touring/honda-gl1800-gold-wing",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.v5.honda.com.tr/img/motosiklet/modelImg/gl1800-gold-2026.png",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/fc518354a2c1400f53ed421f3c7f084db0f2463c.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.honda.com.tr/motosiklet/modeller/touring/honda-gl1800-gold-wing-bagger",
+   "ad": "GL1800 Gold Wing Bagger",
+   "yil": 2026,
+   "kategori": "touring",
+   "cc": 1833,
+   "sayfa": "https://www.honda.com.tr/motosiklet/modeller/touring/honda-gl1800-gold-wing-bagger",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.v5.honda.com.tr/img/motosiklet/modelImg/gl1800-gold-bagger-2026.png",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/1c4d8c7d0e21a9c68ecfe105601a3b853e7b30e4.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.honda.com.tr/motosiklet/modeller/scooter/honda-em1-e",
+   "ad": "EM1 e:",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 125,
+   "sayfa": "https://www.honda.com.tr/motosiklet/modeller/scooter/honda-em1-e",
+   "gorseller": [
+    {
+     "renk": "Beyaz",
+     "url": "https://cdn.v5.honda.com.tr/img/motosiklet/em1-e/em1-e-beyaz.png",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/445f0679f4803df082fe972e8d1a166be79b7504.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  }
+ ],
+ "ziyaret": {
+  "https://www.honda.com.tr/motosiklet/modeller": "tamam",
+  "https://www.honda.com.tr/motosiklet/modeller/scooter/honda-pcx125": "tamam",
+  "https://www.honda.com.tr/motosiklet/modeller/scooter/honda-sh125i": "tamam",
+  "https://www.honda.com.tr/motosiklet/modeller/naked/honda-cb125f": "tamam",
+  "https://www.honda.com.tr/motosiklet/modeller/naked/honda-cl250": "tamam",
+  "https://www.honda.com.tr/motosiklet/modeller/big-scooter/honda-forza-250": "tamam",
+  "https://www.honda.com.tr/motosiklet/modeller/adventure/honda-crf250-rally": "tamam",
+  "https://www.honda.com.tr/motosiklet/modeller/naked/honda-monkey": "tamam",
+  "https://www.honda.com.tr/motosiklet/modeller/big-scooter/honda-adv350": "tamam",
+  "https://www.honda.com.tr/motosiklet/modeller/naked/honda-cb500-hornet": "tamam",
+  "https://www.honda.com.tr/motosiklet/modeller/adventure/honda-nx500": "tamam",
+  "https://www.honda.com.tr/motosiklet/modeller/supersport/honda-cbr500r": "tamam",
+  "https://www.honda.com.tr/motosiklet/modeller/naked/honda-cb650r": "tamam",
+  "https://www.honda.com.tr/motosiklet/modeller/supersport/honda-cbr650r": "tamam",
+  "https://www.honda.com.tr/motosiklet/modeller/naked/honda-cb750-hornet": "tamam",
+  "https://www.honda.com.tr/motosiklet/modeller/adventure/honda-x-adv": "tamam",
+  "https://www.honda.com.tr/motosiklet/modeller/adventure/honda-nc750x": "tamam",
+  "https://www.honda.com.tr/motosiklet/modeller/adventure/honda-xl750l-transalp": "tamam",
+  "https://www.honda.com.tr/motosiklet/modeller/big-scooter/honda-forza-750": "tamam",
+  "https://www.honda.com.tr/motosiklet/modeller/adventure/honda-africa-twin": "tamam",
+  "https://www.honda.com.tr/motosiklet/modeller/adventure/honda-africa-twin-adventure-sports": "tamam",
+  "https://www.honda.com.tr/motosiklet/modeller/touring/honda-nt1100": "tamam",
+  "https://www.honda.com.tr/motosiklet/modeller/supersport/honda-cbr1000rr-r-fireblade-sp": "tamam",
+  "https://www.honda.com.tr/motosiklet/modeller/touring/honda-gl1800-gold-wing": "tamam",
+  "https://www.honda.com.tr/motosiklet/modeller/touring/honda-gl1800-gold-wing-bagger": "tamam",
+  "https://www.honda.com.tr/motosiklet/modeller/scooter/honda-em1-e": "tamam"
+ }
+}

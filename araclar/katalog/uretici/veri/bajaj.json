@@ -1,0 +1,544 @@
+{
+ "id": "bajaj",
+ "marka": "Bajaj",
+ "site": "https://www.bajajauto.com/",
+ "kosullar": null,
+ "not": null,
+ "listeler": [
+  "https://www.bajajauto.com/bikes"
+ ],
+ "toplama": "2026-12-10",
+ "durum": "tamam",
+ "engel": [],
+ "modeller": [
+  {
+   "anahtar": "https://www.bajajauto.com/bikes/pulsar/pulsar-n160",
+   "ad": "Pulsar N160",
+   "yil": null,
+   "kategori": "naked",
+   "cc": 165,
+   "sayfa": "https://www.bajajauto.com/bikes/pulsar/pulsar-n160",
+   "gorseller": [
+    {
+     "renk": "Siyah",
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-134039-sd-usd-single-seat-black-01",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/370f772b17d1e519958c0169879ba8e46ce530d2.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Beyaz",
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-131035-n160-td-usd-split-seat-white-01",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/92b8b30189f879b3f99b64d39b2b9f6dfe37b707.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bajajauto.com/bikes/pulsar/pulsar-150",
+   "ad": "Pulsar 150",
+   "yil": null,
+   "kategori": "commuter",
+   "cc": 150,
+   "sayfa": "https://www.bajajauto.com/bikes/pulsar/pulsar-150",
+   "gorseller": [
+    {
+     "renk": "Siyah",
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-156322-pulsar-150-sd-black-blue-01",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/7f9b9e79071446b0be8f4b98296daf8b47739eb8.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bajajauto.com/bikes/pulsar/pulsar-ns400z",
+   "ad": "Pulsar NS400Z",
+   "yil": null,
+   "kategori": "naked",
+   "cc": 350,
+   "sayfa": "https://www.bajajauto.com/bikes/pulsar/pulsar-ns400z",
+   "gorseller": [
+    {
+     "renk": "Siyah",
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-140360-ns400z-black-01",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/12f36f1762c993f0a20af235b7804fc170898e25.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bajajauto.com/bikes/pulsar/pulsar-125",
+   "ad": "Pulsar 125",
+   "yil": null,
+   "kategori": "naked",
+   "cc": 124,
+   "sayfa": "https://www.bajajauto.com/bikes/pulsar/pulsar-125",
+   "gorseller": [
+    {
+     "renk": "Gümüş",
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-193116-pulsar-125-standard-single-silver-aqua-01",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/e938628c03a0a3fbf0da89b6e1ecb6a0d281a69e.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Gri",
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-144205-pulsar-125-grey-01",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/e4e1bd1b98a0d64fddbfcfefa36e3afa456ebb33.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Siyah",
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-144367-pulsar-125-black-red-01",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/81f946d5ba8504852274ffad55c53903030f4adc.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Kırmızı",
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-144119-pulsar-125-red-01",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/b86c04996b04753d1176f657d5ec3a6fc7806f73.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": null,
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-195159-p125-gallery-01",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/ac1f65ffd041631404f4af9c00913e1325e869d8.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bajajauto.com/bikes/pulsar/pulsar-220f",
+   "ad": "Pulsar 220F",
+   "yil": null,
+   "kategori": "spor",
+   "cc": 220,
+   "sayfa": "https://www.bajajauto.com/bikes/pulsar/pulsar-220f",
+   "gorseller": [
+    {
+     "renk": "Siyah",
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-145790-pulsar-220f-black-gold-01",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/edf38f89a7f2723dc600eb711c728c1fbc8aafc4.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": null,
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-191845-220f-gallery-1",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/9e0785f5b86e908c12776b052594d99fcfeddd13.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bajajauto.com/bikes/pulsar/pulsar-rs200",
+   "ad": "Pulsar RS200",
+   "yil": null,
+   "kategori": "spor",
+   "cc": 200,
+   "sayfa": "https://www.bajajauto.com/bikes/pulsar/pulsar-rs200",
+   "gorseller": [
+    {
+     "renk": "Siyah",
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-139901-pulsar-rs200-black-01",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/a621c76cbe77db97af0af9a7cfd049e29444fe0e.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bajajauto.com/bikes/pulsar/pulsar-n250",
+   "ad": "Pulsar N250",
+   "yil": null,
+   "kategori": "naked",
+   "cc": 249,
+   "sayfa": "https://www.bajajauto.com/bikes/pulsar/pulsar-n250",
+   "gorseller": [
+    {
+     "renk": "Siyah",
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-188570-n250ss-brooklyn-black-01",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/fefd13ca94979872770e032814644fa6e395faf7.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Turuncu",
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-188696-n250ss-fiery-red-orange-01",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/42e4fd4f0a794706180b40c8135844996a34735f.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": null,
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-189389-n250ss-gallery-1-1",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/e318c1843a3777660d87d05a291de62e6449c9e9.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": null,
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-189393-n250ss-gallery-2-1",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/2636ede00d95820fba06403ebeb1920eaf8fa944.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": null,
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-189395-n250ss-gallery-3-1",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/a38fce5baa9451f559ff85fc894305a9c0456bc8.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": null,
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-189397-n250ss-gallery-4-1",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/f9e68ca43f2cb9a236632ef4c1d27acee0eb8a2e.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": null,
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-189399-n250ss-gallery-5-1",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/976fe839d2d92c10d69e5458bd666061c5ea100c.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bajajauto.com/bikes/pulsar/pulsar-ns125",
+   "ad": "Pulsar NS125",
+   "yil": null,
+   "kategori": "naked",
+   "cc": 124,
+   "sayfa": "https://www.bajajauto.com/bikes/pulsar/pulsar-ns125",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-136799-ns125-bt-orange-01",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/10984df406bc05f4dba45c550ee6c335addbd2f4.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Kırmızı",
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-136926-n125-led-bt-red-01",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/c483c4f0152fef675c2aaeb57f33324b60457f2f.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Beyaz",
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-136213-ns125-led-bt-abs-white-01",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/cecc4d78b247a64a6541c0b5164e73431a64a1a4.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bajajauto.com/bikes/pulsar/pulsar-ns200",
+   "ad": "Pulsar NS200",
+   "yil": null,
+   "kategori": "naked",
+   "cc": 200,
+   "sayfa": "https://www.bajajauto.com/bikes/pulsar/pulsar-ns200",
+   "gorseller": [
+    {
+     "renk": "Gri",
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-188056-ns200-premium-nardo-grey-01",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/2db608b54f1e835c2acbb5b4a497abfe80dd487a.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bajajauto.com/bikes/pulsar/pulsar-ns160",
+   "ad": "Pulsar NS160",
+   "yil": null,
+   "kategori": "naked",
+   "cc": 160,
+   "sayfa": "https://www.bajajauto.com/bikes/pulsar/pulsar-ns160",
+   "gorseller": [
+    {
+     "renk": "Siyah",
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-138853-ns160-sc-black-01",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/9c53e098903583874b1c651d33d59a80b3d9de96.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Kırmızı",
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-139522-ns160-dc-usd-red-01",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/2662cceeef2c8eb59161e9c09856b77d496f3032.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": null,
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-191802-ns160-gallery-1",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/58e8d6346bd23a2639291a1907b510a04fa488f0.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bajajauto.com/bikes/dominar/dominar-250",
+   "ad": "Dominar 250",
+   "yil": null,
+   "kategori": "spor_touring",
+   "cc": 249,
+   "sayfa": "https://www.bajajauto.com/bikes/dominar/dominar-250",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-182060-dominar-250-hero-banner-1",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/6af9d5c5d1f5b6c42cdec292f68119e6051a3812.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Kırmızı",
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-146637-dominar-250-red-01",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/574d9d4aa296ca3660677a67a06ac4378195b7f3.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": null,
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-111732-dominar-250-gallary-1",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/f4f32d644beed97bbd80ecb48657d0aba462c322.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bajajauto.com/bikes/dominar/dominar-400",
+   "ad": "Dominar 400",
+   "yil": null,
+   "kategori": "spor_touring",
+   "cc": 350,
+   "sayfa": "https://www.bajajauto.com/bikes/dominar/dominar-400",
+   "gorseller": [
+    {
+     "renk": "Yeşil",
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-147172-dominar-400-green-01",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/4e36813dd6006a4424b4206269a1124a996db4f3.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Siyah",
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-147113-dominar-400-black-01",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/c90bfa2a8495bcb35c7eeb388ddbeae96cb62a31.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": null,
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-111805-dominar-400-gallery-1",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/6e2a055dd23ccdd66604b92e86f4a399f77c8554.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bajajauto.com/bikes/avenger/avenger-cruise-220",
+   "ad": "Avenger Cruise 220",
+   "yil": null,
+   "kategori": "cruiser",
+   "cc": 220,
+   "sayfa": "https://www.bajajauto.com/bikes/avenger/avenger-cruise-220",
+   "gorseller": [
+    {
+     "renk": "Siyah",
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-141752-avenger-220-cruise-black-01",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/47691c31bacbcf2796e1cb861dec97321680a658.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": null,
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-192115-revised-avenger-220-cruise-gallery-update-on-28-10-1",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/e6153529f481dcd4b784ec5de6a1531f879b6a06.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bajajauto.com/bikes/avenger/avenger-street-220",
+   "ad": "Avenger Street 220",
+   "yil": null,
+   "kategori": "cruiser",
+   "cc": 220,
+   "sayfa": "https://www.bajajauto.com/bikes/avenger/avenger-street-220",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-183126-avenger-220-streetdesktop-1",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/7f707f48a4a37742903cd1e7e8ff89025ddf2fbe.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Kırmızı",
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-141534-avenger-220-street-red-01",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/403e48f08d6df4f5c1260f4c20bcbc4145341b3e.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bajajauto.com/bikes/platina/platina-100",
+   "ad": "Platina 100",
+   "yil": null,
+   "kategori": "commuter",
+   "cc": null,
+   "sayfa": "https://www.bajajauto.com/bikes/platina/platina-100",
+   "gorseller": [
+    {
+     "renk": "Siyah",
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-170066-platina-100-black-red-01",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/50998a556b24645bb5d5fa5ec4d05f8743cfbd0b.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bajajauto.com/bikes/platina/platina-110",
+   "ad": "Platina 110",
+   "yil": null,
+   "kategori": "commuter",
+   "cc": null,
+   "sayfa": "https://www.bajajauto.com/bikes/platina/platina-110",
+   "gorseller": [
+    {
+     "renk": "Siyah",
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-169831-platina-110-black-red-01",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/c40387f6d264916cf4f0d294c1dabb9a34ca21e6.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bajajauto.com/bikes/ct/ct-110x",
+   "ad": "CT 110X",
+   "yil": null,
+   "kategori": "commuter",
+   "cc": null,
+   "sayfa": "https://www.bajajauto.com/bikes/ct/ct-110x",
+   "gorseller": [
+    {
+     "renk": "Mavi",
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-140805-ct-110x-blue-01",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/54f1f14230889f741e18360f799d486d7f4e37e2.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": null,
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-191774-ct-110x-gallery-1",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/019a925d699f64e78fcf1b490bef75948470ed78.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.bajajauto.com/bikes/bajaj-freedom/bajaj-freedom-125-ng04",
+   "ad": "FREEDOM 125",
+   "yil": null,
+   "kategori": "commuter",
+   "cc": null,
+   "sayfa": "https://www.bajajauto.com/bikes/bajaj-freedom/bajaj-freedom-125-ng04",
+   "gorseller": [
+    {
+     "renk": "Mavi",
+     "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-154636-freedom-disc-led-blue-01",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/1eb5d93101dfd6a5a09cb92c7ee0547e75e45a32.img",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  }
+ ],
+ "ziyaret": {
+  "https://www.bajajauto.com/bikes": "tamam",
+  "https://www.bajajauto.com/bikes/pulsar/pulsar-n160": "tamam",
+  "https://www.bajajauto.com/bikes/pulsar/pulsar-150": "tamam",
+  "https://www.bajajauto.com/bikes/pulsar/pulsar-ns400z": "tamam",
+  "https://www.bajajauto.com/bikes/pulsar/pulsar-125": "tamam",
+  "https://www.bajajauto.com/bikes/pulsar/pulsar-220f": "tamam",
+  "https://www.bajajauto.com/bikes/pulsar/pulsar-rs200": "tamam",
+  "https://www.bajajauto.com/bikes/pulsar/pulsar-n250": "tamam",
+  "https://www.bajajauto.com/bikes/pulsar/pulsar-ns125": "tamam",
+  "https://www.bajajauto.com/bikes/pulsar/pulsar-ns200": "tamam",
+  "https://www.bajajauto.com/bikes/pulsar/pulsar-ns160": "tamam",
+  "https://www.bajajauto.com/bikes/dominar/dominar-250": "tamam",
+  "https://www.bajajauto.com/bikes/dominar/dominar-400": "tamam",
+  "https://www.bajajauto.com/bikes/avenger/avenger-cruise-220": "tamam",
+  "https://www.bajajauto.com/bikes/avenger/avenger-street-220": "tamam",
+  "https://www.bajajauto.com/bikes/platina/platina-100": "tamam",
+  "https://www.bajajauto.com/bikes/platina/platina-110": "tamam",
+  "https://www.bajajauto.com/bikes/ct/ct-110x": "tamam",
+  "https://www.bajajauto.com/bikes/bajaj-freedom/bajaj-freedom-125-ng04": "tamam"
+ }
+}

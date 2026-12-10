@@ -1,0 +1,450 @@
+{
+ "id": "mvagusta",
+ "marka": "MV Agusta",
+ "site": "https://www.mvagusta.com/tr/en",
+ "kosullar": null,
+ "not": null,
+ "listeler": [
+  "https://www.mvagusta.com/tr/en/models"
+ ],
+ "toplama": "2026-12-10",
+ "durum": "tamam",
+ "engel": [],
+ "modeller": [
+  {
+   "anahtar": "Rush Mamba|null",
+   "ad": "Rush Mamba",
+   "yil": null,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.mvagusta.com/tr/en/models",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.mvagusta.com/media/d1717fb1-4d34-49dd-b5ca-1b976d5673a3/main.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/d13ef325e89a68306a027d72cb57c2368706ebfb.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "Rush Titanio|null",
+   "ad": "Rush Titanio",
+   "yil": null,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.mvagusta.com/tr/en/models",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.mvagusta.com/media/d264102d-df14-437f-b6b7-2db0e3517bb2/main.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/d9d8852ddc63dea24a06b67d9d15630b29fed894.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "Brutale 800|null",
+   "ad": "Brutale 800",
+   "yil": null,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.mvagusta.com/tr/en/models",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.mvagusta.com/media/800cc2ba-cdf1-4f61-bb53-bc4f0c0cf92d/main.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/84afbd34e2b598d0211371a33632b7ca9fa1780e.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "Brutale Rr Ottantesimo|null",
+   "ad": "Brutale Rr Ottantesimo",
+   "yil": null,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.mvagusta.com/tr/en/models",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.mvagusta.com/media/0e5b8f6e-a940-4a20-bd97-b399d98f4d90/main.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/df9669adeb679728ae21e3290355c6b2e25979a9.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "Brutale Serie Oro|null",
+   "ad": "Brutale Serie Oro",
+   "yil": null,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.mvagusta.com/tr/en/models",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.mvagusta.com/media/7b82f3c3-496f-4cbe-8ca8-590616a2421b/main.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/c74f4132df699fa5ca25d47565ed37f58f5143ea.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "Brutale 1000|null",
+   "ad": "Brutale 1000",
+   "yil": null,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.mvagusta.com/tr/en/models",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.mvagusta.com/media/791850dd-fd28-4546-ba0d-a8722c807955/main.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/4d9bba2abfd97a0c11e8604b6a877812f37173ed.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "Brutale 1000 Rr|null",
+   "ad": "Brutale 1000 Rr",
+   "yil": null,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.mvagusta.com/tr/en/models",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.mvagusta.com/media/3b06fc2c-2b61-4e01-b3c7-2969bf36ef35/main.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/d3b0248a5918dfd89c983a98bb8f38c69316063c.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "Brutale 1000 Rs|2025",
+   "ad": "Brutale 1000 Rs",
+   "yil": 2025,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.mvagusta.com/tr/en/models",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.mvagusta.com/media/d63b3972-2611-4a8c-b8d1-8e2899e6f40e/main.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/1a242213a33b237f05b385bfb654fbcd66333653.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "Brutale 1000 Rr|2025",
+   "ad": "Brutale 1000 Rr",
+   "yil": 2025,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.mvagusta.com/tr/en/models",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.mvagusta.com/media/100b9de3-118c-4405-87d2-fc5ab637bb0c/main.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/22b080fd21b4e1b0e98c5cd95777a2db4a2f43ba.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "Brutale 1000 Rr Assen|null",
+   "ad": "Brutale 1000 Rr Assen",
+   "yil": null,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.mvagusta.com/tr/en/models",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.mvagusta.com/media/46debd96-1de1-4525-8700-9a6dcb94a540/main.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/fc085b9d5871581a4c9c432c2b296217626f4313.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "Brutale 1000 Abt|null",
+   "ad": "Brutale 1000 Abt",
+   "yil": null,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.mvagusta.com/tr/en/models",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.mvagusta.com/media/b2410d2d-10d8-462d-bd95-a6d3d3c66792/main.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/06eb9687c20e037aacb8e6c8c15cb61dea737132.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "Dragster Rr Ottantesimo|null",
+   "ad": "Dragster Rr Ottantesimo",
+   "yil": null,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.mvagusta.com/tr/en/models",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.mvagusta.com/media/3fc82d67-3c4f-47b1-af81-cb0cf3093afe/main.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/5c4cd95f0e9bd3e9dda5593dfc678b6332d842a5.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "Turismo Veloce R|null",
+   "ad": "Turismo Veloce R",
+   "yil": null,
+   "kategori": "spor_touring",
+   "cc": null,
+   "sayfa": "https://www.mvagusta.com/tr/en/models",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.mvagusta.com/media/3ac2d9c2-dbe2-428c-83bd-8185c2f3a5d2/main.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/614de5a489446c519eaa5e37f40a37b3c4f53690.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "Turismo Veloce Lusso Scs|null",
+   "ad": "Turismo Veloce Lusso Scs",
+   "yil": null,
+   "kategori": "spor_touring",
+   "cc": null,
+   "sayfa": "https://www.mvagusta.com/tr/en/models",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.mvagusta.com/media/fec70a20-6343-488f-baa2-136bbc7e86da/main.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/112fcf8b43e5f78b225fbea9185dc2b93134580e.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "F3 R|null",
+   "ad": "F3 R",
+   "yil": null,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.mvagusta.com/tr/en/models",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.mvagusta.com/media/79a966e9-cf29-4a71-b9da-0f406497f37b/main.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/9746a44810826ce56787a62cd60dcbbb51e6ebb8.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "F3 Rr|null",
+   "ad": "F3 Rr",
+   "yil": null,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.mvagusta.com/tr/en/models",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.mvagusta.com/media/1a3d22d7-8f1f-4ae1-a671-392b20035f5b/main.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/cc1bd2c94868fd9da2d8ae294b84ec50c34d846d.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "F3 Competizione|null",
+   "ad": "F3 Competizione",
+   "yil": null,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.mvagusta.com/tr/en/models",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.mvagusta.com/media/6b228b66-fb0c-4334-a107-10acbb5e0fd3/main.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/cfde394435413522bb0f6255e80c5c3d7984ae7c.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "Superveloce S|null",
+   "ad": "Superveloce S",
+   "yil": null,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.mvagusta.com/tr/en/models",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.mvagusta.com/media/5b7d8a79-e3c4-435d-9830-c944cea68f3d/main.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/04ba0129d8e1a820d15febb330625549223a5778.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "Superveloce 98|null",
+   "ad": "Superveloce 98",
+   "yil": null,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.mvagusta.com/tr/en/models",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.mvagusta.com/media/384e011a-3256-43c1-b1b7-06205637a84c/main.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/ea1e9e5bd305b02a697f4cc249ef662230ef90f5.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "Superveloce 1000 Serie Oro|null",
+   "ad": "Superveloce 1000 Serie Oro",
+   "yil": null,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.mvagusta.com/tr/en/models",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.mvagusta.com/media/303dbb92-e778-4b00-9214-aaa7d182e4e6/main.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/bdb9b3bde415f5b4ee73a4acaae5e39c3b9892d7.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "Superveloce 1000 Ago|null",
+   "ad": "Superveloce 1000 Ago",
+   "yil": null,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.mvagusta.com/tr/en/models",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.mvagusta.com/media/e28741e0-5ee4-452b-9b57-4e23356a187e/main.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/1999f17d60a71623040065a751d69e2fd9b3dd95.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "Enduro Veloce|null",
+   "ad": "Enduro Veloce",
+   "yil": null,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.mvagusta.com/tr/en/models",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.mvagusta.com/media/bf29212f-8119-4ca9-9313-83847f85eb10/main.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/6bcd25beeee5084b38b623da7e8c266b5186534d.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "Enduro Veloce Lxp Orioli|null",
+   "ad": "Enduro Veloce Lxp Orioli",
+   "yil": null,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.mvagusta.com/tr/en/models",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.mvagusta.com/media/85cdfebd-9ceb-4aff-9aaa-06d3b15fc02d/main.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/ac4d98addff42d6e4dbc6f1dfeeba5c8a601f152.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "Enduro Veloce|2025",
+   "ad": "Enduro Veloce",
+   "yil": 2025,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.mvagusta.com/tr/en/models",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.mvagusta.com/media/78b75b2f-9347-4ea0-b9f6-5195db5c2b36/main.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/1b69f24cc95a41f6987d5d1186fe155a51e5782a.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  }
+ ],
+ "ziyaret": {
+  "https://www.mvagusta.com/tr/en/models": "tamam"
+ }
+}

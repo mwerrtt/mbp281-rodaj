@@ -561,6 +561,9 @@ a.satir:hover { background: var(--yuzey); padding-left: var(--a2); padding-right
 .arac-foto { position: relative; aspect-ratio: 16 / 9; background: var(--yuzey-2); overflow: hidden; border-radius: var(--koseli); }
 .arac-foto img { width: 100%; height: 100%; object-fit: cover; transition: transform 600ms var(--egri), opacity 400ms var(--egri); }
 .arac-karti:hover .arac-foto img { transform: scale(1.025); }
+/* Zemini kaldırılmış üretici görseli kartta kutu zemini olmadan, taban çizgisine basar. */
+.arac-foto.uretici { aspect-ratio: 16 / 10; background: none; border-bottom: 1px solid var(--cizgi); border-radius: 0; overflow: visible; }
+.arac-foto.uretici img { object-fit: contain; }
 .arac-foto.bos { display: grid; place-items: center; color: var(--soluk); border: 1px dashed var(--cizgi-guclu); background: transparent; }
 .arac-foto.bos .ikon { width: 3rem; height: 3rem; }
 .arac-foto.bos { grid-template-rows: auto auto; align-content: center; gap: var(--a2); }
@@ -768,10 +771,44 @@ a.satir:hover { background: var(--yuzey); padding-left: var(--a2); padding-right
 }
 @keyframes sahne-gorsel { from { opacity: 0; transform: translateX(4%) scale(1.02); } }
 @keyframes sahne-metin { from { opacity: 0; transform: translateY(0.6rem); } }
+/* Üretici görseli: zemini kaldırılmış motosiklet kutusuz olarak sahneye oturur. Arkada
+   model adı ince çizgili dev harflerle durur; tekerlekler ortak taban çizgisine (görselin
+   %90,5'i) basar ve altında yumuşak bir zemin gölgesi vardır. */
+.gorsel-uretici .arac-sahne-gorsel { width: min(80%, 68rem); overflow: visible; margin-right: calc(var(--kenar) * -0.5); }
+.gorsel-uretici .arac-sahne-gorsel img { object-fit: contain; object-position: 50% 50%; -webkit-mask-image: none; mask-image: none; view-transition-name: arac-gorsel; }
+.gorsel-uretici .arac-sahne-gorsel::after { content: ""; position: absolute; left: 14%; right: 14%; bottom: 7.5%; height: 4%; z-index: -1; border-radius: 50%;
+  background: radial-gradient(closest-side, rgb(0 0 0 / 0.5), rgb(0 0 0 / 0)); }
+.gorsel-uretici .arac-sahne-gorsel { container-type: inline-size; }
+/* Arka plandaki model adı uzunluğuna göre ölçeklenir; sahnenin genişliğini aşmaz. */
+.sahne-iz { position: absolute; z-index: -2; right: 0; top: 6%; max-width: 100%; overflow: hidden; font-size: min(13rem, 15cqw); font-weight: 900; font-stretch: 125%; line-height: 0.85; letter-spacing: -0.045em;
+  color: transparent; -webkit-text-stroke: 1.5px var(--cizgi-guclu); white-space: nowrap; text-align: right; user-select: none; }
+:root[data-tema="acik"] .gorsel-uretici .arac-sahne-gorsel::after { background: radial-gradient(closest-side, rgb(0 0 0 / 0.26), rgb(0 0 0 / 0)); }
+@media (prefers-color-scheme: light) { :root:not([data-tema="koyu"]) .gorsel-uretici .arac-sahne-gorsel::after { background: radial-gradient(closest-side, rgb(0 0 0 / 0.26), rgb(0 0 0 / 0)); } }
+.katalog-onizleme .onizleme-sahne { position: relative; }
+.katalog-onizleme.uretici { grid-template-columns: minmax(0, 22rem) minmax(0, 1fr); }
+.katalog-onizleme.uretici img { object-fit: contain; background: none; border-radius: 0; }
+.katalog-onizleme.uretici .onizleme-sahne::after { content: ""; position: absolute; left: 0; right: 0; top: 90.5%; border-top: 1px solid var(--cizgi-guclu); }
+.katalog-onizleme img { transition: opacity 240ms var(--egri), transform 320ms var(--egri); }
+.katalog-onizleme.degisiyor img { opacity: 0; transform: translateX(-2.5%); }
+@media (prefers-reduced-motion: no-preference) {
+  .gorsel-uretici .sahne-iz { animation: sahne-iz 1100ms var(--egri) both; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .katalog-onizleme img { transition: none; }
+  .katalog-onizleme.degisiyor img { transform: none; }
+}
+@keyframes sahne-iz { from { opacity: 0; letter-spacing: 0.02em; } }
+.sahne-iz.iz-k { font-size: min(13rem, 21cqw); }
+.sahne-iz.iz-u { font-size: 10.5cqw; }
+.sahne-iz.iz-cu { font-size: 7.6cqw; }
+.sahne-iz.iz-en { font-size: 5.8cqw; }
+/* Model adı motosikletin üstüne bindiğinde zemin renginde ince bir kontur harfleri
+   görselden ayırır (koyu lastik üzerinde koyu yazı okunur kalır). */
+.gorsel-uretici .arac-model { paint-order: stroke fill; -webkit-text-stroke: 0.09em var(--zemin); }
 .garaj-yan { display: grid; gap: var(--a7); align-content: start; }
 .arac-foto.kucuk { aspect-ratio: 16 / 10; max-width: 24rem; margin-bottom: var(--a3); }
 .katalog-onizleme { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 14rem) minmax(0, 1fr); gap: var(--a4); align-items: center; }
-.katalog-onizleme img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: var(--koseli); background: var(--yuzey-2); }
+.katalog-onizleme img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: var(--koseli); background: var(--yuzey-2); }
 .katalog-onizleme figcaption { font-size: var(--t-1); color: var(--soluk); }
 .katalog-onizleme.bos { grid-template-columns: minmax(0, 1fr); }
 .elle-giris { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--a4); border: 0; border-top: 1px solid var(--cizgi); padding: var(--a4) 0 0; margin: 0; min-width: 0; }
@@ -1028,6 +1065,10 @@ a.satir:hover { background: var(--yuzey); padding-left: var(--a2); padding-right
   .arac-sahne { margin-top: calc(var(--a6) * -1); }
   .arac-sahne-gorsel { grid-area: 1 / 1; justify-self: stretch; width: auto; margin-inline: calc(var(--kenar) * -1); aspect-ratio: 3 / 2; }
   .arac-sahne-gorsel img { -webkit-mask-image: linear-gradient(0deg, transparent 0, #000 30%); mask-image: linear-gradient(0deg, transparent 0, #000 30%); }
+  .gorsel-uretici .arac-sahne-gorsel { width: auto; margin-inline: calc(var(--kenar) * -0.5); aspect-ratio: 16 / 10; }
+  .gorsel-uretici .arac-sahne-gorsel img { -webkit-mask-image: none; mask-image: none; }
+  .gorsel-uretici .arac-sahne-metin { margin-top: calc(var(--a3) * -1); }
+  .sahne-iz { top: 2%; }
   .arac-sahne-bos { padding: var(--a4) var(--kenar); -webkit-mask-image: none; mask-image: none; }
   .arac-sahne-metin { grid-area: 2 / 1; max-width: none; padding: 0 0 var(--a3); margin-top: calc(var(--a6) * -1); }
   .arac-sahne-alt { grid-area: 3 / 1; display: grid; }
@@ -1035,8 +1076,12 @@ a.satir:hover { background: var(--yuzey); padding-left: var(--a2); padding-right
   .arac-olcumler { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--a3) var(--a4); }
   .arac-eylemleri .dugme { flex: 1 1 12rem; justify-content: center; }
   .gorsel-atif { grid-area: 4 / 1; justify-self: start; text-align: left; }
-  .katalog-onizleme { grid-template-columns: minmax(0, 1fr); }
+  .katalog-onizleme, .katalog-onizleme.uretici { grid-template-columns: minmax(0, 1fr); }
   .elle-giris { grid-template-columns: minmax(0, 1fr); }
 }
 .kaynak-tablosu td { vertical-align: middle; }
 .kaynak-kucuk { display: inline-block; width: 6rem; height: auto; aspect-ratio: 16 / 10; object-fit: cover; vertical-align: middle; margin-right: var(--a2); border-radius: var(--koseli); }
+.kaynak-listesi { display: grid; gap: var(--a2); margin-top: var(--a3); max-width: 72ch; }
+.kaynak-listesi li { padding-left: var(--a4); position: relative; color: var(--soluk); }
+.kaynak-listesi li::before { content: ""; position: absolute; left: 0; top: 0.65em; width: 0.6rem; border-top: 1px solid var(--cizgi-guclu); }
+.tarih-hucre { white-space: nowrap; }

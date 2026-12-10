@@ -1,0 +1,621 @@
+{
+ "id": "gasgas",
+ "marka": "GasGas",
+ "site": "https://www.gasgas.com/en-int.html",
+ "kosullar": "https://www.gasgas.com/en-int/legal/imprint.html",
+ "not": null,
+ "listeler": [
+  "https://www.gasgas.com/en-int/models/motorcycles.html"
+ ],
+ "toplama": "2026-12-10",
+ "durum": "tamam",
+ "engel": [],
+ "modeller": [
+  {
+   "anahtar": "https://www.gasgas.com/en-int/models/enduro/2-stroke/ec-300-2027.html",
+   "ad": "EC 300",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": null,
+   "sayfa": "https://www.gasgas.com/en-int/models/enduro/2-stroke/ec-300-2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_GASGAS-Enduro-EC-300-MY26-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/ae8d12e1a241ce16d5e29f29b54945d4511ca4f3.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.gasgas.com/en-int/models/enduro/2-stroke/ec-300-gp-2025.html",
+   "ad": "EC 300 GP",
+   "yil": 2025,
+   "kategori": "enduro",
+   "cc": null,
+   "sayfa": "https://www.gasgas.com/en-int/models/enduro/2-stroke/ec-300-gp-2025.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_GAS-25-EC-300-GP_%23SALL_%23AEPI_%23V1.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/c822e22669a24dc5695b1bad687ea15860970418.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.gasgas.com/en-int/models/enduro/4-stroke/ec-350f-2027.html",
+   "ad": "EC 350F",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 350,
+   "sayfa": "https://www.gasgas.com/en-int/models/enduro/4-stroke/ec-350f-2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_EC-350F-MY26-90-right_%23SALL_%23AEPI_%23V3.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/28a4ab8d967ce2d9c72d09639665619e42ac2b8c.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.gasgas.com/en-int/models/motocross/kids-electric/mc-e-5-2027.html",
+   "ad": "MC-E 5",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": null,
+   "sayfa": "https://www.gasgas.com/en-int/models/motocross/kids-electric/mc-e-5-2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_gasgas-mc-e-5-2025_%23SALL_%23AEPI_%23V1.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/d740f2a38510222744dbfc0e669705f25967cc1e.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.gasgas.com/en-int/models/motocross/kids-electric/mc-e-5-2025.html",
+   "ad": "MC-E 5",
+   "yil": 2025,
+   "kategori": "enduro",
+   "cc": null,
+   "sayfa": "https://www.gasgas.com/en-int/models/motocross/kids-electric/mc-e-5-2025.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_gasgas-mc-e-5-2025_%23SALL_%23AEPI_%23V1.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/d740f2a38510222744dbfc0e669705f25967cc1e.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.gasgas.com/en-int/models/motocross/kids-electric/mc-e-3-2024.html",
+   "ad": "MC-E 3",
+   "yil": 2024,
+   "kategori": "enduro",
+   "cc": null,
+   "sayfa": "https://www.gasgas.com/en-int/models/motocross/kids-electric/mc-e-3-2024.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_MC-E3-MY23-90-right_%23SALL_%23AEPI_%23V1.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/5463097612c3300d216f713605fbc40f47f77d0e.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.gasgas.com/en-int/models/motocross/2-stroke/mc-125-2027.html",
+   "ad": "MC 125",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": null,
+   "sayfa": "https://www.gasgas.com/en-int/models/motocross/2-stroke/mc-125-2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_gasgas-motocross-mc125-my27-90-right-wty-final_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/d30d8f3ae54b3cae42451a80adb303f7aafa9866.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.gasgas.com/en-int/models/motocross/2-stroke/mc-85-19-16-2027.html",
+   "ad": "MC 85 19/16",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": null,
+   "sayfa": "https://www.gasgas.com/en-int/models/motocross/2-stroke/mc-85-19-16-2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_gasgas-motocross-mc85-my27-90-right-wty-final_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/4f6af2de9b367d81c8c668e1a50b2570210bc29d.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.gasgas.com/en-int/models/motocross/2-stroke/mc-85-17-14-2027.html",
+   "ad": "MC 85 17/14",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": null,
+   "sayfa": "https://www.gasgas.com/en-int/models/motocross/2-stroke/mc-85-17-14-2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_gasgas-motocross-mc85-my27-90-right-wty-final_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/4f6af2de9b367d81c8c668e1a50b2570210bc29d.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.gasgas.com/en-int/models/motocross/2-stroke/mc-65-2027.html",
+   "ad": "MC 65",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": null,
+   "sayfa": "https://www.gasgas.com/en-int/models/motocross/2-stroke/mc-65-2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_gasgas-motocross-mc65-my27-90-right-wty-final_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/4d3661ae4377a92984500d78a2461ed43570e635.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.gasgas.com/en-int/models/motocross/2-stroke/mc-50-2027.html",
+   "ad": "MC 50",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 50,
+   "sayfa": "https://www.gasgas.com/en-int/models/motocross/2-stroke/mc-50-2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_gasgas-motocross-mc50-my27-90-right-wty-final_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/e4df152414b7d8e5fcd9aab9385cf1d4f82d2683.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.gasgas.com/en-int/models/motocross/4-stroke/mc-450f-2027.html",
+   "ad": "MC 450F",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 450,
+   "sayfa": "https://www.gasgas.com/en-int/models/motocross/4-stroke/mc-450f-2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_gasgas-motocross-mc450f-my27-90-right-wty-final_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/caa1ed5a349fbe72d658f8083f32fa56e570cbd0.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.gasgas.com/en-int/models/motocross/4-stroke/mc-250f-2027.html",
+   "ad": "MC 250F",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": null,
+   "sayfa": "https://www.gasgas.com/en-int/models/motocross/4-stroke/mc-250f-2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_gasgas-motocross-mc250f-my27-90-right-wty-final_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/76277f433b3f1adaa58babe5c9c8661be0f2590c.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.gasgas.com/en-int/models/motocross/4-stroke/mc-450f-factory-edition2025.html",
+   "ad": "MC 450F FACTORY EDITION",
+   "yil": 2025,
+   "kategori": "enduro",
+   "cc": 450,
+   "sayfa": "https://www.gasgas.com/en-int/models/motocross/4-stroke/mc-450f-factory-edition2025.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_GASGAS-25-MC-450F-Factory-Edition_%23SALL_%23AEPI_%23V1.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/c39c19c3d7274a4589a9f717184e6a35dadf871d.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.gasgas.com/en-int/models/motocross/4-stroke/mc-250f-factory-edition2025.html",
+   "ad": "MC 250F FACTORY EDITION",
+   "yil": 2025,
+   "kategori": "enduro",
+   "cc": null,
+   "sayfa": "https://www.gasgas.com/en-int/models/motocross/4-stroke/mc-250f-factory-edition2025.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_GASGAS-25-MC-250F-Factory-Edition_%23SALL_%23AEPI_%23V1.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/e89a5e369f3fd1078dceb06df8997bb655bff60c.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.gasgas.com/en-int/models/motocross/4-stroke/mc-450f-prado-edition2025.html",
+   "ad": "MC 450F PRADO EDITION",
+   "yil": 2025,
+   "kategori": "enduro",
+   "cc": 450,
+   "sayfa": "https://www.gasgas.com/en-int/models/motocross/4-stroke/mc-450f-prado-edition2025.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_MC450F-Prado-Edition-2025-90-Right_%23SALL_%23AEPI_%23V1.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/0d18cc02344f3cbb665e6d3c25aab14fc734345e.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.gasgas.com/en-int/models/cross-country/2-stroke/ex-300-2027.html",
+   "ad": "EX 300",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 293,
+   "sayfa": "https://www.gasgas.com/en-int/models/cross-country/2-stroke/ex-300-2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_GASGAS-EX-300-MY26-90-right_%23SALL_%23AEPI_%23V1.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/e1a4abb6098bc1f6af8eb04ffa1f0b4c154f107e.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.gasgas.com/en-int/models/cross-country/4-stroke/ex-450f-2024.html",
+   "ad": "EX 450F",
+   "yil": 2024,
+   "kategori": "enduro",
+   "cc": 450,
+   "sayfa": "https://www.gasgas.com/en-int/models/cross-country/4-stroke/ex-450f-2024.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_GASGAS-EX-450F-MY24-90-right_%23SALL_%23AEPI_%23V1.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/5bcbf0a80ea550de3827b875169e934b2b38c4bc.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.gasgas.com/en-int/models/trial/txt-gp/txt-gp-250-2025.html",
+   "ad": "TXT GP 250",
+   "yil": 2025,
+   "kategori": "enduro",
+   "cc": 248,
+   "sayfa": "https://www.gasgas.com/en-int/models/trial/txt-gp/txt-gp-250-2025.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_GASGAS-2025-txt-gp-250-90-right_%23SALL_%23AEPI_%23V1.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/1b653d5c5d616c4b73fd2849e5cae3b6feced1f8.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.gasgas.com/en-int/models/trial/txt-gp/txt-gp-300-2025.html",
+   "ad": "TXT GP 300",
+   "yil": 2025,
+   "kategori": "enduro",
+   "cc": null,
+   "sayfa": "https://www.gasgas.com/en-int/models/trial/txt-gp/txt-gp-300-2025.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_GASGAS-2025-txt-gp-300-90-right_%23SALL_%23AEPI_%23V1.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/ecee11716885146726c01d8493b65403d596a02e.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.gasgas.com/en-int/models/trial/txt-racing/txt-racing-125-2025.html",
+   "ad": "TXT RACING 125",
+   "yil": 2025,
+   "kategori": "enduro",
+   "cc": 125,
+   "sayfa": "https://www.gasgas.com/en-int/models/trial/txt-racing/txt-racing-125-2025.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_GASGAS-2025-txt-racing-125-90-right_%23SALL_%23AEPI_%23V1.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/f8fe7185ff64d24f928c36222ab9d695ee430d4a.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.gasgas.com/en-int/models/trial/txt-racing/txt-racing-250-2025.html",
+   "ad": "TXT RACING 250",
+   "yil": 2025,
+   "kategori": "enduro",
+   "cc": null,
+   "sayfa": "https://www.gasgas.com/en-int/models/trial/txt-racing/txt-racing-250-2025.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_GASGAS-2025-txt-racing-250-90-right_%23SALL_%23AEPI_%23V1.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/c063c1241b565de7b35e2e635dd6c42237213418.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.gasgas.com/en-int/models/trial/txt-racing/txt-racing-280-2025.html",
+   "ad": "TXT RACING 280",
+   "yil": 2025,
+   "kategori": "enduro",
+   "cc": null,
+   "sayfa": "https://www.gasgas.com/en-int/models/trial/txt-racing/txt-racing-280-2025.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_txt-racing-280-90-right-my25_%23SALL_%23AEPI_%23V1.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/ce9933ec9188d6e7e70f31fd241200ade64a85da.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.gasgas.com/en-int/models/trial/txt-racing/txt-racing-300-2025.html",
+   "ad": "TXT RACING 300",
+   "yil": 2025,
+   "kategori": "enduro",
+   "cc": 294,
+   "sayfa": "https://www.gasgas.com/en-int/models/trial/txt-racing/txt-racing-300-2025.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_GASGAS-2025-txt-racing-300-90-right_%23SALL_%23AEPI_%23V1.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/8f763fa0652fd29d3846b9094822421caac7b03f.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.gasgas.com/en-int/models/travel/es-700-2024.html",
+   "ad": "ES 700",
+   "yil": 2024,
+   "kategori": "enduro",
+   "cc": 693,
+   "sayfa": "https://www.gasgas.com/en-int/models/travel/es-700-2024.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_ES-700-MY22-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/b2545b18e1a2bd1f41119f60f25d9fac1bd487c9.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.gasgas.com/en-int/models/supermoto/sm-700-2024.html",
+   "ad": "SM 700",
+   "yil": 2024,
+   "kategori": "enduro",
+   "cc": null,
+   "sayfa": "https://www.gasgas.com/en-int/models/supermoto/sm-700-2024.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_SM-700-MY22-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/e8f66b9084edec23545d3eb8713521d6ad4c091f.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.gasgas.com/en-int/models/electric/kids-motocross/mc-e-5-2027.html",
+   "ad": "MC-E 5",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": null,
+   "sayfa": "https://www.gasgas.com/en-int/models/electric/kids-motocross/mc-e-5-2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_gasgas-mc-e-5-2025_%23SALL_%23AEPI_%23V1.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/d740f2a38510222744dbfc0e669705f25967cc1e.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.gasgas.com/en-int/models/electric/kids-motocross/mc-e-2-2027.html",
+   "ad": "MC-E 2",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": null,
+   "sayfa": "https://www.gasgas.com/en-int/models/electric/kids-motocross/mc-e-2-2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_MCE2-MY24-90-right_%23SALL_%23AEPI_%23V1.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/74da777f64ac2cde1fa50b12bf02714ecbf84b7a.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.gasgas.com/en-int/models/electric/kids-motocross/mc-e-2-12-2027.html",
+   "ad": "MC-E 2.12",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": null,
+   "sayfa": "https://www.gasgas.com/en-int/models/electric/kids-motocross/mc-e-2-12-2027.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_GASGAS-Electric-MC-E-2-12-MY27-90-right-warranty_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/0fd2a325054d1f5ac54515153c6e16bdfca016ae.png",
+     "indirildi": true,
+     "tur": "image/png"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.gasgas.com/en-int/models/electric/kids-motocross/mc-e-5-2025.html",
+   "ad": "MC-E 5",
+   "yil": 2025,
+   "kategori": "enduro",
+   "cc": null,
+   "sayfa": "https://www.gasgas.com/en-int/models/electric/kids-motocross/mc-e-5-2025.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_gasgas-mc-e-5-2025_%23SALL_%23AEPI_%23V1.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/d740f2a38510222744dbfc0e669705f25967cc1e.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.gasgas.com/en-int/models/electric/kids-motocross/mc-e-3-2024.html",
+   "ad": "MC-E 3",
+   "yil": 2024,
+   "kategori": "enduro",
+   "cc": null,
+   "sayfa": "https://www.gasgas.com/en-int/models/electric/kids-motocross/mc-e-3-2024.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_MC-E3-MY23-90-right_%23SALL_%23AEPI_%23V1.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/5463097612c3300d216f713605fbc40f47f77d0e.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.gasgas.com/en-int/models/electric/kids-balance-bikes/mc-e-1-12-2023.html",
+   "ad": "MC-E 1.12",
+   "yil": 2023,
+   "kategori": "enduro",
+   "cc": null,
+   "sayfa": "https://www.gasgas.com/en-int/models/electric/kids-balance-bikes/mc-e-1-12-2023.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_GASGAS-MC-E-112-MY23-90-right_%23SALL_%23AEPI_%23V2.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/71d333aecc4bdcc13d6e1c45f1a086d592ba0cea.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  }
+ ],
+ "ziyaret": {
+  "https://www.gasgas.com/en-int/models/motorcycles.html": "tamam",
+  "https://www.gasgas.com/en-int/models/enduro/2-stroke/ec-300-2027.html": "tamam",
+  "https://www.gasgas.com/en-int/models/enduro/2-stroke/ec-300-gp-2025.html": "tamam",
+  "https://www.gasgas.com/en-int/models/enduro/4-stroke/ec-350f-2027.html": "tamam",
+  "https://www.gasgas.com/en-int/models/motocross/kids-electric/mc-e-5-2027.html": "tamam",
+  "https://www.gasgas.com/en-int/models/motocross/kids-electric/mc-e-5-2025.html": "tamam",
+  "https://www.gasgas.com/en-int/models/motocross/kids-electric/mc-e-3-2024.html": "tamam",
+  "https://www.gasgas.com/en-int/models/motocross/2-stroke/mc-125-2027.html": "tamam",
+  "https://www.gasgas.com/en-int/models/motocross/2-stroke/mc-85-19-16-2027.html": "tamam",
+  "https://www.gasgas.com/en-int/models/motocross/2-stroke/mc-85-17-14-2027.html": "tamam",
+  "https://www.gasgas.com/en-int/models/motocross/2-stroke/mc-65-2027.html": "tamam",
+  "https://www.gasgas.com/en-int/models/motocross/2-stroke/mc-50-2027.html": "tamam",
+  "https://www.gasgas.com/en-int/models/motocross/4-stroke/mc-450f-2027.html": "tamam",
+  "https://www.gasgas.com/en-int/models/motocross/4-stroke/mc-250f-2027.html": "tamam",
+  "https://www.gasgas.com/en-int/models/motocross/4-stroke/mc-450f-factory-edition2025.html": "tamam",
+  "https://www.gasgas.com/en-int/models/motocross/4-stroke/mc-250f-factory-edition2025.html": "tamam",
+  "https://www.gasgas.com/en-int/models/motocross/4-stroke/mc-450f-prado-edition2025.html": "tamam",
+  "https://www.gasgas.com/en-int/models/cross-country/2-stroke/ex-300-2027.html": "tamam",
+  "https://www.gasgas.com/en-int/models/cross-country/4-stroke/ex-450f-2024.html": "tamam",
+  "https://www.gasgas.com/en-int/models/trial/txt-gp/txt-gp-250-2025.html": "tamam",
+  "https://www.gasgas.com/en-int/models/trial/txt-gp/txt-gp-300-2025.html": "tamam",
+  "https://www.gasgas.com/en-int/models/trial/txt-racing/txt-racing-125-2025.html": "tamam",
+  "https://www.gasgas.com/en-int/models/trial/txt-racing/txt-racing-250-2025.html": "tamam",
+  "https://www.gasgas.com/en-int/models/trial/txt-racing/txt-racing-280-2025.html": "tamam",
+  "https://www.gasgas.com/en-int/models/trial/txt-racing/txt-racing-300-2025.html": "tamam",
+  "https://www.gasgas.com/en-int/models/travel/es-700-2024.html": "tamam",
+  "https://www.gasgas.com/en-int/models/supermoto/sm-700-2024.html": "tamam",
+  "https://www.gasgas.com/en-int/models/electric/kids-motocross/mc-e-5-2027.html": "tamam",
+  "https://www.gasgas.com/en-int/models/electric/kids-motocross/mc-e-2-2027.html": "tamam",
+  "https://www.gasgas.com/en-int/models/electric/kids-motocross/mc-e-2-12-2027.html": "tamam",
+  "https://www.gasgas.com/en-int/models/electric/kids-motocross/mc-e-5-2025.html": "tamam",
+  "https://www.gasgas.com/en-int/models/electric/kids-motocross/mc-e-3-2024.html": "tamam",
+  "https://www.gasgas.com/en-int/models/electric/kids-balance-bikes/mc-e-1-12-2023.html": "tamam"
+ }
+}

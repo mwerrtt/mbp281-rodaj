@@ -1,0 +1,1398 @@
+{
+ "id": "ktm",
+ "marka": "KTM",
+ "site": "https://www.ktm.com/en-int.html",
+ "kosullar": "https://www.ktm.com/en-int/legal/imprint.html",
+ "not": null,
+ "listeler": [
+  "https://www.ktm.com/en-int/models/naked-bike.html",
+  "https://www.ktm.com/en-int/models/supersport.html",
+  "https://www.ktm.com/en-int/models/sports-tourer.html",
+  "https://www.ktm.com/en-int/models/adventure.html",
+  "https://www.ktm.com/en-int/models/supermoto.html",
+  "https://www.ktm.com/en-int/models/dual-sport.html",
+  "https://www.ktm.com/en-int/models/enduro.html"
+ ],
+ "toplama": "2026-12-10",
+ "durum": "tamam",
+ "engel": [],
+ "modeller": [
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/naked-bike/2027-ktm-1390-superdukerevo.html",
+   "ad": "1390 Super Duke R EVO",
+   "yil": 2027,
+   "kategori": "naked",
+   "cc": 1350,
+   "sayfa": "https://www.ktm.com/en-int/models/naked-bike/2027-ktm-1390-superdukerevo.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_ktm-my27-1390-super-duke-r-evo-right-side-view-pmw-logo_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/9b191029e94e7ba270685b74c6b841203ff86b17.png",
+     "indirildi": true
+    },
+    {
+     "renk": "Siyah",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_ktm-my27-1390-super-duke-r-evo-right-side-black-pmw-logo_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/858f4853a7d778b1e5eb9bc335504b08870b48a4.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/naked-bike/2027-ktm-1390-superduker.html",
+   "ad": "1390 Super Duke R",
+   "yil": 2027,
+   "kategori": "naked",
+   "cc": 1350,
+   "sayfa": "https://www.ktm.com/en-int/models/naked-bike/2027-ktm-1390-superduker.html",
+   "gorseller": [
+    {
+     "renk": "Siyah",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_ktm-my27-1390-super-duke-r-right-side-black-pmw-logo_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/1d4f1a8ee9a0e3cef2b939440a2cc87e6a73d26a.png",
+     "indirildi": true
+    },
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_ktm-my27-1390-super-duke-r-right-side-view-pmw-logo_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/87bc97411f16cd339467f5cda380ded8fa4ee769.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/naked-bike/2027-ktm-990-duker.html",
+   "ad": "990 Duke R",
+   "yil": 2027,
+   "kategori": "naked",
+   "cc": 947,
+   "sayfa": "https://www.ktm.com/en-int/models/naked-bike/2027-ktm-990-duker.html",
+   "gorseller": [
+    {
+     "renk": "Beyaz",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-2026-naked-bikes-990-duke-r-right-side-view-new_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/1c8507099ab00ede2d10bf6425a505136dff9b06.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/naked-bike/2027-ktm-990-duke.html",
+   "ad": "990 Duke",
+   "yil": 2027,
+   "kategori": "naked",
+   "cc": 947,
+   "sayfa": "https://www.ktm.com/en-int/models/naked-bike/2027-ktm-990-duke.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-2026-naked-bikes-990-duke-right-side-view-new_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/319bdef487ffa88ebfa068d5bab526d0fd5d055f.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/naked-bike/2027-ktm-790-duke.html",
+   "ad": "790 Duke",
+   "yil": 2027,
+   "kategori": "naked",
+   "cc": 799,
+   "sayfa": "https://www.ktm.com/en-int/models/naked-bike/2027-ktm-790-duke.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-naked-bikes-my27-790-duke-orange-right-side-view_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/62ea7752977732057555f7ac4a665efb4edb3507.png",
+     "indirildi": true
+    },
+    {
+     "renk": "Siyah",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-naked-bikes-my27-790-duke-right-side-view_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/679f10cf5c8dda18bf3e2bddb9f6a0a86e77bc58.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/naked-bike/2027-ktm-390-duke.html",
+   "ad": "390 Duke",
+   "yil": 2027,
+   "kategori": "naked",
+   "cc": 399,
+   "sayfa": "https://www.ktm.com/en-int/models/naked-bike/2027-ktm-390-duke.html",
+   "gorseller": [
+    {
+     "renk": "Siyah",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_ktm-naked-my27-duke-390-black-90-right-wty_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/8082ac3039e8a9b3d930f9540d6428f2b6463c80.png",
+     "indirildi": true
+    },
+    {
+     "renk": "Mavi",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_ktm-naked-my27-duke-390-blue-90-right-wty_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/67c5dea01726a829acd1caeb41d53f5d6350c89b.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/naked-bike/2027-ktm-250-duke.html",
+   "ad": "250 Duke",
+   "yil": 2027,
+   "kategori": "naked",
+   "cc": 249,
+   "sayfa": "https://www.ktm.com/en-int/models/naked-bike/2027-ktm-250-duke.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-Duke-250-MY27-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/174be430400be783bbede2bfabf72f913d435c0d.png",
+     "indirildi": true
+    },
+    {
+     "renk": "Gri",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-Duke-250-MY27-90-right-grey_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/5e36f21be200c181e03c9a3836e2eb4d6055a856.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/naked-bike/2027-ktm-125-duke.html",
+   "ad": "125 Duke",
+   "yil": 2027,
+   "kategori": "naked",
+   "cc": 125,
+   "sayfa": "https://www.ktm.com/en-int/models/naked-bike/2027-ktm-125-duke.html",
+   "gorseller": [
+    {
+     "renk": "Siyah",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-Duke-125-MY27-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/da22408b177df37d4dcc07a0a4de4435d7d0a4a1.png",
+     "indirildi": true
+    },
+    {
+     "renk": "Mavi",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-Duke-125-MY27-90-right-blue_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/44bb8978d97a9f7750b8df42e413acba5e715d14.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/naked-bike/2026-ktm-1390-superdukerrtrack.html",
+   "ad": "1390 Super Duke RR TRACK",
+   "yil": 2026,
+   "kategori": "naked",
+   "cc": 1350,
+   "sayfa": "https://www.ktm.com/en-int/models/naked-bike/2026-ktm-1390-superdukerrtrack.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-naked-bikes-super-duke-rr--track-studio-right-side-view_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/e5b1f0c20e83ee0ae1e9c7f9f3e36a32feade7aa.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/naked-bike/2026-ktm-1390-superdukerr.html",
+   "ad": "1390 Super Duke RR",
+   "yil": 2026,
+   "kategori": "naked",
+   "cc": 1350,
+   "sayfa": "https://www.ktm.com/en-int/models/naked-bike/2026-ktm-1390-superdukerr.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-naked-bikes-super-duke-rr-studio-right-side-view-pmw-logo_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/c6a5f99c706275e10fe528aa108094252ae72215.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/naked-bike/2026-ktm-990-duker.html",
+   "ad": "990 Duke R",
+   "yil": 2026,
+   "kategori": "naked",
+   "cc": 947,
+   "sayfa": "https://www.ktm.com/en-int/models/naked-bike/2026-ktm-990-duker.html",
+   "gorseller": [
+    {
+     "renk": "Beyaz",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_ktm-naked-990-duker-right-side-view-studio-image-logo_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/6644f7c0d99cd7efc2fd0addba39440d09a43ae1.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/naked-bike/2026-ktm-390-duke.html",
+   "ad": "390 Duke",
+   "yil": 2026,
+   "kategori": "naked",
+   "cc": 399,
+   "sayfa": "https://www.ktm.com/en-int/models/naked-bike/2026-ktm-390-duke.html",
+   "gorseller": [
+    {
+     "renk": "Siyah",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-naked-390-duke-black-right-side-studio-pmw-logo_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/0ff4dfa021a2858b123516eb20552b3c2d4c68e6.png",
+     "indirildi": true
+    },
+    {
+     "renk": "Mavi",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-2026-naked-bikes-390-duke-blue-right-front-view_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/98700859239f7b2bbb4fa73a5fbc7ade5ec0fdbc.png",
+     "indirildi": true
+    },
+    {
+     "renk": "Mavi",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-naked-390-duke-blue-right-side-studio-pmw-logo_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/083a4f4f072e82fb40d2b79bb0c28d0342723f67.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/naked-bike/2026-ktm-250-duke.html",
+   "ad": "250 Duke",
+   "yil": 2026,
+   "kategori": "naked",
+   "cc": 249,
+   "sayfa": "https://www.ktm.com/en-int/models/naked-bike/2026-ktm-250-duke.html",
+   "gorseller": [
+    {
+     "renk": "Siyah",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-2026-naked-bikes-250-duke-black-right-side-view_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/2cec8f6f7beb8a0c4b8ff53e8c7f66ea8ade3f07.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/naked-bike/2026-ktm-200-duke.html",
+   "ad": "200 Duke",
+   "yil": 2026,
+   "kategori": "naked",
+   "cc": 200,
+   "sayfa": "https://www.ktm.com/en-int/models/naked-bike/2026-ktm-200-duke.html",
+   "gorseller": [
+    {
+     "renk": "Koyu gri",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-2026-naked-bikes-200-duke-dark-grey-right-side-view_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/0884794f68861336ba3464b4ecd8087760d8a5db.png",
+     "indirildi": true
+    },
+    {
+     "renk": "Mavi",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-naked-bikes-200-duke--blue-right-side-view-studio-image_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/1f5666f86ce8517a9fe00f3b2fb77e3cdb5b61c7.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/naked-bike/2026-ktm-125-duke.html",
+   "ad": "125 Duke",
+   "yil": 2026,
+   "kategori": "naked",
+   "cc": 125,
+   "sayfa": "https://www.ktm.com/en-int/models/naked-bike/2026-ktm-125-duke.html",
+   "gorseller": [
+    {
+     "renk": "Mavi",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-2026-naked-bikes-125-duke-blue-right-side-view_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/454c2a18ffab4b3196d0c4262465e1d1fe6a4e6c.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/supersport/2027-ktm-990-rc-rtrack.html",
+   "ad": "990 RC R Track",
+   "yil": 2027,
+   "kategori": "spor",
+   "cc": 947,
+   "sayfa": "https://www.ktm.com/en-int/models/supersport/2027-ktm-990-rc-rtrack.html",
+   "gorseller": [
+    {
+     "renk": "Beyaz",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-supersport-my26-990-rcr-track-right-side-view_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/89b8801971d9aa1bf537eb803ae6b95dc89801ad.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/supersport/2027-ktm-990-rc-r.html",
+   "ad": "990 RC R",
+   "yil": 2027,
+   "kategori": "spor",
+   "cc": 947,
+   "sayfa": "https://www.ktm.com/en-int/models/supersport/2027-ktm-990-rc-r.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-supersport-990-rcr-right-side-studio-image-eu-logo_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/d5f0c4fa8c52473a7c893bb8e33663852f72504b.png",
+     "indirildi": true
+    },
+    {
+     "renk": "Siyah",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-supersport-990-rcr-black-right-side-view-logo_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/b538e571771e1c88e563802faad0b55f0f34ba34.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/supersport/2024-ktm-rc-8c.html",
+   "ad": "RC 8C",
+   "yil": 2024,
+   "kategori": "spor",
+   "cc": 889,
+   "sayfa": "https://www.ktm.com/en-int/models/supersport/2024-ktm-rc-8c.html",
+   "gorseller": [
+    {
+     "renk": "Siyah",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_MY24-KTM-RC8C-90-degree-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/b9af4c1a459674cb822b8c08daa81beed657a91c.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/supersport/2024-ktm-rc-390.html",
+   "ad": "RC 390",
+   "yil": 2024,
+   "kategori": "spor",
+   "cc": 373,
+   "sayfa": "https://www.ktm.com/en-int/models/supersport/2024-ktm-rc-390.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_MY24-KTM-RC-390-STUDIO-EU-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/98045b3f62f85d3c680ccdad91cfa2895c9c84a0.png",
+     "indirildi": true
+    },
+    {
+     "renk": "Mavi",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_MY24-KTM-RC-390-STUDIO-BLUE-EU-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/be78a4e59a1ba1e47f705572ee741a65629b9f3a.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/supersport/2024-ktm-rc-200.html",
+   "ad": "RC 200",
+   "yil": 2024,
+   "kategori": "spor",
+   "cc": 200,
+   "sayfa": "https://www.ktm.com/en-int/models/supersport/2024-ktm-rc-200.html",
+   "gorseller": [
+    {
+     "renk": "Mavi",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_MY24-KTM-RC-200-blue-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/c887b2ae86274f6c3789c3f7b6f5b4b8a2bd6187.png",
+     "indirildi": true
+    },
+    {
+     "renk": "Siyah",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_MY24-KTM-RC-200-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/0d4fe2f4192d321a7f2e210479655c36ae208d6d.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/supersport/2024-ktm-rc-125.html",
+   "ad": "RC 125",
+   "yil": 2024,
+   "kategori": "spor",
+   "cc": 125,
+   "sayfa": "https://www.ktm.com/en-int/models/supersport/2024-ktm-rc-125.html",
+   "gorseller": [
+    {
+     "renk": "Mavi",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_MY24-KTM-RC-125-STUDIO-EU-blue-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/7a3417043d7d3d6751ad61bc61167998af17298d.png",
+     "indirildi": true
+    },
+    {
+     "renk": "Siyah",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_MY24-KTM-RC-125-STUDIO-EU-black-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/3707eced8135eece200de651fb49f16b02a11715.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/sports-tourer/2027-ktm-1390-superdukegtevo.html",
+   "ad": "1390 Super Duke GT EVO",
+   "yil": 2027,
+   "kategori": "spor_touring",
+   "cc": 1350,
+   "sayfa": "https://www.ktm.com/en-int/models/sports-tourer/2027-ktm-1390-superdukegtevo.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_ktm-my27-1390-super-duke-gt-gtevo-right-side-view-pmw-logo_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/552396e107fadaca22bdb4691c290e9bc995d867.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/sports-tourer/2027-ktm-1390-superdukegt.html",
+   "ad": "1390 Super Duke GT",
+   "yil": 2027,
+   "kategori": "spor_touring",
+   "cc": 1350,
+   "sayfa": "https://www.ktm.com/en-int/models/sports-tourer/2027-ktm-1390-superdukegt.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_ktm-my27-1390-super-duke-gt-gtevo-right-side-view-pmw-logo_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/552396e107fadaca22bdb4691c290e9bc995d867.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/sports-tourer/2027-ktm-890-smt.html",
+   "ad": "890 SMT",
+   "yil": 2027,
+   "kategori": "spor_touring",
+   "cc": 889,
+   "sayfa": "https://www.ktm.com/en-int/models/sports-tourer/2027-ktm-890-smt.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-my26-sports-tourer-890-smt-right-side-view-studio_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/49e23199f2c329e13911895c3f3bd35c774ff2d0.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/adventure/2027-ktm-890-adventurer.html",
+   "ad": "890 Adventure R",
+   "yil": 2027,
+   "kategori": "adventure",
+   "cc": 889,
+   "sayfa": "https://www.ktm.com/en-int/models/adventure/2027-ktm-890-adventurer.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_ktm-adventure-my27-adventure-890-r-90-right-wty_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/7f644537c9098c7583bdc1f6a72292e6f75fa47e.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/adventure/2027-ktm-690-rally.html",
+   "ad": "690 RALLY",
+   "yil": 2027,
+   "kategori": "adventure",
+   "cc": 693,
+   "sayfa": "https://www.ktm.com/en-int/models/adventure/2027-ktm-690-rally.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-adventure-my27-690-rally-right-side-view-logo_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/0672c38d81aac399c2084966aba816d974baca7a.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/adventure/2027-ktm-790-adventure.html",
+   "ad": "790 Adventure",
+   "yil": 2027,
+   "kategori": "adventure",
+   "cc": 799,
+   "sayfa": "https://www.ktm.com/en-int/models/adventure/2027-ktm-790-adventure.html",
+   "gorseller": [
+    {
+     "renk": "Siyah",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_ktm-my27-790-adventure-black-right-side--pmw-logo_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/5e480a1392df8119796cc5385703f8e1fa50d763.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/adventure/2027-ktm-450-rallyreplica.html",
+   "ad": "450 RALLY REPLICA",
+   "yil": 2027,
+   "kategori": "adventure",
+   "cc": 449,
+   "sayfa": "https://www.ktm.com/en-int/models/adventure/2027-ktm-450-rallyreplica.html",
+   "gorseller": [
+    {
+     "renk": "Beyaz",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_MY27-KTM-450-rally-replica-right-side-studio-view_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/61e05759d93e602798e1d84f6927b5f561c3256e.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/adventure/2027-ktm-390-adventurer.html",
+   "ad": "390 Adventure R",
+   "yil": 2027,
+   "kategori": "adventure",
+   "cc": 399,
+   "sayfa": "https://www.ktm.com/en-int/models/adventure/2027-ktm-390-adventurer.html",
+   "gorseller": [
+    {
+     "renk": "Siyah",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-adventure-my27-390-adventure-r-90-right-side-view-warranty_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/d57d49acafb1a2663e8c7fc76b49e47b5a8039bf.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/adventure/2027-ktm-390-adventurex.html",
+   "ad": "390 Adventure X",
+   "yil": 2027,
+   "kategori": "adventure",
+   "cc": 399,
+   "sayfa": "https://www.ktm.com/en-int/models/adventure/2027-ktm-390-adventurex.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_ktm-adventure-my27-390-adventure-x-90-right-orange-wty_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/9061f3d3f9eac525a244de9d3ccaeeff98d9b789.png",
+     "indirildi": true
+    },
+    {
+     "renk": "Siyah",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_ktm-adventure-my27-390-adventure-x-90-right-black-wty_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/0867481bb9e2e814b8a806e2fda945ef70d7c186.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/adventure/2026-ktm-1390-superadventuresevo.html",
+   "ad": "1390 Super Adventure S EVO",
+   "yil": 2026,
+   "kategori": "adventure",
+   "cc": 1350,
+   "sayfa": "https://www.ktm.com/en-int/models/adventure/2026-ktm-1390-superadventuresevo.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-my26-1390-super-adventure-s-evo-orange-pmw-logo_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/2ce16f29813ecec83ddeebed82045173abd6f898.png",
+     "indirildi": true
+    },
+    {
+     "renk": "Siyah",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-1390-super-adventure-s-evo--eu-black-right-side-view_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/0a65bbd873f927e55ae57e8a3dc6f95a1793d7e5.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/adventure/2026-ktm-1390-superadventures.html",
+   "ad": "1390 Super Adventure S",
+   "yil": 2026,
+   "kategori": "adventure",
+   "cc": 1350,
+   "sayfa": "https://www.ktm.com/en-int/models/adventure/2026-ktm-1390-superadventures.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-my26-1390-super-adventure-s-orange-pmw-logo_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/5e44e9a3a0b3fab5ded29c6e5c646f9c1b7d91e9.png",
+     "indirildi": true
+    },
+    {
+     "renk": "Siyah",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_MY25-KTM-1390-Super-Adventure-S-Black-EU-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/4e687f506d958ee238c82e9e712cdc21b8965b12.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/adventure/2026-ktm-1390-superadventurer.html",
+   "ad": "1390 Super Adventure R",
+   "yil": 2026,
+   "kategori": "adventure",
+   "cc": 1350,
+   "sayfa": "https://www.ktm.com/en-int/models/adventure/2026-ktm-1390-superadventurer.html",
+   "gorseller": [
+    {
+     "renk": "Mavi",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-travel-bikes-1390-super-adventure-r-eu-dakar-winner-logo4_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/31e18cdcf64dd3dcc3aaac89270dfb0488a22ba2.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/adventure/2026-ktm-890-adventurerrally.html",
+   "ad": "890 Adventure R Rally",
+   "yil": 2026,
+   "kategori": "adventure",
+   "cc": 889,
+   "sayfa": "https://www.ktm.com/en-int/models/adventure/2026-ktm-890-adventurerrally.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-travel-890-adventure-r-rally-right-side-view-eu_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/65f0981302d2385431d247e355dddbdc9e57ed20.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/adventure/2026-ktm-390-adventurer.html",
+   "ad": "390 Adventure R",
+   "yil": 2026,
+   "kategori": "adventure",
+   "cc": 399,
+   "sayfa": "https://www.ktm.com/en-int/models/adventure/2026-ktm-390-adventurer.html",
+   "gorseller": [
+    {
+     "renk": "Beyaz",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-my26-390-adventure-r-right-side-view-pmw-logo_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/1d178ce47017bd0130d07223b14a1152d111a149.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/adventure/2026-ktm-390-adventurex.html",
+   "ad": "390 Adventure X",
+   "yil": 2026,
+   "kategori": "adventure",
+   "cc": 399,
+   "sayfa": "https://www.ktm.com/en-int/models/adventure/2026-ktm-390-adventurex.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-my26-390-adventure-x-right-side-view-pmw-logo_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/918c7fbe2c9fc728e87d94bf7f86e92023c8b1e5.png",
+     "indirildi": true
+    },
+    {
+     "renk": "Beyaz",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_Travel-KTM-2025-390-adventure-x-white-us-right-side-view-studio-image_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/fbf605f22a4e66f23642e6918294dc70bfbb52f1.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/adventure/2025-ktm-250-adventure.html",
+   "ad": "250 Adventure",
+   "yil": 2025,
+   "kategori": "adventure",
+   "cc": 249,
+   "sayfa": "https://www.ktm.com/en-int/models/adventure/2025-ktm-250-adventure.html",
+   "gorseller": [
+    {
+     "renk": "Beyaz",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_Travel-KTM-2025-250-adventure-white-right-side-view_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/675355961d722da914db5e06e8cacf261c7a434f.png",
+     "indirildi": true
+    },
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_Travel-KTM-2025-250-adventure-orange-right-side-view_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/42a941ec3f9a2889f2376436eec9f77264e0ffe3.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/supermoto/2027-ktm-690-smcr.html",
+   "ad": "690 SMC R",
+   "yil": 2027,
+   "kategori": "supermoto",
+   "cc": 693,
+   "sayfa": "https://www.ktm.com/en-int/models/supermoto/2027-ktm-690-smcr.html",
+   "gorseller": [
+    {
+     "renk": "Mavi",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-supermoto-690-smc--r-right-side-studio-pmw-logo_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/f92d243e5cb91f4eb0cba724140abcdd78580fc7.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/supermoto/2027-ktm-390-smcr.html",
+   "ad": "390 SMC R",
+   "yil": 2027,
+   "kategori": "supermoto",
+   "cc": 399,
+   "sayfa": "https://www.ktm.com/en-int/models/supermoto/2027-ktm-390-smcr.html",
+   "gorseller": [
+    {
+     "renk": "Siyah",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-supermoto-2027-390-smc-r-side-view-warranty_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/0c0c3c34d0f138ce65e1e649186e03ebd31a9dae.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/supermoto/2027-ktm-125-smc.html",
+   "ad": "125 SMC",
+   "yil": 2027,
+   "kategori": "supermoto",
+   "cc": 125,
+   "sayfa": "https://www.ktm.com/en-int/models/supermoto/2027-ktm-125-smc.html",
+   "gorseller": [
+    {
+     "renk": "Siyah",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_ktm-supermoto-my27-smc-125-90-right-wty_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/59204507c4ebb18968829fd5936b2fc5035e5a62.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/supermoto/2027-ktm-450-smr.html",
+   "ad": "450 SMR",
+   "yil": 2027,
+   "kategori": "supermoto",
+   "cc": 450,
+   "sayfa": "https://www.ktm.com/en-int/models/supermoto/2027-ktm-450-smr.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_ktm-supermoto-smr-450-my27-90-right-warranty_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/cd59123e23785b06d157a5e7996c625cb8374ed3.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/supermoto/2026-ktm-390-smcr.html",
+   "ad": "390 SMC R",
+   "yil": 2026,
+   "kategori": "supermoto",
+   "cc": 399,
+   "sayfa": "https://www.ktm.com/en-int/models/supermoto/2026-ktm-390-smcr.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-supermoto-390-smc--r-right-side-studio-pmw-logo_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/a01499041bbeeda77114884b029d426ef5fd2f27.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/supermoto/2026-ktm-125-smcr.html",
+   "ad": "125 SMC R",
+   "yil": 2026,
+   "kategori": "supermoto",
+   "cc": 125,
+   "sayfa": "https://www.ktm.com/en-int/models/supermoto/2026-ktm-125-smcr.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-supermoto-125-smc--r-right-side-studio-pmw-logo_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/081adf036b8024f570777e8a782ff2e9bf15f24c.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/dual-sport/2027-ktm-690-enduror.html",
+   "ad": "690 Enduro R",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 693,
+   "sayfa": "https://www.ktm.com/en-int/models/dual-sport/2027-ktm-690-enduror.html",
+   "gorseller": [
+    {
+     "renk": "Beyaz",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-dual-sport-690-enduro-r-right-side-studio-pmw-logo_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/f78edcd8faa94b75bc4fa2f9535ab934f4e62d3d.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/dual-sport/2027-ktm-390-enduror.html",
+   "ad": "390 Enduro R",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 399,
+   "sayfa": "https://www.ktm.com/en-int/models/dual-sport/2027-ktm-390-enduror.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-dual-sport-2027-390-enduro-r-right-side-studio-warranty_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/6a2ce921c540d3b3eb02eda8a46433853d2ecb84.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/dual-sport/2027-ktm-125-enduro.html",
+   "ad": "125 Enduro",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 125,
+   "sayfa": "https://www.ktm.com/en-int/models/dual-sport/2027-ktm-125-enduro.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_ktm-dualsport-my27-enduro-125-90-right-wty_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/e3943b8f1980198067d5cabbcaa2fdc320fab3b1.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/dual-sport/2027-ktm-500-excf6days.html",
+   "ad": "500 EXC-F 6DAYS",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 511,
+   "sayfa": "https://www.ktm.com/en-int/models/dual-sport/2027-ktm-500-excf6days.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM--dual-sport-my27-500-excf-6days-right-side-pmw-logo-us_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/2aa770e8ba869d5b3ce8cc8270cdb134dc5a31a0.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/dual-sport/2027-ktm-500-excf.html",
+   "ad": "500 EXC-F",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 511,
+   "sayfa": "https://www.ktm.com/en-int/models/dual-sport/2027-ktm-500-excf.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM--dual-sport-my27-500-excf-right-side-pmw-logo-us_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/9ee7f392b6d484c115ad374dcad21cc10dfb135e.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/dual-sport/2027-ktm-350-excf.html",
+   "ad": "350 EXC-F",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 350,
+   "sayfa": "https://www.ktm.com/en-int/models/dual-sport/2027-ktm-350-excf.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM--dual-sport-my27-350-excf-right-side-pmw-logo-us_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/3fc8688cc2fed32c15353e68f8d3b6cfcb39221d.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/dual-sport/2026-ktm-390-enduror.html",
+   "ad": "390 Enduro R",
+   "yil": 2026,
+   "kategori": "enduro",
+   "cc": 399,
+   "sayfa": "https://www.ktm.com/en-int/models/dual-sport/2026-ktm-390-enduror.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-dual-sport-390-enduro-r-right-side-studio-pmw-logo_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/0ee4b4eccbc4ebf8b9adf96093d130195000057e.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/dual-sport/2026-ktm-125-enduror.html",
+   "ad": "125 Enduro R",
+   "yil": 2026,
+   "kategori": "enduro",
+   "cc": 125,
+   "sayfa": "https://www.ktm.com/en-int/models/dual-sport/2026-ktm-125-enduror.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-dual-sport-125-enduro-r-right-side-studio-pmw-logo_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/18083fb7db5e4659ae23dcd486e717b37015cb3d.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/enduro/2-stroke/2027-ktm-300-exc6days.html",
+   "ad": "300 EXC 6DAYS",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 293,
+   "sayfa": "https://www.ktm.com/en-int/models/enduro/2-stroke/2027-ktm-300-exc6days.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-Enduro-2-stroke-300-EXC-6-Days-MY27-90-right_%23SALL_%23AEPI_%23V1.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/c16ba0ceb9d3eab9aa3899ebb2d7c0a1544bdda3.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/enduro/2-stroke/2027-ktm-300-exchardenduro.html",
+   "ad": "300 EXC HARDENDURO",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 293,
+   "sayfa": "https://www.ktm.com/en-int/models/enduro/2-stroke/2027-ktm-300-exchardenduro.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-MY27-enduro-300-exc-hardenduro-right-side-view-logo_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/7224478c99d68d5e16767cb5302531bf967676a2.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/enduro/2-stroke/2027-ktm-300-exc.html",
+   "ad": "300 EXC",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 293,
+   "sayfa": "https://www.ktm.com/en-int/models/enduro/2-stroke/2027-ktm-300-exc.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-Enduro-2-stroke-300-EXC-MY27-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/1e7b10306081962c63603f6819eddabbc03bf159.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/enduro/2-stroke/2027-ktm-300-xc-whardenduro.html",
+   "ad": "300 XC-W HARDENDURO",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 293,
+   "sayfa": "https://www.ktm.com/en-int/models/enduro/2-stroke/2027-ktm-300-xc-whardenduro.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-MY27-enduro-300-xc-w-hardenduro-right-side-view-pmw_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/ec36f413af339ee9343b77652eab6ab289970f18.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/enduro/2-stroke/2027-ktm-300-xc-w.html",
+   "ad": "300 XC-W",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 293,
+   "sayfa": "https://www.ktm.com/en-int/models/enduro/2-stroke/2027-ktm-300-xc-w.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-Enduro-300-XC-W-MY27-90-right-side-US-1_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/795a6a065620d69bba1d59f3b5410c2a788a8ec5.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/enduro/2-stroke/2027-ktm-250-xc-w.html",
+   "ad": "250 XC-W",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 249,
+   "sayfa": "https://www.ktm.com/en-int/models/enduro/2-stroke/2027-ktm-250-xc-w.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-Enduro-250-XC-W-MY27-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/9faa25a859a0010c8b9b203badd34b9be94d3ef8.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/enduro/2-stroke/2027-ktm-150-xc-w.html",
+   "ad": "150 XC-W",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 144,
+   "sayfa": "https://www.ktm.com/en-int/models/enduro/2-stroke/2027-ktm-150-xc-w.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-Enduro-150-XC-W-MY27-90-right-side-US_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/028fd8195c8f13f57115ac2b92cfc5e96ef610d4.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/enduro/2-stroke/2027-ktm-125-xc-w.html",
+   "ad": "125 XC-W",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 125,
+   "sayfa": "https://www.ktm.com/en-int/models/enduro/2-stroke/2027-ktm-125-xc-w.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-enduro-2-stroke-125-xcw-right-side-view_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/bd7aeabef0048a905e2196b5c67991921772ace2.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/enduro/2-stroke/2025-ktm-300-xc-wfactoryedition.html",
+   "ad": "300 XC-W FACTORY EDITION",
+   "yil": 2025,
+   "kategori": "enduro",
+   "cc": 293,
+   "sayfa": "https://www.ktm.com/en-int/models/enduro/2-stroke/2025-ktm-300-xc-wfactoryedition.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_MY25-KTM-300-XC-W-FACTORY-EDITION-90DEGREE-RIGHT_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/9b44b5cf7379f229c4da2c0b0986b5925e2a29b5.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/enduro/4-stroke/2027-ktm-500-excf6days.html",
+   "ad": "500 EXC-F 6DAYS",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 511,
+   "sayfa": "https://www.ktm.com/en-int/models/enduro/4-stroke/2027-ktm-500-excf6days.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-enduro-500-exc-f-6days-right-side-view-logo_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/09598852b91d7c390ee39efa59adf17df7126417.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/enduro/4-stroke/2027-ktm-450-excf6days.html",
+   "ad": "450 EXC-F 6DAYS",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 450,
+   "sayfa": "https://www.ktm.com/en-int/models/enduro/4-stroke/2027-ktm-450-excf6days.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-enduro-450-exc-f-6days-right-side-view-logo-enduro-champion_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/53fc5d0fd284b4cb3f9913394e93d1db01b13efe.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/enduro/4-stroke/2027-ktm-350-excf6days.html",
+   "ad": "350 EXC-F 6DAYS",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 350,
+   "sayfa": "https://www.ktm.com/en-int/models/enduro/4-stroke/2027-ktm-350-excf6days.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-enduro-350-exc-f-6days-right-side-view-logo_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/251c82a6842aecb13cd2e9c12576e979149b7514.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/enduro/4-stroke/2027-ktm-250-excf6days.html",
+   "ad": "250 EXC-F 6DAYS",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 250,
+   "sayfa": "https://www.ktm.com/en-int/models/enduro/4-stroke/2027-ktm-250-excf6days.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_ktm-my27-enduro-250-excf-6days-right-side-logo-trophy_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/9d74f9f6160bb8ddc81bb142794638e68e95bffc.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/enduro/4-stroke/2027-ktm-500-excf.html",
+   "ad": "500 EXC-F",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 511,
+   "sayfa": "https://www.ktm.com/en-int/models/enduro/4-stroke/2027-ktm-500-excf.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-Enduro-500-EXC-F-MY27-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/66a15a34a7a26f830f3236f6b1e962c7116daa60.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/enduro/4-stroke/2027-ktm-450-excf.html",
+   "ad": "450 EXC-F",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 450,
+   "sayfa": "https://www.ktm.com/en-int/models/enduro/4-stroke/2027-ktm-450-excf.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-Enduro-450-EXC-F-MY27-90-right-enduro-champion_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/8190e4b166286c3ac95e248033433a614a706cd3.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/enduro/4-stroke/2027-ktm-350-excf.html",
+   "ad": "350 EXC-F",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 350,
+   "sayfa": "https://www.ktm.com/en-int/models/enduro/4-stroke/2027-ktm-350-excf.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-Enduro-4-stroke-350-EXC-F-MY27-90-right_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/1a03f49aae8c82f5cf871aaf0bf14b1a34eb03e3.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/enduro/4-stroke/2027-ktm-250-excf.html",
+   "ad": "250 EXC-F",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 250,
+   "sayfa": "https://www.ktm.com/en-int/models/enduro/4-stroke/2027-ktm-250-excf.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_ktm-my27-enduro-250-excf-right-side-logo-trophy_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/6462a378c83ff641fca55b69a77e959852dc19dd.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.ktm.com/en-int/models/enduro/4-stroke/2027-ktm-450-xcfw.html",
+   "ad": "450 XCF-W",
+   "yil": 2027,
+   "kategori": "enduro",
+   "cc": 450,
+   "sayfa": "https://www.ktm.com/en-int/models/enduro/4-stroke/2027-ktm-450-xcfw.html",
+   "gorseller": [
+    {
+     "renk": "Turuncu",
+     "url": "https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_KTM-enduro-4-stroke-450-xcfw-right-side-view_%23SALL_%23AEPI_%23V1.png",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/f2d785839e1b24454b13f57e789572cee8697cca.png",
+     "indirildi": true
+    }
+   ]
+  }
+ ],
+ "ziyaret": {
+  "https://www.ktm.com/en-int/models/naked-bike.html": "tamam",
+  "https://www.ktm.com/en-int/models/supersport.html": "tamam",
+  "https://www.ktm.com/en-int/models/sports-tourer.html": "tamam",
+  "https://www.ktm.com/en-int/models/adventure.html": "tamam",
+  "https://www.ktm.com/en-int/models/supermoto.html": "tamam",
+  "https://www.ktm.com/en-int/models/dual-sport.html": "tamam",
+  "https://www.ktm.com/en-int/models/enduro.html": "tamam",
+  "https://www.ktm.com/en-int/models/naked-bike/2027-ktm-1390-superdukerevo.html": "tamam",
+  "https://www.ktm.com/en-int/models/naked-bike/2027-ktm-1390-superduker.html": "tamam",
+  "https://www.ktm.com/en-int/models/naked-bike/2027-ktm-990-duker.html": "tamam",
+  "https://www.ktm.com/en-int/models/naked-bike/2027-ktm-990-duke.html": "tamam",
+  "https://www.ktm.com/en-int/models/naked-bike/2027-ktm-790-duke.html": "tamam",
+  "https://www.ktm.com/en-int/models/naked-bike/2027-ktm-390-duke.html": "tamam",
+  "https://www.ktm.com/en-int/models/naked-bike/2027-ktm-250-duke.html": "tamam",
+  "https://www.ktm.com/en-int/models/naked-bike/2027-ktm-125-duke.html": "tamam",
+  "https://www.ktm.com/en-int/models/naked-bike/2026-ktm-1390-superdukerrtrack.html": "tamam",
+  "https://www.ktm.com/en-int/models/naked-bike/2026-ktm-1390-superdukerr.html": "tamam",
+  "https://www.ktm.com/en-int/models/naked-bike/2026-ktm-990-duker.html": "tamam",
+  "https://www.ktm.com/en-int/models/naked-bike/2026-ktm-390-duke.html": "tamam",
+  "https://www.ktm.com/en-int/models/naked-bike/2026-ktm-250-duke.html": "tamam",
+  "https://www.ktm.com/en-int/models/naked-bike/2026-ktm-200-duke.html": "tamam",
+  "https://www.ktm.com/en-int/models/naked-bike/2026-ktm-125-duke.html": "tamam",
+  "https://www.ktm.com/en-int/models/supersport/2027-ktm-990-rc-rtrack.html": "tamam",
+  "https://www.ktm.com/en-int/models/supersport/2027-ktm-990-rc-r.html": "tamam",
+  "https://www.ktm.com/en-int/models/supersport/2024-ktm-rc-8c.html": "tamam",
+  "https://www.ktm.com/en-int/models/supersport/2024-ktm-rc-390.html": "tamam",
+  "https://www.ktm.com/en-int/models/supersport/2024-ktm-rc-200.html": "tamam",
+  "https://www.ktm.com/en-int/models/supersport/2024-ktm-rc-125.html": "tamam",
+  "https://www.ktm.com/en-int/models/sports-tourer/2027-ktm-1390-superdukegtevo.html": "tamam",
+  "https://www.ktm.com/en-int/models/sports-tourer/2027-ktm-1390-superdukegt.html": "tamam",
+  "https://www.ktm.com/en-int/models/sports-tourer/2027-ktm-890-smt.html": "tamam",
+  "https://www.ktm.com/en-int/models/adventure/2027-ktm-890-adventurer.html": "tamam",
+  "https://www.ktm.com/en-int/models/adventure/2027-ktm-690-rally.html": "tamam",
+  "https://www.ktm.com/en-int/models/adventure/2027-ktm-790-adventure.html": "tamam",
+  "https://www.ktm.com/en-int/models/adventure/2027-ktm-450-rallyreplica.html": "tamam",
+  "https://www.ktm.com/en-int/models/adventure/2027-ktm-390-adventurer.html": "tamam",
+  "https://www.ktm.com/en-int/models/adventure/2027-ktm-390-adventurex.html": "tamam",
+  "https://www.ktm.com/en-int/models/adventure/2026-ktm-1390-superadventuresevo.html": "tamam",
+  "https://www.ktm.com/en-int/models/adventure/2026-ktm-1390-superadventures.html": "tamam",
+  "https://www.ktm.com/en-int/models/adventure/2026-ktm-1390-superadventurer.html": "tamam",
+  "https://www.ktm.com/en-int/models/adventure/2026-ktm-890-adventurerrally.html": "tamam",
+  "https://www.ktm.com/en-int/models/adventure/2026-ktm-390-adventurer.html": "tamam",
+  "https://www.ktm.com/en-int/models/adventure/2026-ktm-390-adventurex.html": "tamam",
+  "https://www.ktm.com/en-int/models/adventure/2025-ktm-250-adventure.html": "tamam",
+  "https://www.ktm.com/en-int/models/supermoto/2027-ktm-690-smcr.html": "tamam",
+  "https://www.ktm.com/en-int/models/supermoto/2027-ktm-390-smcr.html": "tamam",
+  "https://www.ktm.com/en-int/models/supermoto/2027-ktm-125-smc.html": "tamam",
+  "https://www.ktm.com/en-int/models/supermoto/2027-ktm-450-smr.html": "tamam",
+  "https://www.ktm.com/en-int/models/supermoto/2026-ktm-390-smcr.html": "tamam",
+  "https://www.ktm.com/en-int/models/supermoto/2026-ktm-125-smcr.html": "tamam",
+  "https://www.ktm.com/en-int/models/dual-sport/2027-ktm-690-enduror.html": "tamam",
+  "https://www.ktm.com/en-int/models/dual-sport/2027-ktm-390-enduror.html": "tamam",
+  "https://www.ktm.com/en-int/models/dual-sport/2027-ktm-125-enduro.html": "tamam",
+  "https://www.ktm.com/en-int/models/dual-sport/2027-ktm-500-excf6days.html": "tamam",
+  "https://www.ktm.com/en-int/models/dual-sport/2027-ktm-500-excf.html": "tamam",
+  "https://www.ktm.com/en-int/models/dual-sport/2027-ktm-350-excf.html": "tamam",
+  "https://www.ktm.com/en-int/models/dual-sport/2026-ktm-390-enduror.html": "tamam",
+  "https://www.ktm.com/en-int/models/dual-sport/2026-ktm-125-enduror.html": "tamam",
+  "https://www.ktm.com/en-int/models/enduro/2-stroke/2027-ktm-300-exc6days.html": "tamam",
+  "https://www.ktm.com/en-int/models/enduro/2-stroke/2027-ktm-300-exchardenduro.html": "tamam",
+  "https://www.ktm.com/en-int/models/enduro/2-stroke/2027-ktm-300-exc.html": "tamam",
+  "https://www.ktm.com/en-int/models/enduro/2-stroke/2027-ktm-300-xc-whardenduro.html": "tamam",
+  "https://www.ktm.com/en-int/models/enduro/2-stroke/2027-ktm-300-xc-w.html": "tamam",
+  "https://www.ktm.com/en-int/models/enduro/2-stroke/2027-ktm-250-xc-w.html": "tamam",
+  "https://www.ktm.com/en-int/models/enduro/2-stroke/2027-ktm-150-xc-w.html": "tamam",
+  "https://www.ktm.com/en-int/models/enduro/2-stroke/2027-ktm-125-xc-w.html": "tamam",
+  "https://www.ktm.com/en-int/models/enduro/2-stroke/2025-ktm-300-xc-wfactoryedition.html": "tamam",
+  "https://www.ktm.com/en-int/models/enduro/4-stroke/2027-ktm-500-excf6days.html": "tamam",
+  "https://www.ktm.com/en-int/models/enduro/4-stroke/2027-ktm-450-excf6days.html": "tamam",
+  "https://www.ktm.com/en-int/models/enduro/4-stroke/2027-ktm-350-excf6days.html": "tamam",
+  "https://www.ktm.com/en-int/models/enduro/4-stroke/2027-ktm-250-excf6days.html": "tamam",
+  "https://www.ktm.com/en-int/models/enduro/4-stroke/2027-ktm-500-excf.html": "tamam",
+  "https://www.ktm.com/en-int/models/enduro/4-stroke/2027-ktm-450-excf.html": "tamam",
+  "https://www.ktm.com/en-int/models/enduro/4-stroke/2027-ktm-350-excf.html": "tamam",
+  "https://www.ktm.com/en-int/models/enduro/4-stroke/2027-ktm-250-excf.html": "tamam",
+  "https://www.ktm.com/en-int/models/enduro/4-stroke/2027-ktm-450-xcfw.html": "tamam"
+ }
+}

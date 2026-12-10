@@ -1,0 +1,452 @@
+{
+ "id": "suzuki",
+ "marka": "Suzuki",
+ "site": "https://www.suzuki.com.tr/tr/motosiklet/",
+ "kosullar": "https://www.suzuki.com.tr/tr/yasal-uyari.html",
+ "not": null,
+ "listeler": [
+  "https://www.suzuki.com.tr/tr/motosiklet/modeller.html"
+ ],
+ "toplama": "2026-12-10",
+ "durum": "tamam",
+ "engel": [],
+ "modeller": [
+  {
+   "anahtar": "https://www.suzuki.com.tr/tr/motosiklet/gsx-r1000r.html",
+   "ad": "GSX-R1000R",
+   "yil": null,
+   "kategori": null,
+   "cc": 1000,
+   "sayfa": "https://www.suzuki.com.tr/tr/motosiklet/gsx-r1000r.html",
+   "gorseller": [
+    {
+     "renk": "C6F (Pearl Vigor Blue Pearl Tech White)",
+     "url": "https://cdn.suzuki.com.tr/asset/motosiklet/images/modeller/gsx-r1000r/renkler/suzuki-motor-1.webp",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/9a4918b4583aaed897d2fba4e6e5cac53fa05b20.webp",
+     "indirildi": true
+    },
+    {
+     "renk": "C7Q (Candy Daring Red Pearl Tech White)",
+     "url": "https://cdn.suzuki.com.tr/asset/motosiklet/images/modeller/gsx-r1000r/renkler/suzuki-motor-2.webp",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/e554a24c6ffa99efdb6b1544093096d2ba43857a.webp",
+     "indirildi": true
+    },
+    {
+     "renk": "C7P (Pearl Ignite Yellow Metallic Mat Stellar Blue)",
+     "url": "https://cdn.suzuki.com.tr/asset/motosiklet/images/modeller/gsx-r1000r/renkler/suzuki-motor-3.webp",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/4530755ed9da3fdd20c4229a3142ae11a58a71f8.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.suzuki.com.tr/tr/motosiklet/gsx-r125.html",
+   "ad": "GSX-R125",
+   "yil": null,
+   "kategori": null,
+   "cc": 124,
+   "sayfa": "https://www.suzuki.com.tr/tr/motosiklet/gsx-r125.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.suzuki.com.tr/asset/motosiklet/images/anasayfa/gsx-r125.webp",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/b36674628af7e37fa7d8b7bddad2ed28b9959659.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.suzuki.com.tr/tr/motosiklet/hayabusa.html",
+   "ad": "HAYABUSA",
+   "yil": null,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.suzuki.com.tr/tr/motosiklet/hayabusa.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.suzuki.com.tr/asset/motosiklet/images/anasayfa/hayabusa.webp",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/0f3a13ffd7c90b6689d9cc1b7792a930ed4b1956.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.suzuki.com.tr/tr/motosiklet/gsx-8tt.html",
+   "ad": "GSX-8TT",
+   "yil": null,
+   "kategori": null,
+   "cc": 776,
+   "sayfa": "https://www.suzuki.com.tr/tr/motosiklet/gsx-8tt.html",
+   "gorseller": [
+    {
+     "renk": "Glass Sparkle Black (YVB)",
+     "url": "https://cdn.suzuki.com.tr/asset/motosiklet/images/modeller/gsx-8tt/renkler/suzuki-motor-1.webp",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/83f62b72384bcdde70c22f7ac1f6fdf7397f3c6f.webp",
+     "indirildi": true
+    },
+    {
+     "renk": "Candy Daring Red (YYG)",
+     "url": "https://cdn.suzuki.com.tr/asset/motosiklet/images/modeller/gsx-8tt/renkler/suzuki-motor-2.webp",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/ebdd0949688f775d701b82f8433c11a2466c0a2f.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.suzuki.com.tr/tr/motosiklet/gsx-10r.html",
+   "ad": "GSX-10R",
+   "yil": null,
+   "kategori": null,
+   "cc": 999,
+   "sayfa": "https://www.suzuki.com.tr/tr/motosiklet/gsx-10r.html",
+   "gorseller": [
+    {
+     "renk": "PRL.VIGOR BLUE MET.MYSTIC SILVER (ASU)",
+     "url": "https://cdn.suzuki.com.tr/asset/motosiklet/images/modeller/gsx-10r/renkler/suzuki-motor-1.webp",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/3a6e776f78ed990b273713944131f3438f38e20e.webp",
+     "indirildi": true
+    },
+    {
+     "renk": "PRL.PULSE RED  SLD.IRON GRAY (DE9)",
+     "url": "https://cdn.suzuki.com.tr/asset/motosiklet/images/modeller/gsx-10r/renkler/suzuki-motor-2.webp",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/d638138c65b123eb3d5d55bc7544b895ce6b8799.webp",
+     "indirildi": true
+    },
+    {
+     "renk": "MET.GALAXY GRAY  GL.SPARKLE BLACK (DB2)",
+     "url": "https://cdn.suzuki.com.tr/asset/motosiklet/images/modeller/gsx-10r/renkler/suzuki-motor-3.webp",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/6e342c8b66e2de2ca2d36fa0b564375b2f0d752f.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.suzuki.com.tr/tr/motosiklet/sv-7gx.html",
+   "ad": "SV-7GX",
+   "yil": null,
+   "kategori": null,
+   "cc": 645,
+   "sayfa": "https://www.suzuki.com.tr/tr/motosiklet/sv-7gx.html",
+   "gorseller": [
+    {
+     "renk": "Pearl Brilliant White Metallic Triton Blue (BQJ)",
+     "url": "https://cdn.suzuki.com.tr/asset/motosiklet/images/modeller/sv-7gx/renkler/suzuki-motor-1.webp",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/000c52f939bbd917860be5a517be438f5be6e4df.webp",
+     "indirildi": true
+    },
+    {
+     "renk": "Pearl Mat Greige (Q2A)",
+     "url": "https://cdn.suzuki.com.tr/asset/motosiklet/images/modeller/sv-7gx/renkler/suzuki-motor-2.webp",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/d06af5547d5349ca5d30785d4c759df18faca069.webp",
+     "indirildi": true
+    },
+    {
+     "renk": "Glass Sparkle Black (YVB)",
+     "url": "https://cdn.suzuki.com.tr/asset/motosiklet/images/modeller/sv-7gx/renkler/suzuki-motor-3.webp",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/8a23fe99e17d8e490ae03f35aa763a8b23cfef23.webp",
+     "indirildi": true
+    },
+    {
+     "renk": "Pearl Brilliant White (YUH)",
+     "url": "https://cdn.suzuki.com.tr/asset/motosiklet/images/modeller/sv-7gx/renkler/suzuki-motor-4.webp",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/514717b9a2111e36ad10a0cc76bf816e088d49ba.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.suzuki.com.tr/tr/motosiklet/gsx-s125.html",
+   "ad": "GSX-S125",
+   "yil": null,
+   "kategori": null,
+   "cc": 124,
+   "sayfa": "https://www.suzuki.com.tr/tr/motosiklet/gsx-s125.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.suzuki.com.tr/asset/motosiklet/images/anasayfa/gsx-s125.webp",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/3d1ed646cd866ecb2809d4b2cbee9fb5aee1353b.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.suzuki.com.tr/tr/motosiklet/gsx-8r.html",
+   "ad": "GSX-8R",
+   "yil": null,
+   "kategori": null,
+   "cc": 776,
+   "sayfa": "https://www.suzuki.com.tr/tr/motosiklet/gsx-8r.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.suzuki.com.tr/asset/motosiklet/images/anasayfa/gsx-8r.webp",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/485c41ad6b437266da05514c2d4120376fb671e3.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.suzuki.com.tr/tr/motosiklet/gsx-8s.html",
+   "ad": "GSX-8S",
+   "yil": null,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.suzuki.com.tr/tr/motosiklet/gsx-8s.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.suzuki.com.tr/asset/motosiklet/images/anasayfa/gsx-8s.webp",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/ef217a47bb4b0c2fafc905f58db60ab55a891f60.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.suzuki.com.tr/tr/motosiklet/gsx-s1000.html",
+   "ad": "GSX-S1000",
+   "yil": null,
+   "kategori": null,
+   "cc": 999,
+   "sayfa": "https://www.suzuki.com.tr/tr/motosiklet/gsx-s1000.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.suzuki.com.tr/asset/motosiklet/images/anasayfa/gsx-s1000.webp",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/bd08381e5fa3a31c56c34def5b9cd3040a8e0d12.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.suzuki.com.tr/tr/motosiklet/gsx-s1000gt.html",
+   "ad": "GSX-S1000GT",
+   "yil": null,
+   "kategori": null,
+   "cc": 999,
+   "sayfa": "https://www.suzuki.com.tr/tr/motosiklet/gsx-s1000gt.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.suzuki.com.tr/asset/motosiklet/images/anasayfa/gsx-s1000gt.webp",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/5833c0ba4c4dab1c3ae2fe46d7dafacb493d0135.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.suzuki.com.tr/tr/motosiklet/gsx-s1000gx.html",
+   "ad": "GSX-S1000GX",
+   "yil": null,
+   "kategori": null,
+   "cc": 999,
+   "sayfa": "https://www.suzuki.com.tr/tr/motosiklet/gsx-s1000gx.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.suzuki.com.tr/asset/motosiklet/images/anasayfa/gsx-s1000gx.webp",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/c7b1f68e96aff89680f058914a64ad7a0595f640.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.suzuki.com.tr/tr/motosiklet/dr-z4sm.html",
+   "ad": "DR-Z4SM",
+   "yil": null,
+   "kategori": null,
+   "cc": 398,
+   "sayfa": "https://www.suzuki.com.tr/tr/motosiklet/dr-z4sm.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.suzuki.com.tr/asset/motosiklet/images/anasayfa/dr-z4sm.webp",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/417c816994b7ac0a2c2b7255edca870d0aef8022.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.suzuki.com.tr/tr/motosiklet/v-strom-800-de.html",
+   "ad": "V-STROM-800-DE",
+   "yil": null,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.suzuki.com.tr/tr/motosiklet/v-strom-800-de.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.suzuki.com.tr/asset/motosiklet/images/anasayfa/v-strom-800-de.webp",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/9ea9cae44f8840c57a1d11918699f2cbab3e30df.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.suzuki.com.tr/tr/motosiklet/v-strom-800.html",
+   "ad": "V-STROM-800",
+   "yil": null,
+   "kategori": null,
+   "cc": 776,
+   "sayfa": "https://www.suzuki.com.tr/tr/motosiklet/v-strom-800.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.suzuki.com.tr/asset/motosiklet/images/anasayfa/v-strom-800.webp",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/0ba2000cd29433d09642866c8d201ee0918fe47f.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.suzuki.com.tr/tr/motosiklet/v-strom-1050-de.html",
+   "ad": "V-STROM-1050-DE",
+   "yil": null,
+   "kategori": null,
+   "cc": null,
+   "sayfa": "https://www.suzuki.com.tr/tr/motosiklet/v-strom-1050-de.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.suzuki.com.tr/asset/motosiklet/images/anasayfa/v-strom-1050-de.webp",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/8c357465c70fd432b2f877353179cdc9d5e287ec.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.suzuki.com.tr/tr/motosiklet/dr-z4s.html",
+   "ad": "DR-Z4S",
+   "yil": null,
+   "kategori": null,
+   "cc": 398,
+   "sayfa": "https://www.suzuki.com.tr/tr/motosiklet/dr-z4s.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.suzuki.com.tr/asset/motosiklet/images/anasayfa/dr-z4s.webp",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/65ff43e3c4c9a9311e38e95aa6ff08aa15bb5668.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.suzuki.com.tr/tr/motosiklet/address-125.html",
+   "ad": "ADDRESS-125",
+   "yil": null,
+   "kategori": null,
+   "cc": 124,
+   "sayfa": "https://www.suzuki.com.tr/tr/motosiklet/address-125.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.suzuki.com.tr/asset/motosiklet/images/anasayfa/address-125.webp",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/b1283fb436b1b6463fb88a24de7e5cb7ba9f85d4.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.suzuki.com.tr/tr/motosiklet/avenis-125.html",
+   "ad": "AVENIS-125",
+   "yil": null,
+   "kategori": null,
+   "cc": 124,
+   "sayfa": "https://www.suzuki.com.tr/tr/motosiklet/avenis-125.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.suzuki.com.tr/asset/motosiklet/images/anasayfa/avenis-125.webp",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/8242372fa80677cccc87023a0bdfb7595dff09b8.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.suzuki.com.tr/tr/motosiklet/burgman-street-125ex.html",
+   "ad": "BURGMAN-STREET-125EX",
+   "yil": null,
+   "kategori": null,
+   "cc": 124,
+   "sayfa": "https://www.suzuki.com.tr/tr/motosiklet/burgman-street-125ex.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.suzuki.com.tr/asset/motosiklet/images/anasayfa/burgman-street-125ex.webp",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/7283b5f66bd4579136547c7464b68cfe7ade4c27.webp",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.suzuki.com.tr/tr/motosiklet/burgman-400.html",
+   "ad": "BURGMAN-400",
+   "yil": null,
+   "kategori": null,
+   "cc": 400,
+   "sayfa": "https://www.suzuki.com.tr/tr/motosiklet/burgman-400.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://cdn.suzuki.com.tr/asset/motosiklet/images/anasayfa/burgman-400.webp",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/4b1f4dfcb28a190d1642bee6035f4b504a9ce2f5.webp",
+     "indirildi": true
+    }
+   ]
+  }
+ ],
+ "ziyaret": {
+  "https://www.suzuki.com.tr/tr/motosiklet/modeller.html": "tamam",
+  "https://www.suzuki.com.tr/tr/motosiklet/gsx-r1000r.html": "tamam",
+  "https://www.suzuki.com.tr/tr/motosiklet/gsx-r125.html": "tamam",
+  "https://www.suzuki.com.tr/tr/motosiklet/hayabusa.html": "tamam",
+  "https://www.suzuki.com.tr/tr/motosiklet/gsx-8tt.html": "tamam",
+  "https://www.suzuki.com.tr/tr/motosiklet/gsx-10r.html": "tamam",
+  "https://www.suzuki.com.tr/tr/motosiklet/sv-7gx.html": "tamam",
+  "https://www.suzuki.com.tr/tr/motosiklet/gsx-s125.html": "tamam",
+  "https://www.suzuki.com.tr/tr/motosiklet/gsx-8r.html": "tamam",
+  "https://www.suzuki.com.tr/tr/motosiklet/gsx-8s.html": "tamam",
+  "https://www.suzuki.com.tr/tr/motosiklet/gsx-s1000.html": "tamam",
+  "https://www.suzuki.com.tr/tr/motosiklet/gsx-s1000gt.html": "tamam",
+  "https://www.suzuki.com.tr/tr/motosiklet/gsx-s1000gx.html": "tamam",
+  "https://www.suzuki.com.tr/tr/motosiklet/dr-z4sm.html": "tamam",
+  "https://www.suzuki.com.tr/tr/motosiklet/v-strom-800-de.html": "tamam",
+  "https://www.suzuki.com.tr/tr/motosiklet/v-strom-800.html": "tamam",
+  "https://www.suzuki.com.tr/tr/motosiklet/v-strom-1050-de.html": "tamam",
+  "https://www.suzuki.com.tr/tr/motosiklet/dr-z4s.html": "tamam",
+  "https://www.suzuki.com.tr/tr/motosiklet/address-125.html": "tamam",
+  "https://www.suzuki.com.tr/tr/motosiklet/avenis-125.html": "tamam",
+  "https://www.suzuki.com.tr/tr/motosiklet/burgman-street-125ex.html": "tamam",
+  "https://www.suzuki.com.tr/tr/motosiklet/burgman-400.html": "tamam"
+ }
+}

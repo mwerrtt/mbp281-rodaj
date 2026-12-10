@@ -1,0 +1,1191 @@
+{
+ "id": "yamaha",
+ "marka": "Yamaha",
+ "site": "https://www.yamaha-motor.eu/gb/en/",
+ "kosullar": "https://www.yamaha-motor.eu/gb/en/legal-notice/",
+ "not": null,
+ "listeler": [
+  "https://www.yamaha-motor.eu/gb/en/motorcycles/supersport/",
+  "https://www.yamaha-motor.eu/gb/en/motorcycles/hyper-naked/",
+  "https://www.yamaha-motor.eu/gb/en/motorcycles/sport-heritage/",
+  "https://www.yamaha-motor.eu/gb/en/motorcycles/sport-touring/",
+  "https://www.yamaha-motor.eu/gb/en/motorcycles/adventure/",
+  "https://www.yamaha-motor.eu/gb/en/motorcycles/125cc/",
+  "https://www.yamaha-motor.eu/gb/en/scooters/sport/",
+  "https://www.yamaha-motor.eu/gb/en/scooters/adventure/",
+  "https://www.yamaha-motor.eu/gb/en/scooters/125cc/"
+ ],
+ "toplama": "2026-12-10",
+ "durum": "tamam",
+ "engel": [],
+ "modeller": [
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/supersport/pdp/r1-race/",
+   "ad": "R1 RACE",
+   "yil": 2027,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/supersport/pdp/r1-race/",
+   "gorseller": [
+    {
+     "renk": "Icon Blue",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2027/YZF1000R1COMP/2027-Yamaha-YZF1000R1COMP-EU-Icon_Blue-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/70b0efd392785a73dc806c5f18e246700084c284.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/supersport/pdp/r1-race-2025/",
+   "ad": "R1 RACE",
+   "yil": 2025,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/supersport/pdp/r1-race-2025/",
+   "gorseller": [
+    {
+     "renk": "Tech Black",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2025/YZF1000R1COMP/2025-Yamaha-YZF1000R1COMP-EU-Tech_Black-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/b4d4187f5d823726a4a7adff2d9edbca1ae58953.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/supersport/pdp/r1-gytr/",
+   "ad": "R1 GYTR",
+   "yil": 2025,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/supersport/pdp/r1-gytr/",
+   "gorseller": [
+    {
+     "renk": "Primer Black",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2025/YZF1000R1GYTR/2025-Yamaha-YZF1000R1GYTR-EU-Primer_Black-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/fad7f4508c6c489dba73fab775ef6fc6b02d9ef6.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/supersport/pdp/r9/",
+   "ad": "R9",
+   "yil": 2026,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/supersport/pdp/r9/",
+   "gorseller": [
+    {
+     "renk": "Icon Blue",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2026/YZF900R9/2026-Yamaha-YZF900R9-EU-Icon_Blue-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/ece96c83785aacf593663edc8c1025040dc330e1.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/supersport/pdp/r7/",
+   "ad": "R7",
+   "yil": 2026,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/supersport/pdp/r7/",
+   "gorseller": [
+    {
+     "renk": "Icon Blue",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2026/YZF700R7/2026-Yamaha-YZF700R7-EU-Icon_Blue-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/5ae2a0500d1dd3c5d1c9a8530aa145dd027d9829.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/supersport/pdp/r3/",
+   "ad": "R3",
+   "yil": 2026,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/supersport/pdp/r3/",
+   "gorseller": [
+    {
+     "renk": "Icon Blue",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2026/YZFR320/2026-Yamaha-YZFR320-EU-Icon_Blue-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/7fdaa6afaf34d9d373fa8c05f1f4405b40c9dc39.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/supersport/pdp/r125/",
+   "ad": "R125",
+   "yil": 2026,
+   "kategori": "spor",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/supersport/pdp/r125/",
+   "gorseller": [
+    {
+     "renk": "Icon Blue",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2026/YZF-R125A/2026-Yamaha-YZF-R125A-EU-Icon_Blue-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/394c65b1a944a9533402d7a31fa156ed0341075b.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/hyper-naked/pdp/mt-09-sp/",
+   "ad": "MT-09 SP",
+   "yil": 2027,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/hyper-naked/pdp/mt-09-sp/",
+   "gorseller": [
+    {
+     "renk": "Icon Performance",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2027/MT09DX/2027-Yamaha-MT09DX-EU-Icon_Performance-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/9f52b1eaa3dadcaa1ecc55d7db3f03f00cadf0df.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/hyper-naked/pdp/mt-09/",
+   "ad": "MT-09",
+   "yil": 2027,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/hyper-naked/pdp/mt-09/",
+   "gorseller": [
+    {
+     "renk": "Ice Storm",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2027/MT09A/2027-Yamaha-MT09A-EU-Ice_Storm-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/9499bd67ddbec338b7596be4ae8bea8020dd8cb0.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/hyper-naked/pdp/mt-09-2025/",
+   "ad": "MT-09",
+   "yil": 2025,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/hyper-naked/pdp/mt-09-2025/",
+   "gorseller": [
+    {
+     "renk": "Ice Storm",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2025/MT09A/2025-Yamaha-MT09A-EU-Ice_Storm-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/36155f62a5d6afb69893f7c9b442d3a406550435.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/hyper-naked/pdp/mt-07/",
+   "ad": "MT-07",
+   "yil": 2027,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/hyper-naked/pdp/mt-07/",
+   "gorseller": [
+    {
+     "renk": "Ice Storm",
+     "url": "https://cdn2.yamaha-motor.eu/staging/product-assets/2027/MT07A/B41XleAB4NaBr556YzNZ8L/2027-Yamaha-MT07A-EU-Ice_Storm-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/0ce10375a80f0cc9892516ceba50a06f0084b4cd.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/hyper-naked/pdp/mt-07-2025/",
+   "ad": "MT-07",
+   "yil": 2025,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/hyper-naked/pdp/mt-07-2025/",
+   "gorseller": [
+    {
+     "renk": "Ice Storm",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2025/MT07A/2025-Yamaha-MT07A-EU-Ice_Storm-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/104f9b1916a4f6255d3bb193b72db33d12f21079.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/hyper-naked/pdp/mt-03/",
+   "ad": "MT-03",
+   "yil": 2027,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/hyper-naked/pdp/mt-03/",
+   "gorseller": [
+    {
+     "renk": "Ice Storm",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2027/MT320/2027-Yamaha-MT320-EU-Ice_Storm-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/94a39d8687eed546e8fd29b7eabd142c25d92687.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/hyper-naked/pdp/mt-03-2025/",
+   "ad": "MT-03",
+   "yil": 2025,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/hyper-naked/pdp/mt-03-2025/",
+   "gorseller": [
+    {
+     "renk": "Ice Storm",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2025/MT320/2025-Yamaha-MT320-EU-Ice_Storm-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/c27fcb2f28fec7f813444388ab2638f938b0546f.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/hyper-naked/pdp/mt-125/",
+   "ad": "MT-125",
+   "yil": 2027,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/hyper-naked/pdp/mt-125/",
+   "gorseller": [
+    {
+     "renk": "Ice Storm",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2027/MT125A/2027-Yamaha-MT125A-EU-Ice_Storm-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/d3e64d0a1ab2dedcccb0ebdb61acdae473effb09.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/hyper-naked/pdp/mt-125-2026/",
+   "ad": "MT-125",
+   "yil": 2026,
+   "kategori": "naked",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/hyper-naked/pdp/mt-125-2026/",
+   "gorseller": [
+    {
+     "renk": "Ice Storm",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2026/MT125A/2026-Yamaha-MT125A-EU-Ice_Storm-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/94c145b7ca06143c37b034ae071b2c0ca8d4fd3e.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/sport-heritage/pdp/xsr900/",
+   "ad": "XSR900",
+   "yil": 2027,
+   "kategori": "klasik",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/sport-heritage/pdp/xsr900/",
+   "gorseller": [
+    {
+     "renk": "Neon White",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2027/XS850/2027-Yamaha-XS850-EU-Neon_White-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/ec5760f54633928008e1efd6302e86fd449475c7.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/sport-heritage/pdp/xsr900-gp/",
+   "ad": "XSR900 GP",
+   "yil": 2024,
+   "kategori": "klasik",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/sport-heritage/pdp/xsr900-gp/",
+   "gorseller": [
+    {
+     "renk": "Legend Red",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2024/XS850GP/2024-Yamaha-XS850GP-EU-Legend_Red-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/5d807a6818b8207c2afd6b86cd4e6df5fe4dc8e9.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/sport-heritage/pdp/xsr900-2025/",
+   "ad": "XSR900",
+   "yil": 2025,
+   "kategori": "klasik",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/sport-heritage/pdp/xsr900-2025/",
+   "gorseller": [
+    {
+     "renk": "Legend Red",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2025/XS850/2025-Yamaha-XS850-EU-Legend_Red-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/da630e539d9fde4899c411059b1101b881f193f5.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/sport-heritage/pdp/xsr125-legacy/",
+   "ad": "XSR125 Legacy",
+   "yil": 2026,
+   "kategori": "klasik",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/sport-heritage/pdp/xsr125-legacy/",
+   "gorseller": [
+    {
+     "renk": "Legend Silver",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2026/XS125SV/2026-Yamaha-XS125SV-EU-Legend_Silver-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/505b9946b5d0f19a159718d115049a6c544057e9.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/sport-heritage/pdp/xsr125/",
+   "ad": "XSR125",
+   "yil": 2026,
+   "kategori": "klasik",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/sport-heritage/pdp/xsr125/",
+   "gorseller": [
+    {
+     "renk": "Legend White",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2026/XS125/2026-Yamaha-XS125-EU-Legend_White-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/27b82806297ef5d1c93af7c4b4df1382a8a78767.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/sport-touring/pdp/tracer-9-gt-plus-y-amt/",
+   "ad": "TRACER 9 GT+",
+   "yil": 2027,
+   "kategori": "spor_touring",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/sport-touring/pdp/tracer-9-gt-plus-y-amt/",
+   "gorseller": [
+    {
+     "renk": "Galaxy Blue",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2027/MT09ATRDXCS/2027-Yamaha-MT09ATRDXCS-EU-Galaxy_Blue-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/c9c11bbd4ce3c847ff273c06e179d2acd2308eca.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/sport-touring/pdp/tracer-9-gt-plus-y-amt-2025/",
+   "ad": "TRACER 9 GT+",
+   "yil": 2025,
+   "kategori": "spor_touring",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/sport-touring/pdp/tracer-9-gt-plus-y-amt-2025/",
+   "gorseller": [
+    {
+     "renk": "Cobalt Blue",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2025/MT09ATRDXCS/2025-Yamaha-MT09ATRDXCS-EU-Cobalt_Blue-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/21ece7d2d851f09b3cca08423b9ced83cfe6c446.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/sport-touring/pdp/tracer-9-gt/",
+   "ad": "TRACER 9 GT",
+   "yil": 2027,
+   "kategori": "spor_touring",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/sport-touring/pdp/tracer-9-gt/",
+   "gorseller": [
+    {
+     "renk": "Ceramic Grey",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2027/MT09ATRDX/2027-Yamaha-MT09ATRDX-EU-Ceramic_Grey-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/e847b01de028205f13388dd86aff783843e91c1b.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/sport-touring/pdp/tracer-9-gt-2025/",
+   "ad": "TRACER 9 GT",
+   "yil": 2025,
+   "kategori": "spor_touring",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/sport-touring/pdp/tracer-9-gt-2025/",
+   "gorseller": [
+    {
+     "renk": "Ceramic Ice",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2025/MT09ATRDX/2025-Yamaha-MT09ATRDX-EU-Ceramic_Ice-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/d5b2d5a1f22cd17a10e16166bb239b2d3d5a0fa6.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/sport-touring/pdp/tracer-9/",
+   "ad": "TRACER 9",
+   "yil": 2027,
+   "kategori": "spor_touring",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/sport-touring/pdp/tracer-9/",
+   "gorseller": [
+    {
+     "renk": "Power Blue",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2027/MT09ATR/2027-Yamaha-MT09ATR-EU-Power_Blue-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/02f693d5e15f21cbe894cf28a84b992dab0ea678.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/sport-touring/pdp/tracer-7-gt/",
+   "ad": "TRACER 7 GT",
+   "yil": 2025,
+   "kategori": "spor_touring",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/sport-touring/pdp/tracer-7-gt/",
+   "gorseller": [
+    {
+     "renk": "Icon Performance",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2025/MT07TRGT/2025-Yamaha-MT07TRGT-EU-Icon_Performance-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/28a0ab4257ed888b276d864ae8d169f65284602e.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/sport-touring/pdp/tracer-7/",
+   "ad": "TRACER 7",
+   "yil": 2025,
+   "kategori": "spor_touring",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/sport-touring/pdp/tracer-7/",
+   "gorseller": [
+    {
+     "renk": "Redline",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2025/MT07TR/2025-Yamaha-MT07TR-EU-Redline-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/12ee67c3c6f64a0f627482c0922cbc32aa519ea6.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/adventure/pdp/t-n-r-700-world-raid/",
+   "ad": "Ténéré 700 World Raid",
+   "yil": 2026,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/adventure/pdp/t-n-r-700-world-raid/",
+   "gorseller": [
+    {
+     "renk": "Redline White",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2026/XTZ700D/2026-Yamaha-XTZ700D-EU-Redline_White-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/80c7177ed550046d7d87b1aa13d2512a248ae9cc.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/adventure/pdp/t-n-r-700-rally/",
+   "ad": "Ténéré 700 Rally",
+   "yil": 2027,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/adventure/pdp/t-n-r-700-rally/",
+   "gorseller": [
+    {
+     "renk": "Heritage White",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2027/XTZ700SPR/2027-Yamaha-XTZ700SPR-EU-Heritage_White-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/2f480cda95c77cb9d6c4c7a0b670f2a24afbd4ac.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/adventure/pdp/t-n-r-700-rally-2026/",
+   "ad": "Ténéré 700 Rally",
+   "yil": 2026,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/adventure/pdp/t-n-r-700-rally-2026/",
+   "gorseller": [
+    {
+     "renk": "Sky Blue",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2026/XTZ700SPR/2026-Yamaha-XTZ700SPR-EU-Sky_Blue-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/6cb67307d2066ae812faf88f852c3bf4da74ff4e.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/adventure/pdp/t-n-r-700/",
+   "ad": "Ténéré 700",
+   "yil": 2027,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/adventure/pdp/t-n-r-700/",
+   "gorseller": [
+    {
+     "renk": "Icon Blue",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2027/XTZ700/2027-Yamaha-XTZ700-EU-Icon_Blue-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/3841dc4f1d0201f059c407e93290c81575a88b81.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/adventure/pdp/t-n-r-700-2026/",
+   "ad": "Ténéré 700",
+   "yil": 2026,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/adventure/pdp/t-n-r-700-2026/",
+   "gorseller": [
+    {
+     "renk": "Icon Blue",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2026/XTZ700/2026-Yamaha-XTZ700-EU-Icon_Blue-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/53d15fa6397ad6d26117c411d7cc036cc259a714.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/adventure/pdp/t-n-r-700-low/",
+   "ad": "Ténéré 700 (Low)",
+   "yil": 2027,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/adventure/pdp/t-n-r-700-low/",
+   "gorseller": [
+    {
+     "renk": "Icon Blue",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2027/XTZ700LOW/2027-Yamaha-XTZ700LOW-EU-Icon_Blue-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/b66c2790df5e0f33d3ef2506689e873a885b2c09.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/adventure/pdp/t-n-r-700-lowered-version-2026/",
+   "ad": "Ténéré 700 (Lowered Version)",
+   "yil": 2026,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/adventure/pdp/t-n-r-700-lowered-version-2026/",
+   "gorseller": [
+    {
+     "renk": "Frozen Titanium",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2026/XTZ700LOW/2026-Yamaha-XTZ700LOW-EU-Frozen_Titanium-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/01ed138ae129dd0c23b00d7d99905780e0a63ef4.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/adventure/pdp/rw700/",
+   "ad": "RW700",
+   "yil": 2027,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/adventure/pdp/rw700/",
+   "gorseller": [
+    {
+     "renk": "Sage Blue",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2027/RW700/2027-Yamaha-RW700-EU-Sage_Blue-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/5e62fdf44d71d3b3e83079d5aaa9d3db3f42345d.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/adventure/pdp/rw700-explore/",
+   "ad": "RW700 Explore",
+   "yil": 2027,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/adventure/pdp/rw700-explore/",
+   "gorseller": [
+    {
+     "renk": "Forest Green",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2027/RW700DX/2027-Yamaha-RW700DX-EU-Forest_Green-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/c3576e9132f7b3a3e260733c77784362c51491ce.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/adventure/pdp/wr125r/",
+   "ad": "WR125R",
+   "yil": 2026,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/adventure/pdp/wr125r/",
+   "gorseller": [
+    {
+     "renk": "Icon Blue",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2026/WR125/2026-Yamaha-WR125-EU-Icon_Blue-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/217cb45384f5f9aeea1b251989a665181638486f.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/125cc/pdp/r125/",
+   "ad": "R125",
+   "yil": 2026,
+   "kategori": "commuter",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/125cc/pdp/r125/",
+   "gorseller": [
+    {
+     "renk": "Icon Blue",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2026/YZF-R125A/2026-Yamaha-YZF-R125A-EU-Icon_Blue-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/394c65b1a944a9533402d7a31fa156ed0341075b.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/125cc/pdp/mt-125/",
+   "ad": "MT-125",
+   "yil": 2027,
+   "kategori": "commuter",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/125cc/pdp/mt-125/",
+   "gorseller": [
+    {
+     "renk": "Ice Storm",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2027/MT125A/2027-Yamaha-MT125A-EU-Ice_Storm-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/d3e64d0a1ab2dedcccb0ebdb61acdae473effb09.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/125cc/pdp/mt-125-2026/",
+   "ad": "MT-125",
+   "yil": 2026,
+   "kategori": "commuter",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/125cc/pdp/mt-125-2026/",
+   "gorseller": [
+    {
+     "renk": "Ice Storm",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2026/MT125A/2026-Yamaha-MT125A-EU-Ice_Storm-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/94c145b7ca06143c37b034ae071b2c0ca8d4fd3e.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/125cc/pdp/xsr125-legacy/",
+   "ad": "XSR125 Legacy",
+   "yil": 2026,
+   "kategori": "commuter",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/125cc/pdp/xsr125-legacy/",
+   "gorseller": [
+    {
+     "renk": "Legend Silver",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2026/XS125SV/2026-Yamaha-XS125SV-EU-Legend_Silver-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/505b9946b5d0f19a159718d115049a6c544057e9.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/125cc/pdp/xsr125/",
+   "ad": "XSR125",
+   "yil": 2026,
+   "kategori": "commuter",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/125cc/pdp/xsr125/",
+   "gorseller": [
+    {
+     "renk": "Legend White",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2026/XS125/2026-Yamaha-XS125-EU-Legend_White-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/27b82806297ef5d1c93af7c4b4df1382a8a78767.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/125cc/pdp/xmax-125-tech-max-plus/",
+   "ad": "XMAX 125 Tech MAX+",
+   "yil": 2027,
+   "kategori": "commuter",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/125cc/pdp/xmax-125-tech-max-plus/",
+   "gorseller": [
+    {
+     "renk": "Avio Blue",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2027/XMAX125ASPH/2027-Yamaha-XMAX125ASPH-EU-Avio_Blue-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/3595fcb0f267f0b1173d1c912679743cdd0e9be3.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/125cc/pdp/xmax-125/",
+   "ad": "XMAX 125",
+   "yil": 2027,
+   "kategori": "commuter",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/125cc/pdp/xmax-125/",
+   "gorseller": [
+    {
+     "renk": "Icon Blue",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2027/XMAX125A/2027-Yamaha-XMAX125A-EU-Icon_Blue-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/b42063284cd75b5f10a42ce41ccfa3a326dbb26e.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/125cc/pdp/nmax-125-tech-max/",
+   "ad": "NMAX 125 Tech MAX",
+   "yil": 2027,
+   "kategori": "commuter",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/125cc/pdp/nmax-125-tech-max/",
+   "gorseller": [
+    {
+     "renk": "Avio Blue",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2027/G125YMSV/2027-Yamaha-G125YMSV-EU-Avio_Blue-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/0d2bb0e91386e2b9480d53855aa1203d867684ac.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/125cc/pdp/nmax-125-tech-max-2026/",
+   "ad": "NMAX 125 Tech MAX",
+   "yil": 2026,
+   "kategori": "commuter",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/125cc/pdp/nmax-125-tech-max-2026/",
+   "gorseller": [
+    {
+     "renk": "Ceramic Grey",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2026/G125YMSV/2026-Yamaha-G125YMSV-EU-Ceramic_Grey-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/c6ba91af49864e8a607f90780359b297a4b89da7.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/125cc/pdp/nmax-125/",
+   "ad": "NMAX 125",
+   "yil": 2026,
+   "kategori": "commuter",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/125cc/pdp/nmax-125/",
+   "gorseller": [
+    {
+     "renk": "Icon Blue",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2026/G125YM/2026-Yamaha-G125YM-EU-Icon_Blue-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/399f4d4ce2eabfad550722effe0e3135b82fca4f.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/125cc/pdp/wr125r/",
+   "ad": "WR125R",
+   "yil": 2026,
+   "kategori": "commuter",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/125cc/pdp/wr125r/",
+   "gorseller": [
+    {
+     "renk": "Icon Blue",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2026/WR125/2026-Yamaha-WR125-EU-Icon_Blue-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/217cb45384f5f9aeea1b251989a665181638486f.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/125cc/pdp/tricity-125/",
+   "ad": "Tricity 125",
+   "yil": 2027,
+   "kategori": "commuter",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/125cc/pdp/tricity-125/",
+   "gorseller": [
+    {
+     "renk": "Zen Green",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2027/LMW125YM/2027-Yamaha-LMW125YM-EU-Zen_Green-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/ed218070aec002bb99285f2cb5e1e49471889273.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/motorcycles/125cc/pdp/rayzr/",
+   "ad": "RayZR",
+   "yil": 2026,
+   "kategori": "commuter",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/motorcycles/125cc/pdp/rayzr/",
+   "gorseller": [
+    {
+     "renk": "Matt Cyan",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2026/LCG125/2026-Yamaha-LCG125-EU-Matt_Cyan-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/085a22ddf9797ebdd8426cc965800d7d94114292.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/scooters/sport/pdp/tmax-tech-max/",
+   "ad": "TMAX Tech MAX",
+   "yil": 2026,
+   "kategori": "maxi_scooter",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/scooters/sport/pdp/tmax-tech-max/",
+   "gorseller": [
+    {
+     "renk": "Ceramic Grey",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2026/XP500ADX/2026-Yamaha-XP500ADX-EU-Ceramic_Grey-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/684fea6b42c209eb989c3cad3030c04fa94fa177.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/scooters/sport/pdp/xmax-300-tech-max-plus/",
+   "ad": "XMAX 300 Tech MAX+",
+   "yil": 2027,
+   "kategori": "maxi_scooter",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/scooters/sport/pdp/xmax-300-tech-max-plus/",
+   "gorseller": [
+    {
+     "renk": "Avio Blue",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2027/XMAX300ASVH/2027-Yamaha-XMAX300ASVH-EU-Avio_Blue-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/91b06d60f7419c1e2e0b498e6f14a5eb0a12904d.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/scooters/sport/pdp/xmax-300-tech-max-plus-2026/",
+   "ad": "XMAX 300 Tech MAX+",
+   "yil": 2026,
+   "kategori": "maxi_scooter",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/scooters/sport/pdp/xmax-300-tech-max-plus-2026/",
+   "gorseller": [
+    {
+     "renk": "Ceramic Grey",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2026/XMAX300ASVH/2026-Yamaha-XMAX300ASVH-EU-Ceramic_Grey-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/fee9bc3bb1d9dc6f7af14a0ee86a689aac88f64d.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/scooters/sport/pdp/xmax-300/",
+   "ad": "XMAX 300",
+   "yil": 2026,
+   "kategori": "maxi_scooter",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/scooters/sport/pdp/xmax-300/",
+   "gorseller": [
+    {
+     "renk": "Icon Blue",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2026/XMAX300A/2026-Yamaha-XMAX300A-EU-Icon_Blue-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/b450ab512ae364898f9606dcf6702d85445d0056.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/scooters/sport/pdp/xmax-125-tech-max-plus/",
+   "ad": "XMAX 125 Tech MAX+",
+   "yil": 2027,
+   "kategori": "maxi_scooter",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/scooters/sport/pdp/xmax-125-tech-max-plus/",
+   "gorseller": [
+    {
+     "renk": "Avio Blue",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2027/XMAX125ASPH/2027-Yamaha-XMAX125ASPH-EU-Avio_Blue-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/3595fcb0f267f0b1173d1c912679743cdd0e9be3.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/scooters/sport/pdp/xmax-125/",
+   "ad": "XMAX 125",
+   "yil": 2027,
+   "kategori": "maxi_scooter",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/scooters/sport/pdp/xmax-125/",
+   "gorseller": [
+    {
+     "renk": "Icon Blue",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2027/XMAX125A/2027-Yamaha-XMAX125A-EU-Icon_Blue-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/b42063284cd75b5f10a42ce41ccfa3a326dbb26e.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/scooters/sport/pdp/nmax-155-tech-max/",
+   "ad": "NMAX 155 Tech MAX",
+   "yil": 2026,
+   "kategori": "maxi_scooter",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/scooters/sport/pdp/nmax-155-tech-max/",
+   "gorseller": [
+    {
+     "renk": "Crystal Graphite",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2026/G150SV/2026-Yamaha-G150SV-EU-Crystal_Graphite-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/af7b71e77fd923ad71984c7f90f7bcb8de3519bf.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/scooters/sport/pdp/nmax-125-tech-max/",
+   "ad": "NMAX 125 Tech MAX",
+   "yil": 2027,
+   "kategori": "maxi_scooter",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/scooters/sport/pdp/nmax-125-tech-max/",
+   "gorseller": [
+    {
+     "renk": "Avio Blue",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2027/G125YMSV/2027-Yamaha-G125YMSV-EU-Avio_Blue-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/0d2bb0e91386e2b9480d53855aa1203d867684ac.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/scooters/sport/pdp/nmax-125-tech-max-2026/",
+   "ad": "NMAX 125 Tech MAX",
+   "yil": 2026,
+   "kategori": "maxi_scooter",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/scooters/sport/pdp/nmax-125-tech-max-2026/",
+   "gorseller": [
+    {
+     "renk": "Ceramic Grey",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2026/G125YMSV/2026-Yamaha-G125YMSV-EU-Ceramic_Grey-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/c6ba91af49864e8a607f90780359b297a4b89da7.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/scooters/sport/pdp/nmax-125/",
+   "ad": "NMAX 125",
+   "yil": 2026,
+   "kategori": "maxi_scooter",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/scooters/sport/pdp/nmax-125/",
+   "gorseller": [
+    {
+     "renk": "Icon Blue",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2026/G125YM/2026-Yamaha-G125YM-EU-Icon_Blue-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/399f4d4ce2eabfad550722effe0e3135b82fca4f.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/scooters/sport/pdp/nmax-e/",
+   "ad": "NMAX E",
+   "yil": 2027,
+   "kategori": "maxi_scooter",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/scooters/sport/pdp/nmax-e/",
+   "gorseller": [
+    {
+     "renk": "Avio Blue",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2027/ETD050/2027-Yamaha-ETD050-EU-Avio_Blue-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/336f717802b0872c78d2cb7c0349005cb868249d.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/scooters/adventure/pdp/rw700/",
+   "ad": "RW700",
+   "yil": 2027,
+   "kategori": "maxi_scooter",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/scooters/adventure/pdp/rw700/",
+   "gorseller": [
+    {
+     "renk": "Sage Blue",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2027/RW700/2027-Yamaha-RW700-EU-Sage_Blue-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/5e62fdf44d71d3b3e83079d5aaa9d3db3f42345d.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/scooters/adventure/pdp/rw700-explore/",
+   "ad": "RW700 Explore",
+   "yil": 2027,
+   "kategori": "maxi_scooter",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/scooters/adventure/pdp/rw700-explore/",
+   "gorseller": [
+    {
+     "renk": "Forest Green",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2027/RW700DX/2027-Yamaha-RW700DX-EU-Forest_Green-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/c3576e9132f7b3a3e260733c77784362c51491ce.jpg",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.yamaha-motor.eu/gb/en/scooters/adventure/pdp/rw350/",
+   "ad": "RW350",
+   "yil": 2027,
+   "kategori": "maxi_scooter",
+   "cc": null,
+   "sayfa": "https://www.yamaha-motor.eu/gb/en/scooters/adventure/pdp/rw350/",
+   "gorseller": [
+    {
+     "renk": "Sage Blue",
+     "url": "https://cdn2.yamaha-motor.eu/prod/product-assets/2027/RW350/2027-Yamaha-RW350-EU-Sage_Blue-Studio-001-03.jpg",
+     "aci": "sag-on",
+     "ham": "araclar/katalog/onbellek/ham/06520ccac6f5dc0ddcdb06eeebde1d14fd189ec3.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  }
+ ],
+ "ziyaret": {
+  "https://www.yamaha-motor.eu/gb/en/motorcycles/supersport/": "tamam",
+  "https://www.yamaha-motor.eu/gb/en/motorcycles/hyper-naked/": "tamam",
+  "https://www.yamaha-motor.eu/gb/en/motorcycles/sport-heritage/": "tamam",
+  "https://www.yamaha-motor.eu/gb/en/motorcycles/sport-touring/": "tamam",
+  "https://www.yamaha-motor.eu/gb/en/motorcycles/adventure/": "tamam",
+  "https://www.yamaha-motor.eu/gb/en/motorcycles/125cc/": "tamam",
+  "https://www.yamaha-motor.eu/gb/en/scooters/sport/": "tamam",
+  "https://www.yamaha-motor.eu/gb/en/scooters/adventure/": "tamam",
+  "https://www.yamaha-motor.eu/gb/en/scooters/125cc/": "tamam"
+ }
+}

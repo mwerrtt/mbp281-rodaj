@@ -1,0 +1,306 @@
+{
+ "id": "indian",
+ "marka": "Indian",
+ "site": "https://www.indianmotorcycle.com/en-us/",
+ "kosullar": null,
+ "not": null,
+ "listeler": [
+  "https://www.indianmotorcycle.com/en-us/motorcycles/"
+ ],
+ "toplama": "2026-12-10",
+ "durum": "tamam",
+ "engel": [],
+ "modeller": [
+  {
+   "anahtar": "Scout Sixty Bobber|2027",
+   "ad": "Scout Sixty Bobber",
+   "yil": 2027,
+   "kategori": "cruiser",
+   "cc": null,
+   "sayfa": "https://www.indianmotorcycle.com/en-us/motorcycles/",
+   "gorseller": [
+    {
+     "renk": "Siyah",
+     "url": "https://imc-website-prod-gucsb3d8akg6cwgv.z01.azurefd.net/assets/images/motorcycles/cruiser/scout/2027/colours/scout-sixty-bobber-base/wrinkle-black/2027-IND-ScoutBobberSixty-US-WrinkleBlack-cgi-RightProfile-N27SBV61AA.webp",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/1f4096ca70c9c05cd390cd74d780515dece9070d.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "Scout Bobber|2027",
+   "ad": "Scout Bobber",
+   "yil": 2027,
+   "kategori": "cruiser",
+   "cc": null,
+   "sayfa": "https://www.indianmotorcycle.com/en-us/motorcycles/",
+   "gorseller": [
+    {
+     "renk": "Kırmızı",
+     "url": "https://imc-website-prod-gucsb3d8akg6cwgv.z01.azurefd.net/assets/images/motorcycles/cruiser/scout/2027/colours/scout-bobber-limited/sunset-red-metallic/2027-IND-ScoutBobberLimited-US-SunsetRedMetallic-cgi-RightProfile-N27SBD76AR.webp",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/5c49ea2c71dc82ab35f00c619e816d0edfca066b.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "Sport Scout|2027",
+   "ad": "Sport Scout",
+   "yil": 2027,
+   "kategori": "cruiser",
+   "cc": null,
+   "sayfa": "https://www.indianmotorcycle.com/en-us/motorcycles/",
+   "gorseller": [
+    {
+     "renk": "Yeşil",
+     "url": "https://imc-website-prod-gucsb3d8akg6cwgv.z01.azurefd.net/assets/images/motorcycles/cruiser/scout/2027/colours/sport-scout-limited/cascade-green-smoke/2027-IND-SportScoutLimited-US-CascadeGreenSmoke-cgi-RightProfile-N27SSD76AV.webp",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/6f700692f33b8fcc94bbf8c435a77ebf23cfe5e9.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "Super Scout|2027",
+   "ad": "Super Scout",
+   "yil": 2027,
+   "kategori": "cruiser",
+   "cc": null,
+   "sayfa": "https://www.indianmotorcycle.com/en-us/motorcycles/",
+   "gorseller": [
+    {
+     "renk": "Mavi",
+     "url": "https://imc-website-prod-gucsb3d8akg6cwgv.z01.azurefd.net/assets/images/motorcycles/cruiser/scout/2027/colours/super-scout-limited/steely-blue/2027-IND-SuperScoutLimited-US-SteelyBlue-cgi-RightProfile-N27SHU76AS.webp",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/48056b0c56082da326897b4c084b82075d1e6d66.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "101 Scout|2027",
+   "ad": "101 Scout",
+   "yil": 2027,
+   "kategori": "cruiser",
+   "cc": null,
+   "sayfa": "https://www.indianmotorcycle.com/en-us/motorcycles/",
+   "gorseller": [
+    {
+     "renk": "Beyaz",
+     "url": "https://imc-website-prod-gucsb3d8akg6cwgv.z01.azurefd.net/assets/images/motorcycles/cruiser/scout/2027/colours/101-scout-limited/ghost-white-vivid-crystal-super-graphite/2027-IND-SportScout101Limited-US-GhostWhiteVividCrystalSuperGraphite-cgi-RightProfile-N27SSE77AG.webp",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/39941caa493486c94e64b4d09ae0b78ecdac4e7d.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "Chief|2026",
+   "ad": "Chief",
+   "yil": 2026,
+   "kategori": "cruiser",
+   "cc": null,
+   "sayfa": "https://www.indianmotorcycle.com/en-us/motorcycles/",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://imc-website-prod-gucsb3d8akg6cwgv.z01.azurefd.net/assets/images/motorcycles/cruiser/chief/2026/2026-IND-ChiefDarkHorse-US-BlackSmoke-cgi-Right-N26DMDBHAH.webp",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/923db6529ce720b15c8049d3573aa4e85de05621.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "Chief Bobber|2026",
+   "ad": "Chief Bobber",
+   "yil": 2026,
+   "kategori": "cruiser",
+   "cc": null,
+   "sayfa": "https://www.indianmotorcycle.com/en-us/motorcycles/",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://imc-website-prod-gucsb3d8akg6cwgv.z01.azurefd.net/assets/images/motorcycles/cruiser/chief/2026/2026-IND-ChiefBobber-US-BlackMetallic-cgi-Right-N26DLBAGA1.webp",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/184a7d43fdf1f6ef390ec584207e415f1671d38f.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "Sport Chief|2026",
+   "ad": "Sport Chief",
+   "yil": 2026,
+   "kategori": "cruiser",
+   "cc": null,
+   "sayfa": "https://www.indianmotorcycle.com/en-us/motorcycles/",
+   "gorseller": [
+    {
+     "renk": "Kırmızı",
+     "url": "https://imc-website-prod-gucsb3d8akg6cwgv.z01.azurefd.net/assets/images/motorcycles/cruiser/chief/2027/colours/sport-chief/indy-red/2026-IND-SportChiefDarkhorse-US-IndyRed-cgi-Right-N26DSDBHAR.webp",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/f7138af8342f904ddb1bcc921d51a2c2e53e2b08.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "Super Chief|2026",
+   "ad": "Super Chief",
+   "yil": 2026,
+   "kategori": "cruiser",
+   "cc": null,
+   "sayfa": "https://www.indianmotorcycle.com/en-us/motorcycles/",
+   "gorseller": [
+    {
+     "renk": "chalk",
+     "url": "https://imc-website-prod-gucsb3d8akg6cwgv.z01.azurefd.net/assets/images/motorcycles/cruiser/chief/2027/colours/super-chief-limited/chalk/2026-IND-SuperChiefLimited-US-Chalk-cgi-Right-N26DBABHA8.webp",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/b47f8891546e320139c71a7dcf704e939675aac2.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "Chief Vintage|2026",
+   "ad": "Chief Vintage",
+   "yil": 2026,
+   "kategori": "cruiser",
+   "cc": null,
+   "sayfa": "https://www.indianmotorcycle.com/en-us/motorcycles/",
+   "gorseller": [
+    {
+     "renk": "Kırmızı",
+     "url": "https://imc-website-prod-gucsb3d8akg6cwgv.z01.azurefd.net/assets/images/motorcycles/cruiser/chief/2027/colours/chief-vintage/indian-motorcycle-red/2026-IND-ChiefVintage-US-IndianMotorcycleRed-cgi-Right-N26DNDBHAG.webp",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/c45a6d306ee97cbc387b30d7876dc3957a206ae5.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "Challenger|2027",
+   "ad": "Challenger",
+   "yil": 2027,
+   "kategori": "touring",
+   "cc": null,
+   "sayfa": "https://www.indianmotorcycle.com/en-us/motorcycles/",
+   "gorseller": [
+    {
+     "renk": "crimson metallic",
+     "url": "https://imc-website-prod-gucsb3d8akg6cwgv.z01.azurefd.net/assets/images/motorcycles/bagger/challenger/2027/colours/challenger-base-black-finish/crimson-metallic/2027-IND-ChallengerBaseBlkFinish-US-CrimsonMetallic-cgi-RightProfile-N27LCBSSAD.webp",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/fd73816edcd34cc732ac3754208d06f0df7ab429.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "Challenger Limited|2027",
+   "ad": "Challenger Limited",
+   "yil": 2027,
+   "kategori": "touring",
+   "cc": null,
+   "sayfa": "https://www.indianmotorcycle.com/en-us/motorcycles/",
+   "gorseller": [
+    {
+     "renk": "Siyah",
+     "url": "https://imc-website-prod-gucsb3d8akg6cwgv.z01.azurefd.net/assets/images/motorcycles/bagger/challenger/2027/colours/challenger-limited-black-finish/ghost-white-vivid-crystal-black-metallic/2027-IND-ChallengerLimitedBlkFinish-US-GhostWhiteVividCrystalBlackMetallic-cgi-RightProfile-N27LCXSSA3.webp",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/9f06608ded355f02bcf31bc798f79c5fa1bf12ca.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "Chieftain|2027",
+   "ad": "Chieftain",
+   "yil": 2027,
+   "kategori": "touring",
+   "cc": null,
+   "sayfa": "https://www.indianmotorcycle.com/en-us/motorcycles/",
+   "gorseller": [
+    {
+     "renk": "Gümüş",
+     "url": "https://imc-website-prod-gucsb3d8akg6cwgv.z01.azurefd.net/assets/images/motorcycles/bagger/chieftain/2027/colours/chieftain-base-black-finish/turbo-silver/2027-IND-ChieftainBaseBlkFinish-US-TurboSilver-cgi-RightProfile-N27LFBSSAT.webp",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/6a7244fc917a6b0ff8437444bc5dc3f0450e5529.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "Chieftain Limited|2027",
+   "ad": "Chieftain Limited",
+   "yil": 2027,
+   "kategori": "touring",
+   "cc": null,
+   "sayfa": "https://www.indianmotorcycle.com/en-us/motorcycles/",
+   "gorseller": [
+    {
+     "renk": "Mavi",
+     "url": "https://imc-website-prod-gucsb3d8akg6cwgv.z01.azurefd.net/assets/images/motorcycles/bagger/chieftain/2027/colours/chieftain-limited-black-finish/bright-deep-blue-metallic/2027-IND-ChieftainLimitedBlkFinish-US-BrightDeepBlueMetallic-cgi-RightProfile-N27LFXSSAF.webp",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/891a11f9b6b72eedfdbc957e437592f909611bfc.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "Pursuit Limited|2027",
+   "ad": "Pursuit Limited",
+   "yil": 2027,
+   "kategori": "touring",
+   "cc": null,
+   "sayfa": "https://www.indianmotorcycle.com/en-us/motorcycles/",
+   "gorseller": [
+    {
+     "renk": "Gümüş",
+     "url": "https://imc-website-prod-gucsb3d8akg6cwgv.z01.azurefd.net/assets/images/motorcycles/touring/pursuit/2027/colours/pursuit-limited-black-finish/turbo-silver/2027-IND-PursuitLimitedBlkFinish-US-TurboSilver-cgi-RightProfile-N27LDXSSAT.webp",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/92331e59d20d5d429a9427f9994ced73c6c9959d.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "Roadmaster Limited|2027",
+   "ad": "Roadmaster Limited",
+   "yil": 2027,
+   "kategori": "touring",
+   "cc": null,
+   "sayfa": "https://www.indianmotorcycle.com/en-us/motorcycles/",
+   "gorseller": [
+    {
+     "renk": "Kırmızı",
+     "url": "https://imc-website-prod-gucsb3d8akg6cwgv.z01.azurefd.net/assets/images/motorcycles/touring/roadmaster/2027/colours/roadmaster-limited-black-finish/sunset-red-metallic/2027-IND-RoadmasterLimitedBlkFinish-US-SunsetRedMetallic-cgi-RightProfile-N27LGXSSAS.webp",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/7b5c2ccac35d8d9f7b31e360f5aebff2265469dd.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  }
+ ],
+ "ziyaret": {
+  "https://www.indianmotorcycle.com/en-us/motorcycles/": "tamam"
+ }
+}

@@ -1,0 +1,493 @@
+{
+ "id": "harley",
+ "marka": "Harley-Davidson",
+ "site": "https://www.harley-davidson.com/gb/en/",
+ "kosullar": null,
+ "not": null,
+ "listeler": [
+  "https://www.harley-davidson.com/gb/en/motorcycles/index.html"
+ ],
+ "toplama": "2026-12-10",
+ "durum": "tamam",
+ "engel": [],
+ "modeller": [
+  {
+   "anahtar": "https://www.harley-davidson.com/gb/en/motorcycles/harley-davidson-sprint-440.html",
+   "ad": "Sprint 440",
+   "yil": 2027,
+   "kategori": "naked",
+   "cc": 440,
+   "sayfa": "https://www.harley-davidson.com/gb/en/motorcycles/harley-davidson-sprint-440.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.harley-davidson.com/ctfasset/5vy1mse9fkav/6JIVNZ5RDdchT6HHqrb0FH/b4872efd8ce1941818922dc8628e583f/2027-harley-davidson-sprint-440-m04-motorcycle-01.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/f8c733b5bc91bdac61779977bd996e86017d8ee7.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.harley-davidson.com/gb/en/motorcycles/street-glide.html",
+   "ad": "Street Glide",
+   "yil": 2027,
+   "kategori": "touring",
+   "cc": 1923,
+   "sayfa": "https://www.harley-davidson.com/gb/en/motorcycles/street-glide.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.harley-davidson.com/ctfasset/5vy1mse9fkav/6ijAXwxgTBgfGcMLP10N4T/43a074b3347c3403dac75592f8bf8bce/2027-street-glide-n09b-motorcycle-01.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/0caaa90a90fecca504d1123e669c4175825920e6.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.harley-davidson.com/gb/en/motorcycles/road-glide.html",
+   "ad": "Road Glide",
+   "yil": 2027,
+   "kategori": "touring",
+   "cc": 1923,
+   "sayfa": "https://www.harley-davidson.com/gb/en/motorcycles/road-glide.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.harley-davidson.com/ctfasset/5vy1mse9fkav/6tEJlD4VNQaIsVV1459JEx/821c9fc46983e2a5b08cbf49a437b1a6/2027-road-glide-n10-motorcycle-01.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/2f49743257ffeb7a4069935334c4723e2c6088f1.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.harley-davidson.com/gb/en/motorcycles/road-king-st.html",
+   "ad": "Road King ST",
+   "yil": 2027,
+   "kategori": "touring",
+   "cc": 1923,
+   "sayfa": "https://www.harley-davidson.com/gb/en/motorcycles/road-king-st.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.harley-davidson.com/ctfasset/5vy1mse9fkav/4ebT1pTAh7HU2sKV25VIn6/86844735a6fafbcbf20aea95b55db68c/2027-road-king-st-m04b-motorcycle-01.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/35e329bdfb0accc22d36dd951c30a74307591f8b.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.harley-davidson.com/gb/en/motorcycles/street-glide-st.html",
+   "ad": "Street Glide ST",
+   "yil": 2027,
+   "kategori": "touring",
+   "cc": 1923,
+   "sayfa": "https://www.harley-davidson.com/gb/en/motorcycles/street-glide-st.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.harley-davidson.com/ctfasset/5vy1mse9fkav/tfHClDjsBeanyr1OuZu33/3cd80a662af81d7ab05cb4f5be6af097/2027-street-glide-st-n18b-motorcycle-01.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/683950de039e5b4fabea4f4179bb49e71a772a96.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.harley-davidson.com/gb/en/motorcycles/road-glide-st.html",
+   "ad": "Road Glide ST",
+   "yil": 2027,
+   "kategori": "touring",
+   "cc": 1923,
+   "sayfa": "https://www.harley-davidson.com/gb/en/motorcycles/road-glide-st.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.harley-davidson.com/ctfasset/5vy1mse9fkav/70tMBYJy1a8HdV0LIRhwkw/5c898df56311fd68fcb0fb2e3a6d7c31/2027-road-glide-st-f22b-motorcycle-01.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/14a6ad0960d327fae74511a7ecfeb9165ca500dc.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.harley-davidson.com/gb/en/motorcycles/street-glide-limited.html",
+   "ad": "Street Glide Limited",
+   "yil": 2027,
+   "kategori": "touring",
+   "cc": 1923,
+   "sayfa": "https://www.harley-davidson.com/gb/en/motorcycles/street-glide-limited.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.harley-davidson.com/ctfasset/5vy1mse9fkav/5MSy7fMEzneiqg5A7jlk6a/c03dd6ccad879a565b85b04397b673d6/2027-street-glide-limited-n10-motorcycle-01.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/19dc3cf5ad8f4a8cbc629b067c91bf235fe062db.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.harley-davidson.com/gb/en/motorcycles/road-glide-limited.html",
+   "ad": "Road Glide Limited",
+   "yil": 2027,
+   "kategori": "touring",
+   "cc": 1923,
+   "sayfa": "https://www.harley-davidson.com/gb/en/motorcycles/road-glide-limited.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.harley-davidson.com/ctfasset/5vy1mse9fkav/5xTsmSqbEIzcjzNDcUe11y/8df655f749fc1ab8951a33f00ae3a75d/2027-road-glide-limited-n03-motorcycle-01.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/57ec368a2779712a4cf4f2423ebf5ab53d08a65c.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.harley-davidson.com/gb/en/motorcycles/cvo-road-glide.html",
+   "ad": "CVO Road Glide",
+   "yil": 2027,
+   "kategori": "touring",
+   "cc": 1977,
+   "sayfa": "https://www.harley-davidson.com/gb/en/motorcycles/cvo-road-glide.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.harley-davidson.com/ctfasset/5vy1mse9fkav/1REjq9lNz1ZobclD5r5DQy/d84eaa63c5b348ed17c6738658a22a09/2027-cvo-road-glide-m91b-motorcycle-01.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/5700b2c1012bf4898cba261b9de37678abe95950.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.harley-davidson.com/gb/en/motorcycles/cvo-road-glide-st.html",
+   "ad": "CVO Road Glide ST",
+   "yil": 2027,
+   "kategori": "touring",
+   "cc": 1977,
+   "sayfa": "https://www.harley-davidson.com/gb/en/motorcycles/cvo-road-glide-st.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.harley-davidson.com/ctfasset/5vy1mse9fkav/47O5kyhcxve5A1xTp3HGDK/eabedcc5f8366111cf22232df248f84b/2027-cvo-road-glide-st-m93b-motorcycle-01.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/ec1bc019c0c6f7b421fae816457f48391598cd1e.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.harley-davidson.com/gb/en/motorcycles/cvo-street-glide-st.html",
+   "ad": "CVO Street Glide ST",
+   "yil": 2027,
+   "kategori": "touring",
+   "cc": 1977,
+   "sayfa": "https://www.harley-davidson.com/gb/en/motorcycles/cvo-street-glide-st.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.harley-davidson.com/ctfasset/5vy1mse9fkav/3NkfsG14fo57B2N8xGhV56/0ff611ffaf1556f95799be23ec9cdb2e/2027-cvo-street-glide-st-m95b-motorcycle-01.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/bcf8fdfb65387f2957b093ae7e02124a0422f4f7.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.harley-davidson.com/gb/en/motorcycles/cvo-street-glide-limited.html",
+   "ad": "CVO Street Glide Limited",
+   "yil": 2027,
+   "kategori": "touring",
+   "cc": 1977,
+   "sayfa": "https://www.harley-davidson.com/gb/en/motorcycles/cvo-street-glide-limited.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.harley-davidson.com/ctfasset/5vy1mse9fkav/27yXshkH3xsf4gcwyaQROP/7245f0489dd12731ef11c7ba6972c1ed/2027-cvo-street-glide-limited-m66-motorcycle-01.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/ea755d53b91b2d788edadddcec38279f2b209db6.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.harley-davidson.com/gb/en/motorcycles/deadwood.html",
+   "ad": "Deadwood 016b",
+   "yil": 2027,
+   "kategori": "cruiser",
+   "cc": 1923,
+   "sayfa": "https://www.harley-davidson.com/gb/en/motorcycles/deadwood.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.harley-davidson.com/ctfasset/5vy1mse9fkav/2FqVNFrnhM5nv4QspkPKvu/b32466762203f8365857581d4c16974b/2027-deadwood-016b-motorcycle-01.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/4e374e546fe0c1173de04364f4b190d80c12fb86.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.harley-davidson.com/gb/en/motorcycles/super-glide.html",
+   "ad": "Super Glide",
+   "yil": 2027,
+   "kategori": "touring",
+   "cc": 1923,
+   "sayfa": "https://www.harley-davidson.com/gb/en/motorcycles/super-glide.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.harley-davidson.com/ctfasset/5vy1mse9fkav/tLbbjD6Iec8L4QO8EPCAh/2a40b87628c96b3bc25b87ba87f1009e/2027-super-glide-m98-motorcycle-01.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/51bdc8d4c2a5a76ea4f0f8af0b5c2d0ad8556d97.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.harley-davidson.com/gb/en/motorcycles/street-bob.html",
+   "ad": "Street Bob",
+   "yil": 2027,
+   "kategori": "cruiser",
+   "cc": 1923,
+   "sayfa": "https://www.harley-davidson.com/gb/en/motorcycles/street-bob.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.harley-davidson.com/ctfasset/5vy1mse9fkav/6vaYrM35Vnr1XLaOq4Lk1C/98a7f405e84c81f619d8ee0b1154d6a6/2027-street-bob-m74lc-motorcycle-01.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/57f1b86f3ff32d9bf0cc227379aef5220c692437.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.harley-davidson.com/gb/en/motorcycles/low-rider-s.html",
+   "ad": "Low Rider S",
+   "yil": 2027,
+   "kategori": "cruiser",
+   "cc": 1923,
+   "sayfa": "https://www.harley-davidson.com/gb/en/motorcycles/low-rider-s.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.harley-davidson.com/ctfasset/5vy1mse9fkav/3r380cKVJjQ9P4oD1t8nWV/ec5fa7027fa3260723e3bdb1b2cd4919/2027-low-rider-s-m04b-motorcycle-nav.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/41b7ce31f475a4d8ced4e2a9eb0a4d27b5b8d37a.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.harley-davidson.com/gb/en/motorcycles/heritage-classic.html",
+   "ad": "Heritage Classic",
+   "yil": 2027,
+   "kategori": "cruiser",
+   "cc": 1923,
+   "sayfa": "https://www.harley-davidson.com/gb/en/motorcycles/heritage-classic.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.harley-davidson.com/ctfasset/5vy1mse9fkav/3al7pfimMCOlrYyznw0UWn/9f918accbc8507fe5863c50ef63b290e/2027-heritage-classic-n10lb-motorcycle-01.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/06162f50739b7e8be9a8980bcd20fff8a190e61a.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.harley-davidson.com/gb/en/motorcycles/fat-boy.html",
+   "ad": "Fat Boy",
+   "yil": 2027,
+   "kategori": "cruiser",
+   "cc": 1923,
+   "sayfa": "https://www.harley-davidson.com/gb/en/motorcycles/fat-boy.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.harley-davidson.com/ctfasset/5vy1mse9fkav/5EAjqMuRsL8lRQMyUChrMV/109f53eb8cb403672128f2d8906926a7/2027-fat-boy-m98-motorcycle-01.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/10b706a0bfff802925f200277a572cca153ea239.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.harley-davidson.com/gb/en/motorcycles/breakout.html",
+   "ad": "Breakout 016b",
+   "yil": 2027,
+   "kategori": "cruiser",
+   "cc": 1923,
+   "sayfa": "https://www.harley-davidson.com/gb/en/motorcycles/breakout.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.harley-davidson.com/ctfasset/5vy1mse9fkav/23VsBSlMWILuiuJFJuCU3b/97a807af87af72581e051c15d25880ff/2027-breakout-016b-motorcycle-01.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/a6961450495b007dd8f43a27ae9b150737f6226d.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.harley-davidson.com/gb/en/motorcycles/low-rider-st.html",
+   "ad": "Low Rider ST",
+   "yil": 2027,
+   "kategori": "cruiser",
+   "cc": 1923,
+   "sayfa": "https://www.harley-davidson.com/gb/en/motorcycles/low-rider-st.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.harley-davidson.com/ctfasset/5vy1mse9fkav/RCWsqkFmT1VpyTuCWXUqz/74606f3da55f63fee99b9de2f6448a17/2027-low-rider-st-m98b-motorcycle-01.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/fdc7e0237ce5f321354c725274ace1702caf2e11.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.harley-davidson.com/gb/en/motorcycles/road-glide-3.html",
+   "ad": "Road Glide 3",
+   "yil": 2027,
+   "kategori": "touring",
+   "cc": 1923,
+   "sayfa": "https://www.harley-davidson.com/gb/en/motorcycles/road-glide-3.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.harley-davidson.com/ctfasset/5vy1mse9fkav/5RLVc8pJV1RTDhWGn2pQNB/34305d07989829297c6620078e7011e4/2027-road-glide-3-n01b-motorcycle-01.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/a7caf702e7af0abbaee4fcd5b93180e804b173cf.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.harley-davidson.com/gb/en/motorcycles/street-glide-3-limited.html",
+   "ad": "Street Glide 3 Limited",
+   "yil": 2027,
+   "kategori": "touring",
+   "cc": 1923,
+   "sayfa": "https://www.harley-davidson.com/gb/en/motorcycles/street-glide-3-limited.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.harley-davidson.com/ctfasset/5vy1mse9fkav/5yyWPOMajWQ44LfB8LXarH/6eb205c198b1e171901705ae6e077db1/2027-street-glide-3-limited-m98-motorcycle-01.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/f568fa802ecf1cde68c76fdf6c6cc92058ef4c1c.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.harley-davidson.com/gb/en/motorcycles/cvo-street-glide-3-limited.html",
+   "ad": "CVO Street Glide 3 Limited",
+   "yil": 2027,
+   "kategori": "touring",
+   "cc": 1977,
+   "sayfa": "https://www.harley-davidson.com/gb/en/motorcycles/cvo-street-glide-3-limited.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.harley-davidson.com/ctfasset/5vy1mse9fkav/604SpnkoansSrFUYOsGzdU/17a5d41b2cf6db017f93e09020fe560a/2027-cvo-street-glide-3-limited-m92b-motorcycle-01.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/6cb83826c1d99a0397942d6f69546c9a4ad35cb3.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.harley-davidson.com/gb/en/motorcycles/pan-america-1250-special.html",
+   "ad": "Pan America 1250 Special",
+   "yil": 2027,
+   "kategori": "adventure",
+   "cc": 1252,
+   "sayfa": "https://www.harley-davidson.com/gb/en/motorcycles/pan-america-1250-special.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.harley-davidson.com/ctfasset/5vy1mse9fkav/3IdGbApZA83tZIqVLAr44k/4bfa72c3089a425c720f7ec954de5700/2027-pan-america-1250-special-m04lb-motorcycle-01.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/49cc88b813f4bccc23b334aa8f617ffaedd01379.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.harley-davidson.com/gb/en/motorcycles/sportster-s.html",
+   "ad": "Sportster S",
+   "yil": 2027,
+   "kategori": "cruiser",
+   "cc": 1252,
+   "sayfa": "https://www.harley-davidson.com/gb/en/motorcycles/sportster-s.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.harley-davidson.com/ctfasset/5vy1mse9fkav/VPlkDK0I9Tg5DlHnPbfzG/4344787786c9b88d1c69ee721cfb4fb1/2027-sportster-s-n01b-motorcycle-nav.jpg",
+     "aci": "sag",
+     "ham": "araclar/katalog/onbellek/ham/6b1c402e9b362d575aa19ab96fc3e53bf0fe06ba.jpg",
+     "indirildi": true,
+     "tur": "image/jpeg"
+    }
+   ]
+  }
+ ],
+ "ziyaret": {
+  "https://www.harley-davidson.com/gb/en/motorcycles/index.html": "tamam",
+  "https://www.harley-davidson.com/gb/en/motorcycles/harley-davidson-sprint-440.html": "tamam",
+  "https://www.harley-davidson.com/gb/en/motorcycles/street-glide.html": "tamam",
+  "https://www.harley-davidson.com/gb/en/motorcycles/road-glide.html": "tamam",
+  "https://www.harley-davidson.com/gb/en/motorcycles/road-king-st.html": "tamam",
+  "https://www.harley-davidson.com/gb/en/motorcycles/street-glide-st.html": "tamam",
+  "https://www.harley-davidson.com/gb/en/motorcycles/road-glide-st.html": "tamam",
+  "https://www.harley-davidson.com/gb/en/motorcycles/street-glide-limited.html": "tamam",
+  "https://www.harley-davidson.com/gb/en/motorcycles/road-glide-limited.html": "tamam",
+  "https://www.harley-davidson.com/gb/en/motorcycles/cvo-road-glide.html": "tamam",
+  "https://www.harley-davidson.com/gb/en/motorcycles/cvo-road-glide-st.html": "tamam",
+  "https://www.harley-davidson.com/gb/en/motorcycles/cvo-street-glide-st.html": "tamam",
+  "https://www.harley-davidson.com/gb/en/motorcycles/cvo-street-glide-limited.html": "tamam",
+  "https://www.harley-davidson.com/gb/en/motorcycles/deadwood.html": "tamam",
+  "https://www.harley-davidson.com/gb/en/motorcycles/super-glide.html": "tamam",
+  "https://www.harley-davidson.com/gb/en/motorcycles/street-bob.html": "tamam",
+  "https://www.harley-davidson.com/gb/en/motorcycles/low-rider-s.html": "tamam",
+  "https://www.harley-davidson.com/gb/en/motorcycles/heritage-classic.html": "tamam",
+  "https://www.harley-davidson.com/gb/en/motorcycles/fat-boy.html": "tamam",
+  "https://www.harley-davidson.com/gb/en/motorcycles/breakout.html": "tamam",
+  "https://www.harley-davidson.com/gb/en/motorcycles/low-rider-st.html": "tamam",
+  "https://www.harley-davidson.com/gb/en/motorcycles/road-glide-3.html": "tamam",
+  "https://www.harley-davidson.com/gb/en/motorcycles/street-glide-3-limited.html": "tamam",
+  "https://www.harley-davidson.com/gb/en/motorcycles/cvo-street-glide-3-limited.html": "tamam",
+  "https://www.harley-davidson.com/gb/en/motorcycles/pan-america-1250-special.html": "tamam",
+  "https://www.harley-davidson.com/gb/en/motorcycles/sportster-s.html": "tamam"
+ }
+}

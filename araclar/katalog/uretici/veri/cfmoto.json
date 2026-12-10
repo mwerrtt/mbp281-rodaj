@@ -1,0 +1,324 @@
+{
+ "id": "cfmoto",
+ "marka": "CFMoto",
+ "site": "https://www.cfmoto.com.tr/",
+ "kosullar": null,
+ "not": null,
+ "listeler": [
+  "https://www.cfmoto.com.tr/"
+ ],
+ "toplama": "2026-12-10",
+ "durum": "tamam",
+ "engel": [],
+ "modeller": [
+  {
+   "anahtar": "https://www.cfmoto.com.tr/urunler/250-nk",
+   "ad": "250NK",
+   "yil": null,
+   "kategori": "naked",
+   "cc": 249,
+   "sayfa": "https://www.cfmoto.com.tr/urunler/250-nk",
+   "gorseller": [
+    {
+     "renk": "Mavi",
+     "url": "https://www.cfmoto.com.tr/images/urunler/menu/250NK_Athens-Blue.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/031ab22de4aaf6033fcb2ad05a90986f2e8a36ff.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.cfmoto.com.tr/urunler/650-nk",
+   "ad": "650NK",
+   "yil": null,
+   "kategori": "naked",
+   "cc": 649,
+   "sayfa": "https://www.cfmoto.com.tr/urunler/650-nk",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.cfmoto.com.tr/images/urunler/menu/650-nk.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/610cd1c91f6cf42964e042f307fd71b9d199608e.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.cfmoto.com.tr/urunler/250-sr",
+   "ad": "250SR",
+   "yil": null,
+   "kategori": "spor",
+   "cc": 249,
+   "sayfa": "https://www.cfmoto.com.tr/urunler/250-sr",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.cfmoto.com.tr/images/urunler/menu/250SR%20menu%20photo.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/e71be8e076a874b13e1e0ea203b7d6fab3313a40.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.cfmoto.com.tr/urunler/450-sr",
+   "ad": "450SR",
+   "yil": null,
+   "kategori": "spor",
+   "cc": 450,
+   "sayfa": "https://www.cfmoto.com.tr/urunler/450-sr",
+   "gorseller": [
+    {
+     "renk": "Siyah",
+     "url": "https://www.cfmoto.com.tr/images/urunler/menu/450SR_2023%20zircon%20black%20-%20menu%20gorsel.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/adff0c6799f8933bfbbf1baab1ef6d85fd22b538.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.cfmoto.com.tr/urunler/250sr-yeni",
+   "ad": "250SR Yeni",
+   "yil": null,
+   "kategori": "spor",
+   "cc": 249,
+   "sayfa": "https://www.cfmoto.com.tr/urunler/250sr-yeni",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.cfmoto.com.tr/images/urunler/menu/250sr-(yeni).png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/815045fb3fa87230dbe700dc76afd40b5e699128.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.cfmoto.com.tr/urunler/675-sr-r",
+   "ad": "675 SR-R",
+   "yil": null,
+   "kategori": "spor",
+   "cc": 675,
+   "sayfa": "https://www.cfmoto.com.tr/urunler/675-sr-r",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.cfmoto.com.tr/images/urunler/menu/675-sr-r.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/f63418305da1b4053b25a14e8b5d464dffce30e9.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.cfmoto.com.tr/urunler/250cl-x",
+   "ad": "250CL-X",
+   "yil": null,
+   "kategori": "klasik",
+   "cc": 249,
+   "sayfa": "https://www.cfmoto.com.tr/urunler/250cl-x",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.cfmoto.com.tr/images/urunler/menu/250cl-x.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/eafc5187db097d61ed8dda36a2a91910c771976e.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.cfmoto.com.tr/urunler/450cl-c",
+   "ad": "450 CL-C",
+   "yil": null,
+   "kategori": "cruiser",
+   "cc": 449,
+   "sayfa": "https://www.cfmoto.com.tr/urunler/450cl-c",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.cfmoto.com.tr/images/urunler/menu/450-cl-c.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/f3aa9dd62fb67d0d68b00321eec065a0f34fcde3.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.cfmoto.com.tr/urunler/700cl-x-heritage",
+   "ad": "700CL-X HERITAGE",
+   "yil": null,
+   "kategori": "klasik",
+   "cc": 693,
+   "sayfa": "https://www.cfmoto.com.tr/urunler/700cl-x-heritage",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.cfmoto.com.tr/images/urunler/menu/700cl-x-heritage.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/392c1936327e9780cb0a33d0b2998d6e4c943dd1.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.cfmoto.com.tr/urunler/700cl-x-sport",
+   "ad": "700CL-X SPORT",
+   "yil": null,
+   "kategori": "klasik",
+   "cc": 693,
+   "sayfa": "https://www.cfmoto.com.tr/urunler/700cl-x-sport",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.cfmoto.com.tr/images/urunler/menu/700cl-x-sport.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/ba7fbcdb815b5572a1e01c0b7fe2ea23e5b4722b.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.cfmoto.com.tr/urunler/250-cl-c",
+   "ad": "250 CL-C",
+   "yil": null,
+   "kategori": "cruiser",
+   "cc": 249,
+   "sayfa": "https://www.cfmoto.com.tr/urunler/250-cl-c",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.cfmoto.com.tr/images/urunler/menu/250-cl-c.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/a5dddbce0789b364c2c80cb035ff2a2d0b49d52e.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.cfmoto.com.tr/urunler/450-mt",
+   "ad": "450MT",
+   "yil": null,
+   "kategori": "adventure",
+   "cc": 449,
+   "sayfa": "https://www.cfmoto.com.tr/urunler/450-mt",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.cfmoto.com.tr/images/urunler/menu/450mt.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/06f5bb7ec149b01d2cd9f30ab033baa7af47ddb2.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.cfmoto.com.tr/urunler/700mt",
+   "ad": "700MT",
+   "yil": null,
+   "kategori": "adventure",
+   "cc": null,
+   "sayfa": "https://www.cfmoto.com.tr/urunler/700mt",
+   "gorseller": [
+    {
+     "renk": "Beyaz",
+     "url": "https://www.cfmoto.com.tr/images/urunler/menu/700MT_Nebula-White_Right-min.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/9d6eb6010bea5e9cf70b64375322f39ca4e0a4ad.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.cfmoto.com.tr/urunler/650-mt",
+   "ad": "650MT Çantalı",
+   "yil": null,
+   "kategori": "adventure",
+   "cc": 649,
+   "sayfa": "https://www.cfmoto.com.tr/urunler/650-mt",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.cfmoto.com.tr/images/urunler/menu/650mt.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/8afed22753ef94f2001ffd9ab485b7ed5eb02cd2.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.cfmoto.com.tr/urunler/800-mt-sport",
+   "ad": "800MT SPORT Çantalı",
+   "yil": null,
+   "kategori": "adventure",
+   "cc": 799,
+   "sayfa": "https://www.cfmoto.com.tr/urunler/800-mt-sport",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.cfmoto.com.tr/images/urunler/menu/800mt-sport.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/ffb3ce58bb6784fa38666b68b1917b39d9112871.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.cfmoto.com.tr/urunler/800-mt-touring",
+   "ad": "800MT TOURING Çantalı",
+   "yil": null,
+   "kategori": "adventure",
+   "cc": 799,
+   "sayfa": "https://www.cfmoto.com.tr/urunler/800-mt-touring",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.cfmoto.com.tr/images/urunler/menu/800mt-touring.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/c6c8ba99ce198c55612ccec93fb45fe137c5e363.png",
+     "indirildi": true
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.cfmoto.com.tr/urunler/250-dual",
+   "ad": "250 DUAL",
+   "yil": null,
+   "kategori": "adventure",
+   "cc": 249,
+   "sayfa": "https://www.cfmoto.com.tr/urunler/250-dual",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.cfmoto.com.tr/images/urunler/menu/250dual.png",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/9f41f683e4814473c7ae23b2bf68fee9712d701e.png",
+     "indirildi": true
+    }
+   ]
+  }
+ ],
+ "ziyaret": {
+  "https://www.cfmoto.com.tr/": "tamam",
+  "https://www.cfmoto.com.tr/urunler/250-nk": "tamam",
+  "https://www.cfmoto.com.tr/urunler/650-nk": "tamam",
+  "https://www.cfmoto.com.tr/urunler/250-sr": "tamam",
+  "https://www.cfmoto.com.tr/urunler/450-sr": "tamam",
+  "https://www.cfmoto.com.tr/urunler/250sr-yeni": "tamam",
+  "https://www.cfmoto.com.tr/urunler/675-sr-r": "tamam",
+  "https://www.cfmoto.com.tr/urunler/250cl-x": "tamam",
+  "https://www.cfmoto.com.tr/urunler/450cl-c": "tamam",
+  "https://www.cfmoto.com.tr/urunler/700cl-x-heritage": "tamam",
+  "https://www.cfmoto.com.tr/urunler/700cl-x-sport": "tamam",
+  "https://www.cfmoto.com.tr/urunler/250-cl-c": "tamam",
+  "https://www.cfmoto.com.tr/urunler/450-mt": "tamam",
+  "https://www.cfmoto.com.tr/urunler/700mt": "tamam",
+  "https://www.cfmoto.com.tr/urunler/650-mt": "tamam",
+  "https://www.cfmoto.com.tr/urunler/800-mt-sport": "tamam",
+  "https://www.cfmoto.com.tr/urunler/800-mt-touring": "tamam",
+  "https://www.cfmoto.com.tr/urunler/250-dual": "tamam"
+ }
+}

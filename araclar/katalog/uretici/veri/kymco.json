@@ -1,0 +1,345 @@
+{
+ "id": "kymco",
+ "marka": "Kymco",
+ "site": "https://www.kymco.com.tr/tr/",
+ "kosullar": null,
+ "not": null,
+ "listeler": [
+  "https://www.kymco.com.tr/tr/"
+ ],
+ "toplama": "2026-12-10",
+ "durum": "tamam",
+ "engel": [],
+ "modeller": [
+  {
+   "anahtar": "https://www.kymco.com.tr/tr/krv-200-tcs.html",
+   "ad": "Krv 200 TCS",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": null,
+   "sayfa": "https://www.kymco.com.tr/tr/krv-200-tcs.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kymco.com.tr/asset/images/modeller/scooter/krv-200-tcs/renkler/kymco-1.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/916ec7fb24905b15b2945746d744df6ae5fcc7ee.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": null,
+     "url": "https://www.kymco.com.tr/asset/images/modeller/scooter/krv-200-tcs/renkler/kymco-2.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/1907f221787d1d2e211dafb036cf0effa1330af2.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kymco.com.tr/tr/people-s-200.html",
+   "ad": "People S 200",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": null,
+   "sayfa": "https://www.kymco.com.tr/tr/people-s-200.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kymco.com.tr/asset/images/modeller/scooter/people-s-200/renkler/kymco-1.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/20a0c8985f885d83aa4b5f98dab561c0a9e715be.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": null,
+     "url": "https://www.kymco.com.tr/asset/images/modeller/scooter/people-s-200/renkler/kymco-2.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/f8188c1abd27cda0a14477d0e70b285a23103d26.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kymco.com.tr/tr/dink-r-150.html",
+   "ad": "Dink R 150",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": null,
+   "sayfa": "https://www.kymco.com.tr/tr/dink-r-150.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kymco.com.tr/asset/images/modeller/scooter/dink-r-150/renkler/kymco-1.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/b0b8d7c33ab413a9839f312a343d01697224c36f.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kymco.com.tr/tr/sky-town-125.html",
+   "ad": "Sky Town 125",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": null,
+   "sayfa": "https://www.kymco.com.tr/tr/sky-town-125.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kymco.com.tr/asset/images/modeller/scooter/sky-town-125/renkler/kymco-1.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/785e979625abecb9b007a59a3f2cdc5c7ee44212.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kymco.com.tr/tr/agility-s-125i.html",
+   "ad": "Agility S 125i",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": null,
+   "sayfa": "https://www.kymco.com.tr/tr/agility-s-125i.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kymco.com.tr/asset/images/modeller/scooter/agility-s-125i/renkler/kymco-1.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/80ce6c57a047056b9ca89255286e3f3a49ec8b66.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": null,
+     "url": "https://www.kymco.com.tr/asset/images/modeller/scooter/agility-s-125i/renkler/kymco-2.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/dc8effa27233bb7c60cc6d1455fe3b73db8e4320.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kymco.com.tr/tr/ak-550-premium.html",
+   "ad": "Ak 550 Premium",
+   "yil": null,
+   "kategori": "maxi_scooter",
+   "cc": null,
+   "sayfa": "https://www.kymco.com.tr/tr/ak-550-premium.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kymco.com.tr/asset/images/modeller/maxi-scooter/ak-550-premium/renkler/kymco-1.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/fec9dd4a92e64dfffb7cce974c35d515837f7855.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": null,
+     "url": "https://www.kymco.com.tr/asset/images/modeller/maxi-scooter/ak-550-premium/renkler/kymco-2.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/b75250ac7ecfaf793672565e6364eabd0914d758.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kymco.com.tr/tr/xciting-vs-400.html",
+   "ad": "Xciting VS 400",
+   "yil": null,
+   "kategori": "maxi_scooter",
+   "cc": null,
+   "sayfa": "https://www.kymco.com.tr/tr/xciting-vs-400.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kymco.com.tr/asset/images/modeller/maxi-scooter/xciting-vs-400/renkler/kymco-1.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/c55e3bb364e3d0119bef01e684725e45f9cc7f83.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": null,
+     "url": "https://www.kymco.com.tr/asset/images/modeller/maxi-scooter/xciting-vs-400/renkler/kymco-2.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/099b30c51d4bd5f114d446706fefd25373181d58.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kymco.com.tr/tr/cv3.html",
+   "ad": "CV3",
+   "yil": null,
+   "kategori": "maxi_scooter",
+   "cc": null,
+   "sayfa": "https://www.kymco.com.tr/tr/cv3.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kymco.com.tr/asset/images/modeller/maxi-scooter/cv3/renkler/kymco-1.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/af837e1eb90f3ac63ca5ee755711e16f3eb3ffab.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": null,
+     "url": "https://www.kymco.com.tr/asset/images/modeller/maxi-scooter/cv3/renkler/kymco-2.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/a58893777d62e4d244aadc902342ee1a9885ca30.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kymco.com.tr/tr/downtown-gt-350.html",
+   "ad": "Downtown GT 350",
+   "yil": null,
+   "kategori": "maxi_scooter",
+   "cc": null,
+   "sayfa": "https://www.kymco.com.tr/tr/downtown-gt-350.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kymco.com.tr/asset/images/modeller/maxi-scooter/downtown-gt-350/renkler/kymco-1.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/b24a6d25b7086f5bb2518f9dcb3ec0e174a40e59.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kymco.com.tr/tr/dtx-350.html",
+   "ad": "DTX 350",
+   "yil": null,
+   "kategori": "maxi_scooter",
+   "cc": null,
+   "sayfa": "https://www.kymco.com.tr/tr/dtx-350.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kymco.com.tr/asset/images/modeller/maxi-scooter/dtx-350/renkler/kymco-1.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/e5b4cc6b685fc532d5a4e320dbcb0e5b803c0669.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": null,
+     "url": "https://www.kymco.com.tr/asset/images/modeller/maxi-scooter/dtx-350/renkler/kymco-2.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/9af21db17c8fac5784143221590b00373edb4a0b.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": null,
+     "url": "https://www.kymco.com.tr/asset/images/modeller/maxi-scooter/dtx-350/renkler/kymco-3.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/ff57cc23e29b0f3397ca455169368f8f258dacd0.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kymco.com.tr/tr/dtx-250.html",
+   "ad": "DTX 250",
+   "yil": null,
+   "kategori": "maxi_scooter",
+   "cc": null,
+   "sayfa": "https://www.kymco.com.tr/tr/dtx-250.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kymco.com.tr/asset/images/modeller/maxi-scooter/dtx-250/renkler/kymco-1.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/1f98e296d26c035a2ae6dab38e67c4a0d9915a30.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kymco.com.tr/tr/downtown-250i.html",
+   "ad": "Downtown 250i",
+   "yil": null,
+   "kategori": "maxi_scooter",
+   "cc": null,
+   "sayfa": "https://www.kymco.com.tr/tr/downtown-250i.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kymco.com.tr/asset/images/modeller/maxi-scooter/downtown-250i/renkler/kymco-1.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/4f1bc0867ff997b0284d54433059bd57af3baa72.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://www.kymco.com.tr/tr/x-town-ct-250.html",
+   "ad": "X-Town CT 250",
+   "yil": null,
+   "kategori": "maxi_scooter",
+   "cc": null,
+   "sayfa": "https://www.kymco.com.tr/tr/x-town-ct-250.html",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://www.kymco.com.tr/asset/images/modeller/maxi-scooter/x-town-ct-250/renkler/kymco-1.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/a74e80e6bc579642eda16479da27edf575612369.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": null,
+     "url": "https://www.kymco.com.tr/asset/images/modeller/maxi-scooter/x-town-ct-250/renkler/kymco-2.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/e4e7f81c3d6551307f4e5407f0a321f2ee54ad69.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": null,
+     "url": "https://www.kymco.com.tr/asset/images/modeller/maxi-scooter/x-town-ct-250/renkler/kymco-3.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/8e1bc77063f0aa5e506b17e30369207c500b7009.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  }
+ ],
+ "ziyaret": {
+  "https://www.kymco.com.tr/tr/": "tamam",
+  "https://www.kymco.com.tr/tr/krv-200-tcs.html": "tamam",
+  "https://www.kymco.com.tr/tr/people-s-200.html": "tamam",
+  "https://www.kymco.com.tr/tr/dink-r-150.html": "tamam",
+  "https://www.kymco.com.tr/tr/sky-town-125.html": "tamam",
+  "https://www.kymco.com.tr/tr/agility-s-125i.html": "tamam",
+  "https://www.kymco.com.tr/tr/ak-550-premium.html": "tamam",
+  "https://www.kymco.com.tr/tr/xciting-vs-400.html": "tamam",
+  "https://www.kymco.com.tr/tr/cv3.html": "tamam",
+  "https://www.kymco.com.tr/tr/downtown-gt-350.html": "tamam",
+  "https://www.kymco.com.tr/tr/dtx-350.html": "tamam",
+  "https://www.kymco.com.tr/tr/dtx-250.html": "tamam",
+  "https://www.kymco.com.tr/tr/downtown-250i.html": "tamam",
+  "https://www.kymco.com.tr/tr/x-town-ct-250.html": "tamam"
+ }
+}

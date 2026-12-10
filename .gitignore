@@ -34,3 +34,8 @@ arsiv/3d-prototip/blender/cikti/*-ham.glb
 
 # Kullanıcının yüklediği araç fotoğrafları (demo fotoğrafı araclar/demo içinde)
 data/fotograflar/
+
+# Üretici görselleri: ham önbellek ve işlenmiş WebP'ler yalnızca yerelde tutulur, depoya girmez.
+# Yeniden üretmek için: node araclar/katalog/uretici-topla.mjs && php araclar/katalog/uretici-isle.php
+araclar/katalog/onbellek/
+assets/images/uretici/

@@ -1,0 +1,544 @@
+{
+ "id": "mondial",
+ "marka": "Mondial",
+ "site": "https://www.mondialmotor.com.tr/",
+ "kosullar": null,
+ "not": null,
+ "listeler": [
+  "https://www.mondialmotor.com.tr/modeller/scooter",
+  "https://www.mondialmotor.com.tr/modeller/cub",
+  "https://www.mondialmotor.com.tr/modeller/touring",
+  "https://www.mondialmotor.com.tr/modeller/cross"
+ ],
+ "toplama": "2026-12-10",
+ "durum": "tamam",
+ "engel": [],
+ "modeller": [
+  {
+   "anahtar": "https://mondialmotor.com.tr/model/exon-125",
+   "ad": "Exon 125",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 124,
+   "sayfa": "https://mondialmotor.com.tr/model/exon-125",
+   "gorseller": [
+    {
+     "renk": "Gri",
+     "url": "https://mondialmotor.tsoftstatic.com/modelexon-125-exon-125-2496-83-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/7be2fbd8053907c3d95351397850723d1c19e64f.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Mavi",
+     "url": "https://mondialmotor.tsoftstatic.com/modelexon-125-exon-125-2519-83-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/b14a0db247805800e19d8b1f60186e048baa2f93.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Yeşil",
+     "url": "https://mondialmotor.tsoftstatic.com/modelexon-125-exon-125-2504-83-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/c47fa762caaf5a88e38c11af6b97840e73b9b75e.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Beyaz",
+     "url": "https://mondialmotor.tsoftstatic.com/modelexon-125-exon-125-2488-83-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/1e37b2af977639c4136890042a49f8a3790dc5c2.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Siyah",
+     "url": "https://mondialmotor.tsoftstatic.com/modelexon-125-exon-125-2511-83-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/84704fa949aa8a1100878395db26fb8496ea1016.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://mondialmotor.com.tr/model/lungo-125",
+   "ad": "Lungo 125",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 124,
+   "sayfa": "https://mondialmotor.com.tr/model/lungo-125",
+   "gorseller": [
+    {
+     "renk": "Gri",
+     "url": "https://mondialmotor.tsoftstatic.com/modellungo-125-lungo-125-2550-81-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/c9e3e1b4702f7b1903ddf11b9b389bb0ca595849.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Kırmızı",
+     "url": "https://mondialmotor.tsoftstatic.com/modellungo-125-lungo-125-2545-81-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/38c0f0b05e945149bf784090315b653422f7d78e.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Beyaz",
+     "url": "https://mondialmotor.tsoftstatic.com/modellungo-125-lungo-125-2554-81-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/34854b712b148f1f31894815a20158d46f709f50.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://mondialmotor.com.tr/model/fuzion-125",
+   "ad": "Fuzion 125",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 125,
+   "sayfa": "https://mondialmotor.com.tr/model/fuzion-125",
+   "gorseller": [
+    {
+     "renk": "Gri",
+     "url": "https://mondialmotor.tsoftstatic.com/modelfuzion-125-fuzion-125-2578-81-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/103ad253ac2df9beae927f8b4f317d87a16c8fba.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Mavi",
+     "url": "https://mondialmotor.tsoftstatic.com/modelfuzion-125-fuzion-125-2600-81-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/006ff9861b09781d7417167cc9b800b965fb0a34.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Beyaz",
+     "url": "https://mondialmotor.tsoftstatic.com/modelfuzion-125-fuzion-125-2558-81-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/92d2616194bf6a4564d07d07c64bf6cc1e769333.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://mondialmotor.com.tr/model/velomax",
+   "ad": "Velomax",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 125,
+   "sayfa": "https://mondialmotor.com.tr/model/velomax",
+   "gorseller": [
+    {
+     "renk": "Gri",
+     "url": "https://mondialmotor.tsoftstatic.com/modelvelomax-velomax-2620-81-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/788fcb6d6ec079615d888c7c2d19bab3ac61be2d.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Lacivert",
+     "url": "https://mondialmotor.tsoftstatic.com/modelvelomax-velomax-2644-81-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/cbb38c8b9ddea21e93520fc22b2847e47df9c522.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://mondialmotor.com.tr/model/lavinia-pro",
+   "ad": "Lavinia Pro",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 124,
+   "sayfa": "https://mondialmotor.com.tr/model/lavinia-pro",
+   "gorseller": [
+    {
+     "renk": "Gri",
+     "url": "https://mondialmotor.tsoftstatic.com/modellavinia-pro-lavinia-pro-2672-80-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/f6a8074f21faeebfb3d5856595bbb34d16564e50.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Mavi",
+     "url": "https://mondialmotor.tsoftstatic.com/modellavinia-pro-lavinia-pro-2664-80-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/3b26023da7aebae1db4ad6a5a9a187a06c9f86b7.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://mondialmotor.com.tr/model/fury-110-i",
+   "ad": "Fury 110i",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 108,
+   "sayfa": "https://mondialmotor.com.tr/model/fury-110-i",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://mondialmotor.tsoftstatic.com/modelfury-110-i-fury-110i-2694-80-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/bd37cdfa277bbe590b8d8e3ab3594637f404c007.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://mondialmotor.com.tr/model/50-znu-i",
+   "ad": "50 ZNU i",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 50,
+   "sayfa": "https://mondialmotor.com.tr/model/50-znu-i",
+   "gorseller": [
+    {
+     "renk": "Mavi",
+     "url": "https://mondialmotor.tsoftstatic.com/model50-znu-i-50-znu-i-2700-80-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/baa2e59dda31d574cf51c85242cd93601b069df0.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Turuncu",
+     "url": "https://mondialmotor.tsoftstatic.com/model50-znu-i-50-znu-i-2697-80-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/e620d3db5a9c1b11cf8564896c62528de5dac9c0.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://mondialmotor.com.tr/model/exon-50",
+   "ad": "Exon 50",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 50,
+   "sayfa": "https://mondialmotor.com.tr/model/exon-50",
+   "gorseller": [
+    {
+     "renk": "Gri",
+     "url": "https://mondialmotor.tsoftstatic.com/modelexon-50-exon-50-2726-80-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/75f9488417d87ffdf90007c116f89b82eca9b89c.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Mavi",
+     "url": "https://mondialmotor.tsoftstatic.com/modelexon-50-exon-50-2718-80-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/3d1e5f9ca1cef80af95a41eae33d385176f2bf49.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Yeşil",
+     "url": "https://mondialmotor.tsoftstatic.com/modelexon-50-exon-50-2702-80-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/a86e658e7befec6cb857614fefd8739352f9db2b.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Beyaz",
+     "url": "https://mondialmotor.tsoftstatic.com/modelexon-50-exon-50-2734-80-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/467c5f4054f9bceca8002267fa5a31be1754c78d.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Siyah",
+     "url": "https://mondialmotor.tsoftstatic.com/modelexon-50-exon-50-2710-80-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/3cd35efc5615cef20979a96e50c4be5a28d282ef.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://mondialmotor.com.tr/model/rio-50",
+   "ad": "Rio 50",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 50,
+   "sayfa": "https://mondialmotor.com.tr/model/rio-50",
+   "gorseller": [
+    {
+     "renk": "Gri",
+     "url": "https://mondialmotor.tsoftstatic.com/modelrio-50-rio-50-2817-80-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/bcb24a22ca4ee5dad375269b1fe3be6f6d29929b.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Yeşil",
+     "url": "https://mondialmotor.tsoftstatic.com/modelrio-50-rio-50-2816-80-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/d184f56d92ce31b239cd4c123a03972296a8d5bb.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Kırmızı",
+     "url": "https://mondialmotor.tsoftstatic.com/modelrio-50-rio-50-2815-80-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/df666ab67da32c47295e6941ccb90dea74f324c3.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://mondialmotor.com.tr/model/wing-50-i",
+   "ad": "Wing 50i",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 50,
+   "sayfa": "https://mondialmotor.com.tr/model/wing-50-i",
+   "gorseller": [
+    {
+     "renk": "Gri",
+     "url": "https://mondialmotor.tsoftstatic.com/modelwing-50-i-wing-50i-2775-80-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/e900f422b692daee086666f41646381ec2079424.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Mavi",
+     "url": "https://mondialmotor.tsoftstatic.com/modelwing-50-i-wing-50i-2791-80-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/c544938d64205a890d164fbac2a19e5f90dc3135.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Sarı",
+     "url": "https://mondialmotor.tsoftstatic.com/modelwing-50-i-wing-50i-2799-80-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/baea9e42a05bf5f851b3440862ae1082b90c0b45.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Kırmızı",
+     "url": "https://mondialmotor.tsoftstatic.com/modelwing-50-i-wing-50i-2783-80-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/9c5729f0a00a950931cdcc82de33ec55ba41cd77.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Siyah",
+     "url": "https://mondialmotor.tsoftstatic.com/modelwing-50-i-wing-50i-2807-80-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/9077b45c88b070081629d48d8e4990122bda25f2.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://mondialmotor.com.tr/model/turismo-50i",
+   "ad": "Turismo 50i",
+   "yil": null,
+   "kategori": "scooter",
+   "cc": 50,
+   "sayfa": "https://mondialmotor.com.tr/model/turismo-50i",
+   "gorseller": [
+    {
+     "renk": "Gri",
+     "url": "https://mondialmotor.tsoftstatic.com/modelturismo-50i-turismo-50i-2769-79-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/e737b6b12c2656f8c856aeb02d325b7e66148b57.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Kahverengi",
+     "url": "https://mondialmotor.tsoftstatic.com/modelturismo-50i-turismo-50i-2762-79-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/ba8ef9e6939dad84af0484c08fb8c8c1956427af.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Mavi",
+     "url": "https://mondialmotor.tsoftstatic.com/modelturismo-50i-turismo-50i-2748-79-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/98f3267aab135b2829ed3ccfcc82289d6f1abf4d.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Sarı",
+     "url": "https://mondialmotor.tsoftstatic.com/modelturismo-50i-turismo-50i-2756-79-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/3dee46e4bdeac978fa0938278428b341e5372206.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Kırmızı",
+     "url": "https://mondialmotor.tsoftstatic.com/modelturismo-50i-turismo-50i-2742-79-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/365a850bb968a9a5a3739ee47771212360c56b33.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://mondialmotor.com.tr/model/sfc-mini-50ec",
+   "ad": "SFC Mini 50ec",
+   "yil": null,
+   "kategori": "commuter",
+   "cc": 49,
+   "sayfa": "https://mondialmotor.com.tr/model/sfc-mini-50ec",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://mondialmotor.tsoftstatic.com/modelsfc-mini-50ec-sfc-mini-50-ec-2403-82-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/f467f3df710f89ab4783757bd180e6e77fae44a6.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://mondialmotor.com.tr/model/125-drift-l",
+   "ad": "125 Drift L",
+   "yil": null,
+   "kategori": "touring",
+   "cc": 124,
+   "sayfa": "https://mondialmotor.com.tr/model/125-drift-l",
+   "gorseller": [
+    {
+     "renk": "Kırmızı",
+     "url": "https://mondialmotor.tsoftstatic.com/model125-drift-l-125-drift-l-2395-82-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/dcd91db5ee495300fb1149b9d15f42adf4b656cf.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Beyaz",
+     "url": "https://mondialmotor.tsoftstatic.com/model125-drift-l-125-drift-l-2384-82-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/b0005bf6856227715e8f9be99f53f644fa846d6b.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    },
+    {
+     "renk": "Siyah",
+     "url": "https://mondialmotor.tsoftstatic.com/model125-drift-l-125-drift-l-2390-82-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/c1f475c0b8bd9d690ffef8c555d1a047a2632ca0.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://mondialmotor.com.tr/model/50-uag",
+   "ad": "50 UAG",
+   "yil": null,
+   "kategori": "touring",
+   "cc": 50,
+   "sayfa": "https://mondialmotor.com.tr/model/50-uag",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://mondialmotor.tsoftstatic.com/model50-uag-50-uag-2370-82-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/6ec7b56ccefc6d21d8fa9d43fb36778d7b1d755f.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://mondialmotor.com.tr/model/x-treme-maxx-250i",
+   "ad": "X-Treme Maxx 250i",
+   "yil": null,
+   "kategori": "enduro",
+   "cc": 225,
+   "sayfa": "https://mondialmotor.com.tr/model/x-treme-maxx-250i",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://mondialmotor.tsoftstatic.com/modelx-treme-maxx-250i-x-treme-maxx-250i-1733-82-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/e53c364c167cf8b4e930b63f62050453a47e2338.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  },
+  {
+   "anahtar": "https://mondialmotor.com.tr/model/x-treme-maxx-200i",
+   "ad": "X-Treme Maxx 200i",
+   "yil": null,
+   "kategori": "enduro",
+   "cc": 197,
+   "sayfa": "https://mondialmotor.com.tr/model/x-treme-maxx-200i",
+   "gorseller": [
+    {
+     "renk": null,
+     "url": "https://mondialmotor.tsoftstatic.com/modelx-treme-maxx-200i-x-treme-maxx-200i-2356-82-O.webp",
+     "aci": null,
+     "ham": "araclar/katalog/onbellek/ham/b0cafc4ed2657c58d708b977bfde45113ced28ba.webp",
+     "indirildi": true,
+     "tur": "image/webp"
+    }
+   ]
+  }
+ ],
+ "ziyaret": {
+  "https://www.mondialmotor.com.tr/modeller/scooter": "tamam",
+  "https://www.mondialmotor.com.tr/modeller/cub": "tamam",
+  "https://www.mondialmotor.com.tr/modeller/touring": "tamam",
+  "https://www.mondialmotor.com.tr/modeller/cross": "tamam",
+  "https://mondialmotor.com.tr/model/exon-125": "tamam",
+  "https://mondialmotor.com.tr/model/lungo-125": "tamam",
+  "https://mondialmotor.com.tr/model/fuzion-125": "tamam",
+  "https://mondialmotor.com.tr/model/velomax": "tamam",
+  "https://mondialmotor.com.tr/model/lavinia-pro": "tamam",
+  "https://mondialmotor.com.tr/model/fury-110-i": "tamam",
+  "https://mondialmotor.com.tr/model/50-znu-i": "tamam",
+  "https://mondialmotor.com.tr/model/exon-50": "tamam",
+  "https://mondialmotor.com.tr/model/rio-50": "tamam",
+  "https://mondialmotor.com.tr/model/wing-50-i": "tamam",
+  "https://mondialmotor.com.tr/model/turismo-50i": "tamam",
+  "https://mondialmotor.com.tr/model/sfc-mini-50ec": "tamam",
+  "https://mondialmotor.com.tr/model/125-drift-l": "tamam",
+  "https://mondialmotor.com.tr/model/50-uag": "tamam",
+  "https://mondialmotor.com.tr/model/x-treme-maxx-250i": "tamam",
+  "https://mondialmotor.com.tr/model/x-treme-maxx-200i": "tamam"
+ }
+}

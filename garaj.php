@@ -111,6 +111,19 @@ $seciliKatalog = $aracDeger('katalog_id');
 $gruplar = katalog_markaya_gore();
 $seciliModel = katalog_bul($seciliKatalog);
 $seciliAtif = $seciliModel !== null && katalog_gorseli_var_mi($seciliModel) ? katalog_atfi($seciliModel) : null;
+$seciliSurumler = katalog_surumleri($seciliModel);
+$seciliSurum = $aracDeger('katalog_surum');
+// Önizleme: seçili sürüm → en yeni üretici sürümü → Commons fotoğrafı.
+$onizlemeSurum = null;
+foreach ($seciliSurumler as $s) {
+    if ($s['id'] === $seciliSurum) {
+        $onizlemeSurum = $s;
+    }
+}
+$onizlemeSurum ??= $seciliSurumler[0] ?? null;
+$yilOnerileri = array_values(array_unique(array_filter(array_column($seciliSurumler, 'yil'), 'is_int')));
+// Kayıtlı modelin üretici görselleri var ama girilen yıla ait değilse bunu açıkça söyle.
+$yilUyusmuyor = $gorsel['tur'] !== 'uretici' && $gorsel['tur'] !== 'kisisel' && $arac['yil'] !== null && katalog_surumleri($katalogModel) !== [];
 $markaAdi = $arac['marka'] !== '' ? $arac['marka'] : null;
 $modelAdi = $arac['model'] !== '' ? $arac['model'] : ($markaAdi === null ? 'Motosikletim' : '');
 
@@ -118,6 +131,7 @@ sayfa_basi('Garaj', 'garaj', true, $b);
 ?>
 <section class="arac-sahne gorsel-<?= e($gorsel['tur']) ?>" aria-labelledby="arac-adi" data-arac-sahne>
   <div class="arac-sahne-gorsel">
+    <?php if ($gorsel['tur'] === 'uretici'): ?><?php $izMetni = mb_strtoupper($arac['model'], 'UTF-8'); $izUzunluk = mb_strlen($izMetni); ?><span class="sahne-iz iz-<?= $izUzunluk <= 6 ? 'k' : ($izUzunluk <= 9 ? 'o' : ($izUzunluk <= 13 ? 'u' : ($izUzunluk <= 18 ? 'cu' : 'en'))) ?>" aria-hidden="true"><?= e($izMetni) ?></span><?php endif; ?>
     <?php if ($gorsel['src'] !== null): ?>
     <img src="<?= e($gorsel['src']) ?>"<?= $gorsel['srcset'] !== null ? ' srcset="' . e($gorsel['srcset']) . '" sizes="(max-width: 960px) 100vw, 64vw"' : '' ?> alt="<?= e($gorsel['alt']) ?>" width="<?= $gorsel['en'] ?>" height="<?= $gorsel['boy'] ?>" fetchpriority="high" decoding="async" data-arac-gorsel>
     <?php endif; ?>
@@ -143,8 +157,10 @@ sayfa_basi('Garaj', 'garaj', true, $b);
       <a class="dugme" href="#foto"><?= ikon('foto') ?><?= $gorsel['tur'] === 'kisisel' ? 'Fotoğrafı değiştir' : 'Fotoğraf ekle' ?></a>
     </div>
   </div>
-  <?php if ($gorsel['tur'] === 'katalog' && $gorsel['atif'] !== null): $a = $gorsel['atif']; ?>
-  <p class="gorsel-atif">Katalog fotoğrafı: <a href="<?= e($a['kaynak']) ?>" rel="noopener" target="_blank"><?= e($a['yazar']) ?></a>, <?= $a['lisans_url'] !== null ? '<a href="' . e($a['lisans_url']) . '" rel="noopener license" target="_blank">' . e($a['lisans']) . '</a>' : e($a['lisans']) ?>, Wikimedia Commons. Temsilî görseldir; sizin motosikletiniz değildir.</p>
+  <?php if ($gorsel['tur'] === 'uretici'): $sv = $gorsel['surum']; ?>
+  <p class="gorsel-atif"><?= e(surum_etiketi($sv)) ?>. Görsel: <?= $gorsel['atif']['kaynak'] !== null ? '<a href="' . e($gorsel['atif']['kaynak']) . '" rel="noopener" target="_blank">' . e($gorsel['atif']['marka']) . ' resmî sitesi</a>' : e($gorsel['atif']['marka']) . ' resmî sitesi' ?>, yalnızca yerel kullanım için önbellekte.<?= $gorsel['eslesme'] === 'en-yeni' && $arac['yil'] === null ? ' Model yılı girilmediği için en yeni model yılı gösteriliyor.' : '' ?></p>
+  <?php elseif ($gorsel['tur'] === 'katalog' && $gorsel['atif'] !== null): $a = $gorsel['atif']; ?>
+  <p class="gorsel-atif">Katalog fotoğrafı: <a href="<?= e($a['kaynak']) ?>" rel="noopener" target="_blank"><?= e($a['yazar']) ?></a>, <?= $a['lisans_url'] !== null ? '<a href="' . e($a['lisans_url']) . '" rel="noopener license" target="_blank">' . e($a['lisans']) . '</a>' : e($a['lisans']) ?>, Wikimedia Commons. Temsilî görseldir; sizin motosikletiniz değildir.<?= $yilUyusmuyor ? ' ' . e((string) $arac['yil']) . ' model yılı için üretici görseli yok; başka yılın görseli gösterilmez.' : '' ?></p>
   <?php elseif ($gorsel['tur'] === 'kisisel'): ?>
   <p class="gorsel-atif">Kendi fotoğrafınız. Yalnızca siz görebilirsiniz.</p>
   <?php endif; ?>
@@ -180,12 +196,14 @@ sayfa_basi('Garaj', 'garaj', true, $b);
           <option value="">Katalogda yok, elle gireceğim</option>
           <?php foreach ($gruplar as $g): if ($g['modeller'] === []) { continue; } ?>
           <optgroup label="<?= e($g['ad']) ?>">
-            <?php foreach ($g['modeller'] as $m): $atif = katalog_gorseli_var_mi($m) ? katalog_atfi($m) : null; ?>
+            <?php foreach ($g['modeller'] as $m): $atif = katalog_gorseli_var_mi($m) ? katalog_atfi($m) : null; $ilkSurum = katalog_surumleri($m)[0] ?? null; ?>
             <option value="<?= e($m['id']) ?>" data-marka="<?= e($m['marka']) ?>" data-model="<?= e($m['model']) ?>"<?php
-              if ($atif !== null) { echo ' data-gorsel="' . e($m['gorsel_kucuk'] ?? $m['gorsel']) . '" data-atif="' . e($atif['yazar'] . ', ' . $atif['lisans']) . '"'; }
+              if ($ilkSurum !== null) { echo ' data-gorsel="' . e($ilkSurum['gorsel_kucuk'] ?? $ilkSurum['gorsel']) . '" data-uretici="1" data-atif="' . e(surum_etiketi($ilkSurum) . ', ' . $m['marka'] . ' resmî sitesi') . '"'; }
+              elseif ($atif !== null) { echo ' data-gorsel="' . e($m['gorsel_kucuk'] ?? $m['gorsel']) . '" data-atif="' . e($atif['yazar'] . ', ' . $atif['lisans']) . '"'; }
               if (is_int($m['motor_cc'] ?? null)) { echo ' data-cc="' . $m['motor_cc'] . '"'; }
               if (is_int($m['yil_baslangic'] ?? null)) { echo ' data-yil-bas="' . $m['yil_baslangic'] . '"'; }
               if (is_int($m['yil_bitis'] ?? null)) { echo ' data-yil-bit="' . $m['yil_bitis'] . '"'; }
+              if (!is_int($m['yil_baslangic'] ?? null) && katalog_yil_araligi($m) !== null) { echo ' data-yil-metni="' . e(katalog_yil_araligi($m)) . '"'; }
             ?><?= $seciliKatalog === $m['id'] ? ' selected' : '' ?>><?= e($m['model']) ?><?= katalog_yil_araligi($m) !== null ? ' (' . e(katalog_yil_araligi($m)) . ')' : '' ?></option>
             <?php endforeach; ?>
           </optgroup>
@@ -194,9 +212,25 @@ sayfa_basi('Garaj', 'garaj', true, $b);
         <?= alan_hatasi($aracHatalari, 'katalog_id') ?>
         <p class="alan-ipucu" data-yil-ipucu><?= $seciliModel !== null && katalog_yil_araligi($seciliModel) !== null ? 'Üretim: ' . e(katalog_yil_araligi($seciliModel)) . '.' : 'Katalogdaki model seçildiğinde marka, model ve motor hacmi otomatik doldurulur.' ?></p>
       </div>
-      <figure class="katalog-onizleme<?= $seciliAtif === null ? ' bos' : '' ?>" data-katalog-onizleme aria-live="polite">
-        <img src="<?= $seciliAtif !== null ? e($seciliModel['gorsel_kucuk'] ?? $seciliModel['gorsel']) : '' ?>" alt="" width="800" height="500" loading="lazy" decoding="async"<?= $seciliAtif === null ? ' hidden' : '' ?>>
-        <figcaption><?= $seciliAtif !== null ? 'Fotoğraf: ' . e($seciliAtif['yazar'] . ', ' . $seciliAtif['lisans']) : ($seciliModel !== null ? 'Bu model için katalog fotoğrafı yok; kendi fotoğrafınızı ekleyebilirsiniz.' : 'Model seçildiğinde katalog fotoğrafı burada görünür.') ?></figcaption>
+      <div class="alan" data-surum-alani<?= $seciliSurumler === [] ? ' hidden' : '' ?>>
+        <label for="katalog_surum">Model yılı ve renk</label>
+        <select id="katalog_surum" name="katalog_surum" data-surum-sec<?= aria_hata($aracHatalari, 'katalog_surum') ?>>
+          <option value="">Otomatik: girdiğim model yılına göre</option>
+          <?php foreach ($seciliSurumler as $s): ?>
+          <option value="<?= e($s['id']) ?>" data-gorsel="<?= e($s['gorsel_kucuk'] ?? $s['gorsel']) ?>"<?= $s['yil'] !== null ? ' data-yil="' . $s['yil'] . '"' : '' ?><?= $s['renk'] !== null ? ' data-renk="' . e($s['renk']) . '"' : '' ?><?= $seciliSurum === $s['id'] ? ' selected' : '' ?>><?= e(surum_etiketi($s)) ?></option>
+          <?php endforeach; ?>
+        </select>
+        <?= alan_hatasi($aracHatalari, 'katalog_surum') ?>
+        <p class="alan-ipucu">Üreticinin resmî görselleri model yılına ve renge göre ayrılır. Bir sürüm seçtiğinizde bilinen model yılı ve renk forma aktarılır. Rengi aracınıza göre düzenleyebilirsiniz.</p>
+      </div>
+      <?php $onizGorsel = $onizlemeSurum !== null ? ($onizlemeSurum['gorsel_kucuk'] ?? $onizlemeSurum['gorsel']) : ($seciliAtif !== null ? ($seciliModel['gorsel_kucuk'] ?? $seciliModel['gorsel']) : null); ?>
+      <figure class="katalog-onizleme<?= $onizGorsel === null ? ' bos' : '' ?><?= $onizlemeSurum !== null ? ' uretici' : '' ?>" data-katalog-onizleme aria-live="polite">
+        <div class="onizleme-sahne"><img<?= $onizGorsel !== null ? ' src="' . e($onizGorsel) . '"' : '' ?> alt="" width="800" height="500" loading="lazy" decoding="async"<?= $onizGorsel === null ? ' hidden' : '' ?>></div>
+        <figcaption><?php
+          if ($onizlemeSurum !== null) { echo e(surum_etiketi($onizlemeSurum)) . '. Görsel: ' . e($seciliModel['marka']) . ' resmî sitesi.'; }
+          elseif ($seciliAtif !== null) { echo 'Fotoğraf: ' . e($seciliAtif['yazar'] . ', ' . $seciliAtif['lisans']); }
+          else { echo $seciliModel !== null ? 'Bu model için katalog görseli yok; kendi fotoğrafınızı ekleyebilirsiniz.' : 'Model seçildiğinde görseli burada görünür.'; }
+        ?></figcaption>
       </figure>
       <fieldset class="elle-giris form-izgara-tam" data-elle-giris>
         <legend>Katalogda yoksa elle tanımlayın</legend>
@@ -219,7 +253,8 @@ sayfa_basi('Garaj', 'garaj', true, $b);
       ] as $alan => [$etiket, $tip, $ek]): ?>
       <div class="alan">
         <label for="<?= $alan ?>"><?= e($etiket) ?></label>
-        <input id="<?= $alan ?>" name="<?= $alan ?>" type="<?= $tip ?>" <?= $ek ?> value="<?= e($aracDeger($alan)) ?>"<?= aria_hata($aracHatalari, $alan) ?>>
+        <input id="<?= $alan ?>" name="<?= $alan ?>" type="<?= $tip ?>" <?= $ek ?><?= $alan === 'yil' ? ' list="yil-onerileri"' : '' ?> value="<?= e($aracDeger($alan)) ?>"<?= aria_hata($aracHatalari, $alan) ?>>
+        <?php if ($alan === 'yil'): ?><datalist id="yil-onerileri" data-yil-onerileri><?php foreach ($yilOnerileri as $y): ?><option value="<?= $y ?>"></option><?php endforeach; ?></datalist><?php endif; ?>
         <?= alan_hatasi($aracHatalari, $alan) ?>
       </div>
       <?php endforeach; ?>

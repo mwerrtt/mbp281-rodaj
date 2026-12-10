@@ -24,12 +24,13 @@ final class FotoHatasi extends RuntimeException
 // Araç bilgileri
 // -----------------------------------------------------------------------------
 
-/** @return array{katalog_id: ?string, marka: string, model: string, yil: ?int, plaka: string, renk: string, motor_cc: ?int, foto: ?string} */
+/** @return array{katalog_id: ?string, katalog_surum: ?string, marka: string, model: string, yil: ?int, plaka: string, renk: string, motor_cc: ?int, foto: ?string} */
 function arac_bilgisi(array $kullanici): array
 {
     $arac = is_array($kullanici['arac'] ?? null) ? $kullanici['arac'] : [];
     return [
         'katalog_id' => is_string($arac['katalog_id'] ?? null) && katalog_kimligi_gecerli_mi($arac['katalog_id']) ? $arac['katalog_id'] : null,
+        'katalog_surum' => is_string($arac['katalog_surum'] ?? null) && surum_kimligi_gecerli_mi($arac['katalog_surum']) ? $arac['katalog_surum'] : null,
         'marka'    => is_string($arac['marka'] ?? null) ? $arac['marka'] : '',
         'model'    => is_string($arac['model'] ?? null) ? $arac['model'] : '',
         'yil'      => is_int($arac['yil'] ?? null) ? $arac['yil'] : null,
@@ -115,6 +116,42 @@ function arac_formunu_dogrula(array $girdi): array
             unset($hatalar['marka'], $hatalar['model']);
             if (!isset($hatalar['motor_cc']) && ($temiz['motor_cc'] ?? null) === null && is_int($m['motor_cc'] ?? null)) {
                 $temiz['motor_cc'] = $m['motor_cc'];
+            }
+        }
+    }
+
+    // Üretici sürümü (model yılı · renk). Yalnızca seçili modelin sürümlerinden biri olabilir;
+    // model yılı girilmişse sürüm aynı yıla ait olmalıdır, böylece başka neslin görseli seçilemez.
+    $surum = alan_metni($girdi, 'katalog_surum');
+    $temiz['katalog_surum'] = null;
+    if ($surum === null) {
+        $hatalar['katalog_surum'] = 'Model yılı ve renk seçimi için geçersiz veri tipi gönderildi.';
+    } elseif ($surum !== '') {
+        $s = null;
+        if ($temiz['katalog_id'] !== null && surum_kimligi_gecerli_mi($surum)) {
+            foreach (katalog_bul($temiz['katalog_id'])['surumler'] ?? [] as $aday) {
+                if (($aday['id'] ?? null) === $surum) {
+                    $s = $aday;
+                    break;
+                }
+            }
+        }
+        if ($s === null) {
+            $hatalar['katalog_surum'] = $temiz['katalog_id'] === null
+                ? 'Model yılı ve renk seçimi için önce katalogdan bir model seçin.'
+                : 'Seçilen model yılı ve renk bu modele ait değil. Listeden yeniden seçin.';
+        } else {
+            $sYil = is_int($s['yil'] ?? null) ? $s['yil'] : null;
+            if (!isset($hatalar['yil']) && ($temiz['yil'] ?? null) !== null && $sYil !== null && $temiz['yil'] !== $sYil) {
+                $hatalar['katalog_surum'] = 'Seçilen görsel ' . $sYil . ' model yılına ait, girdiğiniz model yılı ' . $temiz['yil'] . '. Aynı yılın görselini seçin ya da görsel seçimini boş bırakın.';
+            } else {
+                $temiz['katalog_surum'] = $surum;
+                if (!isset($hatalar['yil']) && ($temiz['yil'] ?? null) === null && $sYil !== null) {
+                    $temiz['yil'] = $sYil;
+                }
+                if (!isset($hatalar['renk']) && ($temiz['renk'] ?? '') === '' && is_string($s['renk'] ?? null)) {
+                    $temiz['renk'] = mb_substr($s['renk'], 0, 30, 'UTF-8');
+                }
             }
         }
     }

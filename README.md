@@ -52,7 +52,7 @@ Bütün işlevler sunucu tarafında çalışır: giriş, ekleme, düzenleme, sil
 | Yerel çalıştırma | XAMPP veya PHP yerleşik sunucusu |
 | Sürüm kontrolü | Git |
 
-CDN veya uzak kaynak kullanılmaz. Node yalnızca yazı tipi kaynağını tutmak için `package.json` içinde yer alır; uygulamayı çalıştırmak için gerekmez.
+Uygulama bütün varlıkları yerelden sunar. Node geliştirme sırasında yazı tipi kaynağı ve Playwright tabanlı üretici görseli toplayıcısı için kullanılır.
 
 ## Klasör yapısı
 
@@ -144,19 +144,34 @@ php araclar/demo-veri-olustur.php --zorla
 
 Garaj sayfasından JPEG, PNG veya WebP fotoğraf yüklenebilir (en fazla 8 MB, en az 200 × 150 piksel). Sunucu dosya türünü uzantıdan değil içerikten denetler, görüntüyü GD ile en fazla 1600 piksele küçültüp yeniden kodlar (EXIF ve GPS bilgileri silinir), dosya adını kendisi üretir ve dosyayı web'e kapalı `data/fotograflar/` altında saklar. Fotoğraf `foto.php` üzerinden yalnızca oturum açmış sahibine sunulur. Kişisel fotoğraflar `.gitignore` ile depodan dışlanır.
 
-Görsel önceliği: kişisel fotoğraf → seçilen modelin katalog fotoğrafı → tasarlanmış boş durum. Katalog fotoğrafı yüklenemezse sayfa aynı boş duruma geçer.
+Garaj ve kontrol merkezi önce kişisel fotoğrafı, ardından uygun üretici sürümünü, ardından Commons fotoğrafını gösterir. Hiçbiri yoksa kullanıcı kendi fotoğrafını ekleyebilir. Katalog fotoğrafı yüklenemezse sayfa aynı boş duruma geçer.
 
 ## Motosiklet kataloğu ve görseller
 
 Garajda önce marka, sonra o markanın modelleri seçilir; seçilen modelin fotoğrafı, motor hacmi ve üretim yılları otomatik gelir. Katalogda olmayan bir motosiklet "Katalogda yok, elle gireceğim" seçeneğiyle tanımlanır.
 
-- **Kapsam:** 25 marka, 125 model (Türkiye'de yaygın 125 cc scooter ve motosikletler öncelikli). RKS ve Mondial marka olarak listelenir; doğrulanabilir model ve fotoğraf bulunamadığı için modelleri elle girilir.
+- **Kapsam** — Temel katalog 25 marka ve 125 model içerir. Üretici kataloğu 18 markada 436 model ve 548 görsel sürümü ekler. Ortak 49 kayıt birleştirildiğinde garajda 512 model bulunur.
 - **Veri:** `lib/motosiklet-katalogu.json` salt okunurdur ve web'den açılamaz. Her kayıtta kimlik, marka, model, üretim yılları, motor hacmi, kategori, teknik bilgi kaynağı (Wikipedia sayfası) ve görsel bilgileri bulunur. Doğrulanamayan alanlar boş bırakılmıştır (125 modelin 70'inde üretim yılı, 53'ünde motor hacmi var).
 - **Fotoğraflar:** 70 modelin fotoğrafı Wikimedia Commons'tan alınmıştır. Hepsinin lisansı yeniden kullanıma izin verir (CC BY, CC BY-SA, CC0 veya kamu malı). Her fotoğrafın kaynak sayfası, yazarı ve lisansı katalogda kayıtlıdır ve uygulamada `kaynaklar.php` sayfasında listelenir. Yapay zekâ ile üretilmiş görsel kullanılmamıştır. Filigranlı, okunabilir plakalı, yanlış model veya nesle ait görünen adaylar elenmiştir.
 - **İşleme:** Fotoğraflar yalnızca kırpılır ve orantılı ölçeklenir (16:10). Motosikletin geometrisi değiştirilmez. Her biri 1600×1000 ve 800×500 WebP olarak `assets/images/motorcycles/<marka>/<model>.webp` altında yerel olarak saklanır; meta veriler silinir.
 - **Uyarı:** Katalog fotoğrafı temsilîdir. Teknik bilgiler model ailesinin genel değerleridir; motosikletinizin ruhsat ve kılavuz bilgilerinin yerine geçmez.
 
 Katalog araçları (`araclar/katalog/`, web'e kapalı): `arastir.php` Wikipedia ve Commons'tan aday toplar, `kontak.php` ve `inceleme.php` gözle kontrol sayfaları üretir, `secimler.php` elle doğrulanmış seçimleri tutar, `olustur.php` görselleri indirip işler ve kataloğu yazar.
+
+### Üretici fotoğraflarını yerelde kullanma
+
+Garaj formunda marka ve modeli, ardından varsa model yılı ve renk sürümünü seçin. Bilinen yıl ve renk forma aktarılır. Otomatik seçim kayıtlı yıla uyar. Yıl boşsa en yeni sürümler arasından seçilir. Kaynak bilgisi garajda ve `kaynaklar.php` sayfasında görünür.
+
+Üretici WebP’leri yalnızca kişisel ve yerel kullanım için `assets/images/uretici/` altında tutulur. Yeni bir Git kopyasında model listesi ve lisanslı Commons fotoğrafları hazırdır. Yerel üretici fotoğraflarını oluşturmak için Node, Chrome, PHP GD ve tercihen `cwebp` ile proje kökünde çalıştırın.
+
+```sh
+npm ci
+node araclar/katalog/uretici-topla.mjs
+php araclar/katalog/uretici-isle.php
+php araclar/katalog/uretici-katalog.php
+```
+
+Ham dosyalar hazırsa ilk iki komut atlanabilir. Yalnızca incelenmiş zemin düzeltmelerini uygulamak için `php araclar/katalog/uretici-isle.php --duzeltmeler` çalıştırılır. Maskeler özgün dosyanın SHA-256 özetiyle eşleştirilir. Bir üretici aynı adresteki fotoğrafı değiştirirse yeniden görsel inceleme gerekir.
 
 ## Bakım aralıkları ve uyarı eşiği
 
@@ -200,13 +215,13 @@ bash testler/http-calistir.sh /Applications/XAMPP/bin/php   # aynı testler, XAM
 
 `http-calistir.sh` projenin geçici bir kopyasını oluşturur ve gerçek `data/` klasörüne dokunmaz. Çalışan bir XAMPP kopyasına karşı `php testler/http-test.php http://localhost/rodaj/` de kullanılabilir; bu test demo aracını ve fotoğrafını değiştirir, sonra `bash araclar/xampp-senkron.sh --veri` ile demo verisi geri yüklenir.
 
-Son ölçülen sonuçlar (10 Aralık 2026; Lighthouse ve performans satırları katalog güncellemesinden önceki ölçümdür):
+Son ölçülen sonuçlar (10–11 Aralık 2026; Lighthouse ve performans satırları katalog güncellemesinden önceki ölçümdür):
 
 | Kontrol | Sonuç |
 |---|---|
-| Birim testleri, PHP 8.5.6 ve PHP 8.0.28 | 103/103 |
-| HTTP testleri, PHP 8.5.6 ve PHP 8.0.28 yerleşik sunucu | 105/105 |
-| HTTP testleri, Apache/XAMPP (macOS, PHP 8.0.28) | 105/105 |
+| Birim testleri, PHP 8.5.6 ve PHP 8.0.28 | 107/107 |
+| HTTP testleri, PHP 8.5.6 ve PHP 8.0.28 yerleşik sunucu | 108/108 |
+| HTTP testleri, Apache/XAMPP (macOS, PHP 8.0.28) | 108/108 |
 | Lighthouse (mobil): giriş, merkez, geçmiş, plan, takvim, masraflar, garaj, ekle | Erişilebilirlik 100, En iyi uygulamalar 100, SEO 100 |
 | Performans izi, kontrol merkezi (4× CPU, Slow 4G, yerel sunucu) | LCP 2.171 ms, CLS 0,00 |
 | Konsol hatası (bütün sayfalar, 320 ve 1440 px) | 0 |
