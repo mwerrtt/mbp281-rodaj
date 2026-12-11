@@ -17,7 +17,7 @@ Rodaj, motosiklet sahiplerinin bakım geçmişini, kilometre bilgilerini, bakım
 
 İzmir Ekonomi Üniversitesi · MBP 281 — İnternet Programcılığı II · 2026–2027 Güz dönemi projesi.
 
-[Özellikler](#özellikler) · [Kurulum](#kurulum) · [Deneme hesabı](#deneme-hesabı) · [Testler](#testler) · [Teknik dokümantasyon](docs/TEKNIK.md)
+[Özellikler](#özellikler) · [Kurulum](#kurulum) · [Deneme hesabı](#deneme-hesabı) · [Testler](#testler) · [Veriler ve tercihler](#veriler-ve-tercihler)
 
 ## Sayılarla Rodaj
 
@@ -61,13 +61,27 @@ PHP 8.0+, GD, HTML, CSS, Vanilla JavaScript, JSON, localStorage. Veri yazımınd
 
 ## Kurulum
 
+### XAMPP ile
+
+1. Proje klasörünü `mbp281-rodaj` adıyla XAMPP’ın `htdocs` dizinine yerleştirin. Varsayılan dizin Windows’ta `C:\xampp\htdocs`, macOS’ta `/Applications/XAMPP/xamppfiles/htdocs` dizinidir.
+2. XAMPP panelinden Apache’yi başlatın. PHP 8.0 veya üzeri, GD ve mbstring eklentileri etkin olmalı. Apache’nin `.htaccess` kurallarını okuyabilmesi ve `data/` dizinine yazabilmesi gerekir.
+3. Tarayıcıda `http://localhost/mbp281-rodaj/` adresini açın. Apache 8080 portundaysa adres `http://localhost:8080/mbp281-rodaj/` olur. Aşağıdaki deneme hesabıyla giriş yapın.
+
+### PHP yerleşik sunucusuyla
+
 ```bash
 git clone https://github.com/mwerrtt/mbp281-rodaj.git
 cd mbp281-rodaj
 php -d upload_max_filesize=8M -d post_max_size=10M -S 127.0.0.1:8000 router.php
 ```
 
-Tarayıcıda `http://127.0.0.1:8000/` adresini açın. PHP ve GD eklentisi gereklidir. Yerleşik sunucu yalnızca yerel geliştirme içindir; erişim kuralları için `router.php` kullanılmalıdır. XAMPP kurulumu ve ayrıntılı seçenekler [teknik dokümantasyonda](docs/TEKNIK.md) yer alır. GitHub Pages PHP çalıştırmaz.
+Tarayıcıda `http://127.0.0.1:8000/` adresini açın. PHP ve GD eklentisi gereklidir. Yerleşik sunucu yalnızca yerel geliştirme içindir; erişim kuralları için `router.php` kullanılmalıdır. GitHub Pages PHP çalıştırmaz.
+
+## Veriler ve tercihler
+
+PHP, bakım kayıtlarını `data/bakim.json` dosyasına, demo hesabını ve kullanıcıya ait garaj ayarlarını `data/kullanicilar.json` dosyasına kaydeder. Depo, çalışmaya hazır sentetik örnek veriler içerir.
+
+Tarayıcı, tema seçimini `rodaj.tema` anahtarında saklar ve sonraki açılışta uygular. Bakım geçmişindeki filtre ve sıralama tercihleri `rodaj.filtre.v1` anahtarında saklanır ve geçmiş sayfasına yeniden girildiğinde geri yüklenir.
 
 ## Deneme hesabı
 
@@ -90,16 +104,15 @@ bash testler/http-calistir.sh
 | HTTP işlev ve güvenlik testleri | 108/108 |
 | Apache/XAMPP HTTP testleri | 108/108 |
 
-Ayrıntılı sonuçlar ve ölçüm koşulları: [Geliştirme günlüğü](GELISTIRME_GUNLUGU.md) ve [Teknik dokümantasyon](docs/TEKNIK.md).
+Ayrıntılı sonuçlar ve ölçüm koşulları: [Geliştirme günlüğü](GELISTIRME_GUNLUGU.md).
 
 ## Kaynaklar ve notlar
 
-- [Teknik dokümantasyon](docs/TEKNIK.md): mevcut ayrıntılı README'nin tamamı, kurulum, mimari, katalog, sınırlamalar ve lisans açıklamaları.
 - [Marka ve tasarım sistemi](tasarim/MARKA.md).
 - [Fotoğraf kaynakları ve lisansları](assets/images/motorcycles/KAYNAKLAR.md).
 - Kapaktaki gerçek KTM 1290 Super Duke R fotoğrafı: [KTM AG, 2016 Special Edition](https://commons.wikimedia.org/wiki/File:KTM_1290_Super_Duke_R_Special_Edition_MY_2016_(RGB).jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Fotoğraf ölçeklenerek kapak kompozisyonuna yerleştirilmiştir; fotoğrafın uyarlaması aynı lisansla paylaşılır.
 
-Bu proje eğitim amaçlıdır. Bakım aralıkları örnek niteliğindedir; üretici bakım kılavuzunun yerine geçmez. Geliştirmede Claude Code ve diğer yardımcı araçlar kullanılmıştır; ayrıntılar teknik dokümantasyon ve geliştirme günlüğünde korunmuştur.
+Bu proje eğitim amaçlıdır. Bakım aralıkları örnek niteliğindedir; üretici bakım kılavuzunun yerine geçmez. Geliştirmede Claude Code ve diğer yardımcı araçlar kullanılmıştır; ayrıntılar geliştirme günlüğünde yer alır.
 
 ---
 
