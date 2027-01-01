@@ -17,7 +17,24 @@ Rodaj, motosiklet sahiplerinin bakım geçmişini, kilometre bilgilerini, bakım
 
 İzmir Ekonomi Üniversitesi · MBP 281 — İnternet Programcılığı II · 2026–2027 Güz dönemi projesi.
 
-[Özellikler](#özellikler) · [Kurulum](#kurulum) · [Deneme hesabı](#deneme-hesabı) · [Testler](#testler) · [Veriler ve tercihler](#veriler-ve-tercihler)
+[Ekranlar](#ekranlar) · [Özellikler](#özellikler) · [Kurulum](#kurulum) · [Deneme hesabı](#deneme-hesabı) · [Testler](#testler) · [Veriler ve tercihler](#veriler-ve-tercihler)
+
+## Ekranlar
+
+<p align="center"><img src="docs/ekran/kontrol-merkezi.webp" width="100%" alt="Kontrol merkezi: güncel kilometre, sıradaki bakım ve kilometre cetveli"></p>
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="docs/ekran/garaj.webp" width="100%" alt="Dijital garajda Yamaha MT-07"><br><b>Dijital garaj</b><br>Model bilgileri, katalog fotoğrafı veya kendi fotoğrafın</td>
+<td width="50%" valign="top"><img src="docs/ekran/bakim-plani.webp" width="100%" alt="Geciken ve yaklaşan bakımların listesi"><br><b>Bakım planı</b><br>Geciken ve yaklaşan bakımlar, kalan kilometre</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="docs/ekran/masraflar.webp" width="100%" alt="Aylık harcama grafiği"><br><b>Masraflar</b><br>Aylık harcama ve kilometre başına maliyet</td>
+<td width="50%" valign="top"><img src="docs/ekran/kontrol-merkezi-koyu.webp" width="100%" alt="Kontrol merkezinin koyu teması"><br><b>Koyu tema</b><br>Açık, koyu veya sistem teması</td>
+</tr>
+</table>
+
+Ekranlar depodaki sentetik demo hesabıyla alındı. Garajdaki motosiklet fotoğrafı: Na-Thur, CC BY-SA 3.0, Wikimedia Commons ([kaynaklar](assets/images/motorcycles/KAYNAKLAR.md)).
 
 ## Sayılarla Rodaj
 
@@ -42,23 +59,6 @@ Model sayısı temel ve üretici kataloglarının birleştirilmiş kapsamıdır.
 
 Açık, koyu ve sistem teması; mobil gezinme; Türkçe doğrulama mesajları; azaltılmış hareket tercihi desteği. Temel işlemler JavaScript kapalıyken de çalışır.
 
-## Teknolojiler ve mimari
-
-```text
-Tarayıcı (HTML / CSS / JavaScript)
-                 │
-                 ▼
-        PHP sayfaları ve oturum
-                 │
-                 ▼
-     Doğrulama / bakım hesapları
-                 │
-                 ▼
-       JSON veri katmanı (data/)
-```
-
-PHP 8.0+, GD, HTML, CSS, Vanilla JavaScript, JSON, localStorage. Veri yazımında dosya kilidi ve atomik değiştirme; oturumlarda parola hash'i, CSRF koruması ve HTML çıktılarında escape kullanılır.
-
 ## Kurulum
 
 ### XAMPP ile
@@ -77,12 +77,6 @@ php -d upload_max_filesize=8M -d post_max_size=10M -S 127.0.0.1:8000 router.php
 
 Tarayıcıda `http://127.0.0.1:8000/` adresini açın. PHP ve GD eklentisi gereklidir. Yerleşik sunucu yalnızca yerel geliştirme içindir; erişim kuralları için `router.php` kullanılmalıdır. GitHub Pages PHP çalıştırmaz.
 
-## Veriler ve tercihler
-
-PHP, bakım kayıtlarını `data/bakim.json` dosyasına, demo hesabını ve kullanıcıya ait garaj ayarlarını `data/kullanicilar.json` dosyasına kaydeder. Depo, çalışmaya hazır sentetik örnek veriler içerir.
-
-Tarayıcı, tema seçimini `rodaj.tema` anahtarında saklar ve sonraki açılışta uygular. Bakım geçmişindeki filtre ve sıralama tercihleri `rodaj.filtre.v1` anahtarında saklanır ve geçmiş sayfasına yeniden girildiğinde geri yüklenir.
-
 ## Deneme hesabı
 
 | E-posta | Parola |
@@ -90,6 +84,29 @@ Tarayıcı, tema seçimini `rodaj.tema` anahtarında saklar ve sonraki açılı�
 | `demo@rodaj.test` | `Rodaj2026!` |
 
 Yalnızca sentetik demo verileri için hazırlanmış test hesabıdır. Gerçek kullanım için güvenli bir kimlik bilgisi değildir. Kişisel kayıtları commit etmeyin.
+
+## Teknolojiler ve mimari
+
+```text
+Tarayıcı (HTML / CSS / JavaScript)
+                 │
+                 ▼
+        PHP sayfaları ve oturum
+                 │
+                 ▼
+     Doğrulama / bakım hesapları
+                 │
+                 ▼
+       JSON veri katmanı (data/)
+```
+
+PHP 8.0+, GD, HTML, CSS, Vanilla JavaScript, JSON, localStorage. Veri yazımında dosya kilidi ve atomik değiştirme; oturumlarda parola hash'i, CSRF koruması ve HTML çıktılarında escape kullanılır.
+
+## Veriler ve tercihler
+
+PHP, bakım kayıtlarını `data/bakim.json` dosyasına, demo hesabını ve kullanıcıya ait garaj ayarlarını `data/kullanicilar.json` dosyasına kaydeder. Depo, çalışmaya hazır sentetik örnek veriler içerir.
+
+Tarayıcı, tema seçimini `rodaj.tema` anahtarında saklar ve sonraki açılışta uygular. Bakım geçmişindeki filtre ve sıralama tercihleri `rodaj.filtre.v1` anahtarında saklanır ve geçmiş sayfasına yeniden girildiğinde geri yüklenir.
 
 ## Testler
 
